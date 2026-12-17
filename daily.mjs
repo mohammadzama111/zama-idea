@@ -1,12 +1,15 @@
-/* Runs once a day from GitHub Actions and writes the day's set into history/.
-   The page itself computes the same set from engine.js, so a missed run never leaves it blank. */
+/* Runs once a day from GitHub Actions. Writes three files the rest of the system reads:
+   - history.json  : every day so far (the page shows this as "pichhle din")
+   - today.json    : today's full set, for anything that wants to carry it (morning report, Zama OS)
+   - report.md     : today's set as ready-to-paste Roman Hindi lines for the morning report
+   The page computes the same set itself from engine.js, so a missed run never leaves it blank. */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { buildDay } from './engine.js';
 
 const here = new URL('./', import.meta.url);
 const data = JSON.parse(readFileSync(new URL('data.json', here), 'utf8'));
 const pool = JSON.parse(readFileSync(new URL('pool.json', here), 'utf8')).items;
-const histPath = new URL('history/index.json', here);
+const histPath = new URL('history.json', here);
 const hist = existsSync(histPath) ? JSON.parse(readFileSync(histPath, 'utf8')) : { days: [] };
 
 function istToday() {
@@ -14,13 +17,9 @@ function istToday() {
 }
 
 const date = istToday();
-if (hist.days.some((d) => d.date === date)) {
-  console.log('already written for', date);
-  process.exit(0);
-}
-
 const used = {};
 hist.days.forEach((d) => (d.items || []).forEach((id) => { used[id] = true; }));
+
 const day = buildDay(data, pool, date, used);
 const slim = (it) => (it ? { id: it.id, work: it.work, title: it.title } : null);
 
@@ -33,8 +32,29 @@ const rec = {
   program: slim(day.programs[0])
 };
 
-hist.days.push(rec);
+const i = hist.days.findIndex((d) => d.date === date);
+if (i === -1) hist.days.push(rec); else hist.days[i] = rec;
 hist.days.sort((a, b) => (a.date < b.date ? -1 : 1));
 writeFileSync(histPath, JSON.stringify(hist, null, 1));
-writeFileSync(new URL('history/' + date + '.json', here), JSON.stringify(day, null, 1));
-console.log('wrote', date, 'din', rec.n, 'items', rec.items.length, 'remaining', day.remaining);
+
+writeFileSync(new URL('today.json', here), JSON.stringify({ generatedFor: date, day: day }, null, 1));
+
+const L = [];
+L.push('ROZ KA IDEA ENGINE - ' + date + ' (din ' + day.n + ')');
+L.push('Page: https://mohammadzama111.github.io/zama-idea/');
+L.push('');
+day.ideas.forEach((it, k) => {
+  L.push((k + 1) + '. ' + it.title + ' - ' + it.work);
+  L.push('   Kyun: ' + it.why);
+  L.push('   Karo: ' + it.do + ' (' + it.time + ')');
+});
+if (day.gaps[0]) { L.push(''); L.push('KAMI: ' + day.gaps[0].title + ' - ' + day.gaps[0].work); L.push('   Fix: ' + day.gaps[0].do); }
+if (day.push[0]) { L.push(''); L.push('CHAL RAHA HAI: ' + day.push[0].title + ' - ' + day.push[0].work); L.push('   ' + day.push[0].do); }
+if (day.programs[0]) {
+  const p = day.programs[0];
+  L.push(''); L.push('NAYA PROGRAM: ' + p.title);
+  L.push('   Problem: ' + p.problem); L.push('   Kharcha: ' + p.cost); L.push('   Is hafte: ' + p.use);
+}
+writeFileSync(new URL('report.md', here), L.join('\n') + '\n');
+
+console.log('wrote', date, 'din', day.n, 'items', rec.items.length, 'remaining', day.remaining);

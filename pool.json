@@ -530,7 +530,7 @@
    "why": "Site v227 par hai, par button 3.2 APK deta hai. Jo download karega usko naya Jarvis nahi milega.",
    "do": "v227 ka universal APK banao, upload karo, aur link usi par point karo.",
    "time": "is hafte",
-   "p": 1
+   "p": 0
   },
   {
    "id": "jv-gap-test",
@@ -714,7 +714,7 @@
    "problem": "Har build ke baad player ko batana padta hai kya badla - aur ye kaam hamesha bhool jata hai.",
    "cost": "₹0 - GitHub ke commits se ek static page banta hai, GitHub Pages par free.",
    "use": "Haan - Street Empire har hafte build karta hai, isliye har hafte kaam aayega.",
-   "p": 1
+   "p": 0
   },
   {
    "id": "pr-comment-topic",

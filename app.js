@@ -204,7 +204,7 @@ async function boot() {
     const [data, pool, hist] = await Promise.all([
       getJSON('./data.json'),
       getJSON('./pool.json'),
-      getJSON('./history/index.json').catch(() => ({ days: [] }))
+      getJSON('./history.json').catch(() => ({ days: [] }))
     ]);
     state.data = data;
     state.pool = pool.items;

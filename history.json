@@ -1,0 +1,43 @@
+{
+ "days": [
+  {
+   "date": "2026-12-17",
+   "n": 1,
+   "items": [
+    "hl-list",
+    "se-first5",
+    "as-pinned",
+    "jv-gap-apk",
+    "wh-push-app",
+    "pr-changelog"
+   ],
+   "ideas": [
+    {
+     "id": "hl-list",
+     "work": "husaini-library",
+     "title": "10 kitabon ki list banao"
+    },
+    {
+     "id": "se-first5",
+     "work": "street-empire",
+     "title": "Naye player ka pehla 5 minute"
+    },
+    {
+     "id": "as-pinned",
+     "work": "ahkam-seekho",
+     "title": "Pinned comment se agla topic"
+    }
+   ],
+   "gap": {
+    "id": "jv-gap-apk",
+    "work": "jarvis",
+    "title": "Download link purane APK par jata hai"
+   },
+   "program": {
+    "id": "pr-changelog",
+    "work": "street-empire",
+    "title": "Build se changelog"
+   }
+  }
+ ]
+}

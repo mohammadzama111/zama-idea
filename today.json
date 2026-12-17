@@ -1,0 +1,82 @@
+{
+ "generatedFor": "2026-12-17",
+ "day": {
+  "date": "2026-12-17",
+  "n": 1,
+  "dataAsOf": "2026-12-17",
+  "ideas": [
+   {
+    "id": "hl-list",
+    "work": "husaini-library",
+    "type": "idea",
+    "title": "10 kitabon ki list banao",
+    "why": "Library me 1,586 kitabein hain, naya banda kya padhe pata nahi.",
+    "do": "Har mauzu ki 10 best kitabon ki list - namaz, akhlaq, tareekh, bachon ke liye.",
+    "time": "1 ghanta",
+    "p": 1
+   },
+   {
+    "id": "se-first5",
+    "work": "street-empire",
+    "type": "idea",
+    "title": "Naye player ka pehla 5 minute",
+    "why": "Tum khud khelte ho, isliye pata nahi chalta naya banda kahan atakta hai.",
+    "do": "Kisi dost ko APK do, wo bolta jaye kahan confuse hua - wahi 5 cheezein list karo.",
+    "time": "20 min",
+    "p": 1
+   },
+   {
+    "id": "as-pinned",
+    "work": "ahkam-seekho",
+    "type": "idea",
+    "title": "Pinned comment se agla topic",
+    "why": "Comments me sawaal aate hain par wo agle video ka topic nahi bante.",
+    "do": "Har video ke pinned comment me ek sawaal puchho, jawab wale comments agle video ke topic.",
+    "time": "10 min",
+    "p": 1
+   }
+  ],
+  "gaps": [
+   {
+    "id": "jv-gap-apk",
+    "work": "jarvis",
+    "type": "gap",
+    "title": "Download link purane APK par jata hai",
+    "why": "Site v227 par hai, par button 3.2 APK deta hai. Jo download karega usko naya Jarvis nahi milega.",
+    "do": "v227 ka universal APK banao, upload karo, aur link usi par point karo.",
+    "time": "is hafte",
+    "p": 0
+   }
+  ],
+  "push": [
+   {
+    "id": "wh-push-app",
+    "work": "zama-work-hub",
+    "type": "push",
+    "title": "Hub ka apna APK hai",
+    "do": "Ye baat logon ko dikhao: tumhara pura kaam ek app me, offline. Ek screenshot kaafi hai.",
+    "time": "is hafte"
+   }
+  ],
+  "programs": [
+   {
+    "id": "pr-changelog",
+    "work": "street-empire",
+    "type": "program",
+    "title": "Build se changelog",
+    "problem": "Har build ke baad player ko batana padta hai kya badla - aur ye kaam hamesha bhool jata hai.",
+    "cost": "₹0 - GitHub ke commits se ek static page banta hai, GitHub Pages par free.",
+    "use": "Haan - Street Empire har hafte build karta hai, isliye har hafte kaam aayega.",
+    "p": 0
+   }
+  ],
+  "focus": {
+   "id": "jv-gap-apk",
+   "work": "jarvis",
+   "title": "Download link purane APK par jata hai",
+   "text": "v227 ka universal APK banao, upload karo, aur link usi par point karo."
+  },
+  "remaining": 109,
+  "exhausted": false
+ }
+}

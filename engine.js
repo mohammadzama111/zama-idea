@@ -18,7 +18,7 @@ export function dayNumber(dateISO) {
 /* Strongest hand-picked items first, then a stable per-day shuffle. */
 function byScore(list, dateISO) {
   return list.slice().sort(function (x, y) {
-    var px = x.p || 5, py = y.p || 5;
+    var px = (x.p == null ? 5 : x.p), py = (y.p == null ? 5 : y.p);
     if (px !== py) return px - py;
     var sx = hashStr(x.id + '|' + dateISO), sy = hashStr(y.id + '|' + dateISO);
     return sx - sy || (x.id < y.id ? -1 : 1);
@@ -58,7 +58,7 @@ export function buildDay(data, pool, dateISO, usedIds) {
   var ideas = take(pool, 'idea', 3, dateISO, usedIds, usedWorks);
   var gaps = take(pool, 'gap', 1, dateISO, usedIds, usedWorks);
   var push = take(pool, 'push', 1, dateISO, usedIds, usedWorks);
-  var programs = take(pool, 'program', 1, dateISO, usedIds, usedWorks);
+  var programs = take(pool, 'program', 1, dateISO, usedIds, {});   // a program may serve a work already used today
 
   /* A type can run dry before the others; top the day up rather than showing a thin page. */
   var total = ideas.length + gaps.length + push.length + programs.length;
