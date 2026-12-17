@@ -61,6 +61,12 @@ function todaysDay() {
   if (cached.date === key && cached.day) return cached.day;
   const day = buildDay(state.data, filteredPool(), key, usedIdsFromHistory());
   write(LS.cached, { date: key, day: day });
+  rememberToday(day);
+  return day;
+}
+
+function rememberToday(day) {
+  const key = day.date;
   const seen = read(LS.seen, {});
   const all = [].concat(day.ideas, day.gaps, day.push, day.programs);
   all.forEach((it) => { seen[it.id] = 1; });
@@ -70,7 +76,6 @@ function todaysDay() {
   const keys = Object.keys(local).sort();
   while (keys.length > 30) delete local[keys.shift()];
   write(LS.days, local);
-  return day;
 }
 
 function rateBtns(id) {
@@ -209,7 +214,15 @@ async function boot() {
     state.data = data;
     state.pool = pool.items;
     state.hist = hist && hist.days ? hist : { days: [] };
-    state.day = todaysDay();
+    /* If the daily job already wrote today's set, show exactly that - the same set the
+       morning report carries. Otherwise compute it here so the page is never blank. */
+    let committed = null;
+    try {
+      const tj = await getJSON('./today.json');
+      if (tj && tj.day && tj.day.date === todayISO()) committed = tj.day;
+    } catch (e) {}
+    state.day = committed || todaysDay();
+    if (committed) rememberToday(state.day);
     $('#t-today').onclick = () => setTab('today');
     $('#t-hist').onclick = () => setTab('hist');
     $('#t-prompt').onclick = () => setTab('prompt');
