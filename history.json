@@ -4,39 +4,39 @@
    "date": "2026-12-17",
    "n": 1,
    "items": [
-    "hl-list",
-    "se-first5",
-    "as-pinned",
-    "jv-gap-apk",
-    "wh-push-app",
-    "pr-changelog"
+    "ks-bank",
+    "se-changelog",
+    "c10-five",
+    "jv-gap-test",
+    "hl-push-count",
+    "pr-comment-topic"
    ],
    "ideas": [
     {
-     "id": "hl-list",
-     "work": "husaini-library",
-     "title": "10 kitabon ki list banao"
+     "id": "ks-bank",
+     "work": "kahani-ka-sabak",
+     "title": "60 story plot ka bank"
     },
     {
-     "id": "se-first5",
+     "id": "se-changelog",
      "work": "street-empire",
-     "title": "Naye player ka pehla 5 minute"
+     "title": "Game me 'Naya kya hai' card"
     },
     {
-     "id": "as-pinned",
-     "work": "ahkam-seekho",
-     "title": "Pinned comment se agla topic"
+     "id": "c10-five",
+     "work": "class10",
+     "title": "Roz 5 sawaal, 10 minute"
     }
    ],
    "gap": {
-    "id": "jv-gap-apk",
+    "id": "jv-gap-test",
     "work": "jarvis",
-    "title": "Download link purane APK par jata hai"
+    "title": "Naya Jarvis phone par test nahi hua"
    },
    "program": {
-    "id": "pr-changelog",
-    "work": "street-empire",
-    "title": "Build se changelog"
+    "id": "pr-comment-topic",
+    "work": "ahkam-seekho",
+    "title": "Comment se topic"
    }
   }
  ]
