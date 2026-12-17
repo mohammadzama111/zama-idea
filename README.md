@@ -17,6 +17,10 @@ Roz ek set: naye ideas, kami, kya chal raha hai, aur ek naya program ka idea - s
   - `today.json` - today's full set, machine readable, for anything that wants to carry it.
   - `report.md` - today's set as ready-to-paste Roman Hindi lines for his morning report.
 
+## Commit author (Vercel)
+
+Every commit must be authored by his real GitHub account: `Mohd Zama <143675301+mohammadzama111@users.noreply.github.com>`. A commit authored by an invented agent identity or a local-looking address blocks the Vercel deployment of that commit, silently. The daily workflow sets exactly that name and email.
+
 ## Rules that must not regress
 
 - No repeats: `engine.js` never shows an id that already appears in `history/` or in the browser's `seen` list.
