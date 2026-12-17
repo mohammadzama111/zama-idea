@@ -1,0 +1,31 @@
+name: Aaj ka set
+
+on:
+  schedule:
+    - cron: '0 0 * * *'   # 05:30 IST - before the morning report
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Aaj ka set banao
+        run: node daily.mjs
+      - name: Commit karo
+        run: |
+          git config user.name "idea-engine"
+          git config user.email "actions@users.noreply.github.com"
+          git add history.json today.json report.md
+          if git diff --quiet --cached; then
+            echo "kuch naya nahi"
+          else
+            git commit -m "Aaj ka set: $(date -u +%F)"
+            git push
+          fi
