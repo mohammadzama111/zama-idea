@@ -20,8 +20,9 @@ jobs:
         run: node daily.mjs
       - name: Commit karo
         run: |
-          git config user.name "idea-engine"
-          git config user.email "actions@users.noreply.github.com"
+          # Vercel blocks deployments whose commit author is not a real GitHub account address.
+          git config user.name "Mohd Zama"
+          git config user.email "143675301+mohammadzama111@users.noreply.github.com"
           git add history.json today.json report.md
           if git diff --quiet --cached; then
             echo "kuch naya nahi"
