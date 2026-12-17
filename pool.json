@@ -526,9 +526,9 @@
    "id": "jv-gap-apk",
    "work": "jarvis",
    "type": "gap",
-   "title": "Download link purane APK par jata hai",
-   "why": "Site v227 par hai, par button 3.2 APK deta hai. Jo download karega usko naya Jarvis nahi milega.",
-   "do": "v227 ka universal APK banao, upload karo, aur link usi par point karo.",
+   "title": "Download button ka APK purana hai",
+   "why": "Jo APK install hota hai uske andar site v92 hai, jabki site ab v227 par hai. Naya banda teen hafte purana Jarvis chalata hai - link galat nahi, file purani hai.",
+   "do": "Naya APK banao jo current site (v227) ko wrap kare, aur usi button se serve karo. Link badalne ki zaroorat nahi.",
    "time": "is hafte",
    "p": 0
   },

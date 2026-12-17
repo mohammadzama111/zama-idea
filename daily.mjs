@@ -18,7 +18,8 @@ function istToday() {
 
 const date = istToday();
 const used = {};
-hist.days.forEach((d) => (d.items || []).forEach((id) => { used[id] = true; }));
+/* Regenerating an existing day must not count that day's own items as used. */
+hist.days.forEach((d) => { if (d.date !== date) (d.items || []).forEach((id) => { used[id] = true; }); });
 
 const day = buildDay(data, pool, date, used);
 const slim = (it) => (it ? { id: it.id, work: it.work, title: it.title } : null);

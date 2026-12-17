@@ -23,6 +23,7 @@ Roz ek set: naye ideas, kami, kya chal raha hai, aur ek naya program ka idea - s
 - Every item is tied to a real work in `data.json`, and to something actually true about it. If the Hub says a thing is fixed, the item that says it is broken must go.
 - The page must open instantly: it is three small JSON files and two small JS files. No AI call on load, no model key, no network beyond its own files.
 - Roman Hindi, short sentences, his register. No English-only advice, no generic startup talk.
+- A gap's fix must be a fix that can actually be done. If the named fix is not buildable ("banao X" when there is no X to build), it is not a gap - it is a wrong instruction with a deadline attached, and it does not ship.
 - A program idea ships only with all three: which problem of his it solves, what it costs to run (free, and how), and whether he would use it this week.
 - When the pool runs low (under 16 items) the page says so instead of padding with repeats.
 
