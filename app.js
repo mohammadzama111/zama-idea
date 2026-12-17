@@ -140,7 +140,8 @@ function renderHistory() {
   const byDate = {};
   (state.hist.days || []).forEach((d) => { byDate[d.date] = d; });
   const local = read(LS.days, {});
-  Object.keys(local).forEach((k) => { byDate[k] = local[k]; });
+  /* The committed record wins; a local snapshot only fills a day the daily job missed. */
+  Object.keys(local).forEach((k) => { if (!byDate[k]) byDate[k] = local[k]; });
   const dates = Object.keys(byDate).sort().reverse().slice(0, 21);
   if (!dates.length) {
     $('#app').innerHTML = '<div class="empty">Abhi koi purana din nahi hai. Kal se yahan dikhega - roz ka record server par bhi save hota hai.</div>';
@@ -217,12 +218,16 @@ async function boot() {
     /* If the daily job already wrote today's set, show exactly that - the same set the
        morning report carries. Otherwise compute it here so the page is never blank. */
     let committed = null;
-    try {
-      const tj = await getJSON('./today.json');
-      if (tj && tj.day && tj.day.date === todayISO()) committed = tj.day;
-    } catch (e) {}
+    for (let attempt = 0; attempt < 2 && !committed; attempt++) {
+      try {
+        const tj = await getJSON('./today.json');
+        if (tj && tj.day && tj.day.date === todayISO()) committed = tj.day;
+      } catch (e) {
+        if (attempt === 0) await new Promise((r) => setTimeout(r, 900));
+      }
+    }
     state.day = committed || todaysDay();
-    if (committed) rememberToday(state.day);
+    if (committed) { write(LS.cached, { date: committed.date, day: committed }); rememberToday(committed); }
     $('#t-today').onclick = () => setTab('today');
     $('#t-hist').onclick = () => setTab('hist');
     $('#t-prompt').onclick = () => setTab('prompt');
