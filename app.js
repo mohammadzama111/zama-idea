@@ -111,7 +111,7 @@ function sec(title, color, hint, inner) {
 function renderToday() {
   const d = state.day;
   const ideas = d.ideas.map((i) => card(i)).join('');
-  const gaps = d.gaps.map((i) => card(i)).join('');
+  const gaps = d.gaps.filter((i) => !d.focus || i.id !== d.focus.id).map((i) => card(i)).join('');
   const push = d.push.map((i) => card(i)).join('');
   const progs = d.programs.map((i) => card(i)).join('');
   let focus = '';
@@ -131,7 +131,7 @@ function renderToday() {
   }
   $('#app').innerHTML = focus + low +
     sec('Naye ideas', 'var(--blue)', 'Aaj ya is hafte kar sakte ho, bina paise ke.', ideas) +
-    sec('Kami', 'var(--red)', 'Yahan kuch chhoot raha hai.', gaps) +
+    (gaps ? sec('Kami', 'var(--red)', 'Yahan kuch chhoot raha hai.', gaps) : '') +
     sec('Chal raha hai', 'var(--green)', 'Ye sahi ja raha hai - isko push karo.', push) +
     sec('Naya program', 'var(--violet)', 'Naya tool ka idea, teen sawaal ke saath. Teenon ka jawab hai tabhi yahan hai.', progs);
 }
