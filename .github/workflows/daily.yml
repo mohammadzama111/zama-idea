@@ -2,7 +2,9 @@ name: Aaj ka set
 
 on:
   schedule:
-    - cron: '0 0 * * *'   # 05:30 IST - before the morning report
+    # Do baar, off-hour minutes: GitHub ka scheduler on-the-hour runs chhod deta hai.
+    - cron: '17 19 * * *'  # 00:47 IST
+    - cron: '7 0 * * *'    # 05:37 IST - before the morning report
   workflow_dispatch:
 
 permissions:
