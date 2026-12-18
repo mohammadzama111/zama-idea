@@ -1,82 +1,83 @@
 {
- "generatedFor": "2026-12-17",
+ "generatedFor": "2026-12-18",
  "day": {
-  "date": "2026-12-17",
-  "n": 1,
+  "date": "2026-12-18",
+  "n": 2,
   "dataAsOf": "2026-12-17",
   "ideas": [
    {
-    "id": "hl-list",
-    "work": "husaini-library",
+    "id": "ks-bank",
+    "work": "kahani-ka-sabak",
     "type": "idea",
-    "title": "10 kitabon ki list banao",
-    "why": "Library me 1,586 kitabein hain, naya banda kya padhe pata nahi.",
-    "do": "Har mauzu ki 10 best kitabon ki list - namaz, akhlaq, tareekh, bachon ke liye.",
+    "title": "60 story plot ka bank",
+    "why": "Roz nayi kahani sochna sabse mushkil kaam hai.",
+    "do": "Horror, mystery aur moral ke 60 one-line plot likh do - roz ek utha lo.",
     "time": "1 ghanta",
     "p": 1
    },
    {
-    "id": "se-first5",
+    "id": "se-changelog",
     "work": "street-empire",
     "type": "idea",
-    "title": "Naye player ka pehla 5 minute",
-    "why": "Tum khud khelte ho, isliye pata nahi chalta naya banda kahan atakta hai.",
-    "do": "Kisi dost ko APK do, wo bolta jaye kahan confuse hua - wahi 5 cheezein list karo.",
-    "time": "20 min",
+    "title": "Game me 'Naya kya hai' card",
+    "why": "200 se zyada build ho gaye, player ko pata hi nahi kya badla.",
+    "do": "Title screen par ek card jo aakhri 3 build ka changelog dikhaye - ek text file se padh lo.",
+    "time": "30 min",
     "p": 1
    },
    {
-    "id": "as-pinned",
-    "work": "ahkam-seekho",
+    "id": "c10-five",
+    "work": "class10",
     "type": "idea",
-    "title": "Pinned comment se agla topic",
-    "why": "Comments me sawaal aate hain par wo agle video ka topic nahi bante.",
-    "do": "Har video ke pinned comment me ek sawaal puchho, jawab wale comments agle video ke topic.",
-    "time": "10 min",
+    "title": "Roz 5 sawaal, 10 minute",
+    "why": "Board February me hai aur padhai ruki hui hai.",
+    "do": "Ek question bank banao: roz 5 sawaal, jawab neeche, 10 minute me.",
+    "time": "20 min",
     "p": 1
    }
   ],
   "gaps": [
    {
-    "id": "jv-gap-apk",
+    "id": "jv-gap-test",
     "work": "jarvis",
     "type": "gap",
-    "title": "Download button ka APK purana hai",
-    "why": "Jo APK install hota hai uske andar site v92 hai, jabki site ab v227 par hai. Naya banda teen hafte purana Jarvis chalata hai - link galat nahi, file purani hai.",
-    "do": "Naya APK banao jo current site (v227) ko wrap kare, aur usi button se serve karo. Link badalne ki zaroorat nahi.",
+    "title": "Naya Jarvis phone par test nahi hua",
+    "why": "v227 ka talk system badla hai, par asli phone par ek baar bhi nahi chala.",
+    "do": "5 minute ka test: 'Jarvis suno', ek app kholo, ek sawaal puchho - teeno ka result likho.",
     "time": "is hafte",
-    "p": 0
+    "p": 1
    }
   ],
   "push": [
    {
-    "id": "wh-push-app",
-    "work": "zama-work-hub",
+    "id": "hl-push-count",
+    "work": "husaini-library",
     "type": "push",
-    "title": "Hub ka apna APK hai",
-    "do": "Ye baat logon ko dikhao: tumhara pura kaam ek app me, offline. Ek screenshot kaafi hai.",
-    "time": "is hafte"
+    "title": "1,586 kitabein tumhara sabse bada asset hai",
+    "do": "Har video ki description aur Instagram bio me library ka link + kitabon ki ginti daalo. Number hi logon ko kheenchta hai.",
+    "time": "is hafte",
+    "p": 1
    }
   ],
   "programs": [
    {
-    "id": "pr-changelog",
-    "work": "street-empire",
+    "id": "pr-comment-topic",
+    "work": "ahkam-seekho",
     "type": "program",
-    "title": "Build se changelog",
-    "problem": "Har build ke baad player ko batana padta hai kya badla - aur ye kaam hamesha bhool jata hai.",
-    "cost": "₹0 - GitHub ke commits se ek static page banta hai, GitHub Pages par free.",
-    "use": "Haan - Street Empire har hafte build karta hai, isliye har hafte kaam aayega.",
-    "p": 0
+    "title": "Comment se topic",
+    "problem": "Comments me sawaal aate hain par unse video ka topic banane me 20 minute roz jate hain.",
+    "cost": "₹0 - comments paste karo, tool rule se 20 topic + title + hashtag bana de. Koi AI key nahi.",
+    "use": "Haan - roz 2 video banate ho, topic har din chahiye.",
+    "p": 1
    }
   ],
   "focus": {
-   "id": "jv-gap-apk",
+   "id": "jv-gap-test",
    "work": "jarvis",
-   "title": "Download button ka APK purana hai",
-   "text": "Naya APK banao jo current site (v227) ko wrap kare, aur usi button se serve karo. Link badalne ki zaroorat nahi."
+   "title": "Naya Jarvis phone par test nahi hua",
+   "text": "5 minute ka test: 'Jarvis suno', ek app kholo, ek sawaal puchho - teeno ka result likho."
   },
-  "remaining": 109,
+  "remaining": 103,
   "exhausted": false
  }
 }

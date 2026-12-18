@@ -38,6 +38,45 @@
     "work": "street-empire",
     "title": "Build se changelog"
    }
+  },
+  {
+   "date": "2026-12-18",
+   "n": 2,
+   "items": [
+    "ks-bank",
+    "se-changelog",
+    "c10-five",
+    "jv-gap-test",
+    "hl-push-count",
+    "pr-comment-topic"
+   ],
+   "ideas": [
+    {
+     "id": "ks-bank",
+     "work": "kahani-ka-sabak",
+     "title": "60 story plot ka bank"
+    },
+    {
+     "id": "se-changelog",
+     "work": "street-empire",
+     "title": "Game me 'Naya kya hai' card"
+    },
+    {
+     "id": "c10-five",
+     "work": "class10",
+     "title": "Roz 5 sawaal, 10 minute"
+    }
+   ],
+   "gap": {
+    "id": "jv-gap-test",
+    "work": "jarvis",
+    "title": "Naya Jarvis phone par test nahi hua"
+   },
+   "program": {
+    "id": "pr-comment-topic",
+    "work": "ahkam-seekho",
+    "title": "Comment se topic"
+   }
   }
  ]
 }
