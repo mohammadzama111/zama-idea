@@ -1,23 +1,23 @@
-ROZ KA IDEA ENGINE - 2026-12-18 (din 2)
+ROZ KA IDEA ENGINE - 2026-12-19 (din 3)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. 60 story plot ka bank - kahani-ka-sabak
-   Kyun: Roz nayi kahani sochna sabse mushkil kaam hai.
-   Karo: Horror, mystery aur moral ke 60 one-line plot likh do - roz ek utha lo. (1 ghanta)
-2. Game me 'Naya kya hai' card - street-empire
-   Kyun: 200 se zyada build ho gaye, player ko pata hi nahi kya badla.
-   Karo: Title screen par ek card jo aakhri 3 build ka changelog dikhaye - ek text file se padh lo. (30 min)
-3. Roz 5 sawaal, 10 minute - class10
-   Kyun: Board February me hai aur padhai ruki hui hai.
-   Karo: Ek question bank banao: roz 5 sawaal, jawab neeche, 10 minute me. (20 min)
+1. 46 design ka ek PDF portfolio - zama-designs
+   Kyun: 46 design bikhre pade hain, client ko dikhane layak ek file nahi hai.
+   Karo: 12 best design chuno, ek PDF banao, WhatsApp par bhejne layak 5 MB se kam. (1 ghanta)
+2. Comment ka jawab video me - ahkam-seekho
+   Kyun: Jo sawaal 3 baar aaya wo video banane layak hai.
+   Karo: Hafte ke comments padho, jo sawaal repeat ho usko agle hafte ka topic banao. (20 min)
+3. Naam se hi kaam samajh aaye - zama-share
+   Kyun: 'Zama Share' sun ke pata nahi chalta internet share hota hai.
+   Karo: Home screen par ek line: 'Ek phone ka internet doosre phone me'. (10 min)
 
-KAMI: Naya Jarvis phone par test nahi hua - jarvis
-   Fix: 5 minute ka test: 'Jarvis suno', ek app kholo, ek sawaal puchho - teeno ka result likho.
+KAMI: itch page aur tumhare APK me farak hai - street-empire
+   Fix: Dono ko ek build par lao - jo tum khelte ho wahi log bhi khlein.
 
-CHAL RAHA HAI: 1,586 kitabein tumhara sabse bada asset hai - husaini-library
-   Har video ki description aur Instagram bio me library ka link + kitabon ki ginti daalo. Number hi logon ko kheenchta hai.
+CHAL RAHA HAI: Naya tafseel wala format sahi ja raha hai - islam-ki-tareekh
+   Ashab-e-Fil wale format me 5 aur qisse banao - source chip aur MASHHOOR RIWAYAT label wahi rakho.
 
-NAYA PROGRAM: Comment se topic
-   Problem: Comments me sawaal aate hain par unse video ka topic banane me 20 minute roz jate hain.
-   Kharcha: ₹0 - comments paste karo, tool rule se 20 topic + title + hashtag bana de. Koi AI key nahi.
-   Is hafte: Haan - roz 2 video banate ho, topic har din chahiye.
+NAYA PROGRAM: Roz 5 sawaal
+   Problem: Board February me hai aur practice bilkul nahi ho rahi.
+   Kharcha: ₹0 - question bank JSON me, roz 5 sawaal, jawab aur timer.
+   Is hafte: Haan - exam tak roz 10 minute.

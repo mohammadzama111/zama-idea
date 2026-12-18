@@ -1,83 +1,78 @@
 {
- "generatedFor": "2026-12-18",
+ "generatedFor": "2026-12-19",
  "day": {
-  "date": "2026-12-18",
-  "n": 2,
+  "date": "2026-12-19",
+  "n": 3,
   "dataAsOf": "2026-12-17",
   "ideas": [
    {
-    "id": "ks-bank",
-    "work": "kahani-ka-sabak",
+    "id": "zd-portfolio",
+    "work": "zama-designs",
     "type": "idea",
-    "title": "60 story plot ka bank",
-    "why": "Roz nayi kahani sochna sabse mushkil kaam hai.",
-    "do": "Horror, mystery aur moral ke 60 one-line plot likh do - roz ek utha lo.",
-    "time": "1 ghanta",
-    "p": 1
+    "title": "46 design ka ek PDF portfolio",
+    "why": "46 design bikhre pade hain, client ko dikhane layak ek file nahi hai.",
+    "do": "12 best design chuno, ek PDF banao, WhatsApp par bhejne layak 5 MB se kam.",
+    "time": "1 ghanta"
    },
    {
-    "id": "se-changelog",
-    "work": "street-empire",
+    "id": "as-reply",
+    "work": "ahkam-seekho",
     "type": "idea",
-    "title": "Game me 'Naya kya hai' card",
-    "why": "200 se zyada build ho gaye, player ko pata hi nahi kya badla.",
-    "do": "Title screen par ek card jo aakhri 3 build ka changelog dikhaye - ek text file se padh lo.",
-    "time": "30 min",
-    "p": 1
+    "title": "Comment ka jawab video me",
+    "why": "Jo sawaal 3 baar aaya wo video banane layak hai.",
+    "do": "Hafte ke comments padho, jo sawaal repeat ho usko agle hafte ka topic banao.",
+    "time": "20 min"
    },
    {
-    "id": "c10-five",
-    "work": "class10",
+    "id": "zs-name",
+    "work": "zama-share",
     "type": "idea",
-    "title": "Roz 5 sawaal, 10 minute",
-    "why": "Board February me hai aur padhai ruki hui hai.",
-    "do": "Ek question bank banao: roz 5 sawaal, jawab neeche, 10 minute me.",
-    "time": "20 min",
-    "p": 1
+    "title": "Naam se hi kaam samajh aaye",
+    "why": "'Zama Share' sun ke pata nahi chalta internet share hota hai.",
+    "do": "Home screen par ek line: 'Ek phone ka internet doosre phone me'.",
+    "time": "10 min"
    }
   ],
   "gaps": [
    {
-    "id": "jv-gap-test",
-    "work": "jarvis",
+    "id": "se-gap-itch",
+    "work": "street-empire",
     "type": "gap",
-    "title": "Naya Jarvis phone par test nahi hua",
-    "why": "v227 ka talk system badla hai, par asli phone par ek baar bhi nahi chala.",
-    "do": "5 minute ka test: 'Jarvis suno', ek app kholo, ek sawaal puchho - teeno ka result likho.",
+    "title": "itch page aur tumhare APK me farak hai",
+    "why": "itch par 0.1.209 hai, tumhare paas jo APK hai wo usse alag build hai.",
+    "do": "Dono ko ek build par lao - jo tum khelte ho wahi log bhi khlein.",
     "time": "is hafte",
     "p": 1
    }
   ],
   "push": [
    {
-    "id": "hl-push-count",
-    "work": "husaini-library",
+    "id": "it-push-format",
+    "work": "islam-ki-tareekh",
     "type": "push",
-    "title": "1,586 kitabein tumhara sabse bada asset hai",
-    "do": "Har video ki description aur Instagram bio me library ka link + kitabon ki ginti daalo. Number hi logon ko kheenchta hai.",
-    "time": "is hafte",
-    "p": 1
+    "title": "Naya tafseel wala format sahi ja raha hai",
+    "do": "Ashab-e-Fil wale format me 5 aur qisse banao - source chip aur MASHHOOR RIWAYAT label wahi rakho.",
+    "time": "is hafte"
    }
   ],
   "programs": [
    {
-    "id": "pr-comment-topic",
-    "work": "ahkam-seekho",
+    "id": "pr-exam5",
+    "work": "class10",
     "type": "program",
-    "title": "Comment se topic",
-    "problem": "Comments me sawaal aate hain par unse video ka topic banane me 20 minute roz jate hain.",
-    "cost": "₹0 - comments paste karo, tool rule se 20 topic + title + hashtag bana de. Koi AI key nahi.",
-    "use": "Haan - roz 2 video banate ho, topic har din chahiye.",
-    "p": 1
+    "title": "Roz 5 sawaal",
+    "problem": "Board February me hai aur practice bilkul nahi ho rahi.",
+    "cost": "₹0 - question bank JSON me, roz 5 sawaal, jawab aur timer.",
+    "use": "Haan - exam tak roz 10 minute."
    }
   ],
   "focus": {
-   "id": "jv-gap-test",
-   "work": "jarvis",
-   "title": "Naya Jarvis phone par test nahi hua",
-   "text": "5 minute ka test: 'Jarvis suno', ek app kholo, ek sawaal puchho - teeno ka result likho."
+   "id": "se-gap-itch",
+   "work": "street-empire",
+   "title": "itch page aur tumhare APK me farak hai",
+   "text": "Dono ko ek build par lao - jo tum khelte ho wahi log bhi khlein."
   },
-  "remaining": 103,
+  "remaining": 97,
   "exhausted": false
  }
 }
