@@ -1,23 +1,12 @@
 ROZ KA IDEA ENGINE - 2026-12-19 (din 3)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. 46 design ka ek PDF portfolio - zama-designs
-   Kyun: 46 design bikhre pade hain, client ko dikhane layak ek file nahi hai.
-   Karo: 12 best design chuno, ek PDF banao, WhatsApp par bhejne layak 5 MB se kam. (1 ghanta)
-2. Comment ka jawab video me - ahkam-seekho
-   Kyun: Jo sawaal 3 baar aaya wo video banane layak hai.
-   Karo: Hafte ke comments padho, jo sawaal repeat ho usko agle hafte ka topic banao. (20 min)
-3. Naam se hi kaam samajh aaye - zama-share
-   Kyun: 'Zama Share' sun ke pata nahi chalta internet share hota hai.
-   Karo: Home screen par ek line: 'Ek phone ka internet doosre phone me'. (10 min)
-
-KAMI: itch page aur tumhare APK me farak hai - street-empire
-   Fix: Dono ko ek build par lao - jo tum khelte ho wahi log bhi khlein.
-
-CHAL RAHA HAI: Naya tafseel wala format sahi ja raha hai - islam-ki-tareekh
-   Ashab-e-Fil wale format me 5 aur qisse banao - source chip aur MASHHOOR RIWAYAT label wahi rakho.
-
-NAYA PROGRAM: Roz 5 sawaal
-   Problem: Board February me hai aur practice bilkul nahi ho rahi.
-   Kharcha: ₹0 - question bank JSON me, roz 5 sawaal, jawab aur timer.
-   Is hafte: Haan - exam tak roz 10 minute.
+1. Mauzu ke hisaab se 10 kitab - husaini-library
+   Kyun: Public catalog me 1,767 books aur History category dikh rahi hai. Chhoti curated list se catalog explore karna aasaan hoga.
+   Karo: History se shuru karke 10 kitab chuno, har kitab ke saath ek line ka parichay likho. (30 min)
+2. Wi-Fi ki shart ko Download ke paas dikhao - zama-share
+   Kyun: Public page is build ke liye same Wi-Fi ki shart batata hai. Isse pehle dikhane se user ko limit saaf pata chalegi.
+   Karo: Download button ke upar ek short note rakho: dono phones same Wi-Fi par hone chahiye. (10 min)
+3. Pehle mission ka chhota guide - street-empire
+   Kyun: Public page par pehle do story missions playable hain. Ek chhota guide naya player ko shuru karne me madad karega.
+   Karo: Map kholo, mission marker tak pahunchne aur pehla objective karne ke 3 seedhe steps likho. (20 min)

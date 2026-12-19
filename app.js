@@ -28,9 +28,8 @@ async function getJSON(path) {
 
 const state = { data: null, pool: [], hist: { days: [] }, day: null, ratings: read(LS.rate, {}), tab: 'today' };
 const WORKCOLOR = { 'street-empire': 'var(--blue)', 'ahkam-seekho': 'var(--green)', 'islam-ki-tareekh': 'var(--violet)',
-  'kahani-ka-sabak': 'var(--gold)', 'husaini-library': 'var(--blue)', jarvis: 'var(--violet)', 'zama-os': 'var(--green)',
-  'zama-share': 'var(--blue)', 'zama-designs': 'var(--red)', 'zama-work-hub': 'var(--gold)', 'zama-studio': 'var(--gold)',
-  class10: 'var(--green)', 'zama-assistant': 'var(--violet)' };
+  'husaini-library': 'var(--blue)', jarvis: 'var(--violet)', 'zama-os': 'var(--green)',
+  'zama-share': 'var(--blue)', 'zama-studio': 'var(--gold)', 'zama-assistant': 'var(--violet)' };
 const workName = (id) => (state.data.works.filter((w) => w.id === id)[0] || { name: id }).name;
 
 function usedIdsFromHistory() {
@@ -130,10 +129,10 @@ function renderToday() {
       'ya Prompt tab se aaj ke ideas kisi free AI me nikaal lo.</div>';
   }
   $('#app').innerHTML = focus + low +
-    sec('Naye ideas', 'var(--blue)', 'Aaj ya is hafte kar sakte ho, bina paise ke.', ideas) +
-    (gaps ? sec('Kami', 'var(--red)', 'Yahan kuch chhoot raha hai.', gaps) : '') +
-    sec('Chal raha hai', 'var(--green)', 'Ye sahi ja raha hai - isko push karo.', push) +
-    sec('Naya program', 'var(--violet)', 'Naya tool ka idea, teen sawaal ke saath. Teenon ka jawab hai tabhi yahan hai.', progs);
+    (d.ideas.length ? sec('Naye ideas', 'var(--blue)', 'Public pages par dikhte kaam se jude ideas.', ideas) : '') +
+    (d.gaps.length ? sec('Kami', 'var(--red)', 'Public page par dikhne wali kami.', gaps) : '') +
+    (d.push.length ? sec('Chal raha hai', 'var(--green)', 'Public page par dikhne wali cheez ko aage badhao.', push) : '') +
+    (d.programs.length ? sec('Naya program', 'var(--violet)', 'Public facts se juda naya tool idea.', progs) : '');
 }
 
 function renderHistory() {
@@ -176,11 +175,11 @@ function renderPrompt() {
 function render() {
   const d = state.day;
   $('#daychip').innerHTML = niceDate(d.date) + ' · <b>din ' + d.n + '</b>';
-  $('#sub').textContent = 'Tumhare asli kaam se, roz naya · ' + state.data.works.length + ' kaam';
+  $('#sub').textContent = 'Public projects se, roz naye ideas · ' + state.data.works.length + ' projects';
   if (state.tab === 'today') renderToday();
   else if (state.tab === 'hist') renderHistory();
   else renderPrompt();
-  $('#foot').innerHTML = 'Kaam ka data: Zama Work Hub, ' + esc(state.data.asOf) + '. Ye ideas ek tayyar pool se aate hain jo tumhare asli kaam par likha gaya hai - yahan koi AI live nahi chalta, isliye page turant khulta hai aur data bhi nahi kharch hota. Pool me ' + d.remaining + ' item baaki hain.';
+  $('#foot').innerHTML = 'Public pages ka snapshot: ' + esc(state.data.asOf) + '. Ideas checked public facts se jude hain. Yahan koi AI live nahi chalta. Pool me ' + d.remaining + ' item baaki hain.';
 }
 
 function setTab(t) {

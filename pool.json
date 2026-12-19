@@ -1,1039 +1,257 @@
 {
- "items": [
-  {
-   "id": "se-changelog",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "Game me 'Naya kya hai' card",
-   "why": "200 se zyada build ho gaye, player ko pata hi nahi kya badla.",
-   "do": "Title screen par ek card jo aakhri 3 build ka changelog dikhaye - ek text file se padh lo.",
-   "time": "30 min",
-   "p": 1
-  },
-  {
-   "id": "se-first5",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "Naye player ka pehla 5 minute",
-   "why": "Tum khud khelte ho, isliye pata nahi chalta naya banda kahan atakta hai.",
-   "do": "Kisi dost ko APK do, wo bolta jaye kahan confuse hua - wahi 5 cheezein list karo.",
-   "time": "20 min",
-   "p": 1
-  },
-  {
-   "id": "se-photomode",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "Game me photo mode",
-   "why": "Promotion ke liye screenshot chahiye hote hain, aur abhi tum bahar se kheenchte ho.",
-   "do": "Ek button jo camera freeze kare aur screenshot gallery me save kare.",
-   "time": "40 min"
-  },
-  {
-   "id": "se-hint",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "Pehle mission me awaaz wala hint",
-   "why": "Naya player controls nahi samajhta aur bina bataye game band kar deta hai.",
-   "do": "Pehle mission me 3 awaaz hints - Jarvis ki awaaz hi use karo.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "se-size",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "APK 100 MB se neeche",
-   "why": "117 MB 3G par 10 minute leta hai, log beech me download chhod dete hain.",
-   "do": "Textures 1024 se 512 karo jahan farak na dikhe, phir size batao.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "se-bike",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "Bike ka pose tay karo",
-   "why": "Sport aur cruiser me se ek chunna baaki hai, isliye dono adhoore hain.",
-   "do": "Ek screenshot dono ka banao aur jo behtar lage wahi final karo.",
-   "time": "15 min"
-  },
-  {
-   "id": "as-bank",
-   "work": "ahkam-seekho",
-   "type": "idea",
-   "title": "20 title pehle se likh lo",
-   "why": "Roz title sochne me 15-20 minute jate hain.",
-   "do": "20 practical masail ke title ek file me likh do - sawaal wale, Sistani ke naam ke saath.",
-   "time": "40 min"
-  },
-  {
-   "id": "as-pinned",
-   "work": "ahkam-seekho",
-   "type": "idea",
-   "title": "Pinned comment se agla topic",
-   "why": "Comments me sawaal aate hain par wo agle video ka topic nahi bante.",
-   "do": "Har video ke pinned comment me ek sawaal puchho, jawab wale comments agle video ke topic.",
-   "time": "10 min",
-   "p": 1
-  },
-  {
-   "id": "as-thumb",
-   "work": "ahkam-seekho",
-   "type": "idea",
-   "title": "2 thumbnail, 1 hafta",
-   "why": "Ek thumbnail se pata nahi chalta kaunsa chalta hai.",
-   "do": "Ek hi video ke do thumbnail banao, 3 din baad CTR dekh ke jeetne wala rakho.",
-   "time": "30 min"
-  },
-  {
-   "id": "as-weekplan",
-   "work": "ahkam-seekho",
-   "type": "idea",
-   "title": "Hafte ka plan pehle se",
-   "why": "Roz subah decide karne me time aur confusion hota hai.",
-   "do": "7 din ke 14 topic ek page par likh do, roz sirf banano.",
-   "time": "30 min"
-  },
-  {
-   "id": "as-reply",
-   "work": "ahkam-seekho",
-   "type": "idea",
-   "title": "Comment ka jawab video me",
-   "why": "Jo sawaal 3 baar aaya wo video banane layak hai.",
-   "do": "Hafte ke comments padho, jo sawaal repeat ho usko agle hafte ka topic banao.",
-   "time": "20 min"
-  },
-  {
-   "id": "it-playlist",
-   "work": "islam-ki-tareekh",
-   "type": "idea",
-   "title": "Anbiya ki playlist order me",
-   "why": "Log series dekhna chahte hain par order nahi pata.",
-   "do": "Ek playlist banao aur description me order likho: Ashab-e-Fil, Nuh, Musa...",
-   "time": "20 min"
-  },
-  {
-   "id": "it-source",
-   "work": "islam-ki-tareekh",
-   "type": "idea",
-   "title": "Source chip ko bada karo",
-   "why": "Tumhara rule hai source chip, par chhota hone se bharosa nahi banta.",
-   "do": "Chip ka size 20% bada karo aur 2 second zyada dikhao.",
-   "time": "15 min"
-  },
-  {
-   "id": "it-next",
-   "work": "islam-ki-tareekh",
-   "type": "idea",
-   "title": "Agle 5 Anbiya ke script ready",
-   "why": "Roz script likhne me der hoti hai.",
-   "do": "Agle 5 qisse ke script ek baithak me likh lo - sirf Shia kutub se.",
-   "time": "2 ghante"
-  },
-  {
-   "id": "it-endcard",
-   "work": "islam-ki-tareekh",
-   "type": "idea",
-   "title": "End card par sister channel ka naam bada",
-   "why": "Cross-promo hai par chhota hai, click nahi hota.",
-   "do": "End card par Ahkam Seekho ka naam 2 second bada dikhao.",
-   "time": "15 min"
-  },
-  {
-   "id": "ks-bank",
-   "work": "kahani-ka-sabak",
-   "type": "idea",
-   "title": "60 story plot ka bank",
-   "why": "Roz nayi kahani sochna sabse mushkil kaam hai.",
-   "do": "Horror, mystery aur moral ke 60 one-line plot likh do - roz ek utha lo.",
-   "time": "1 ghanta",
-   "p": 1
-  },
-  {
-   "id": "ks-hook",
-   "work": "kahani-ka-sabak",
-   "type": "idea",
-   "title": "Pehle 5 second me sawaal",
-   "why": "Shorts me log 5 second me nikal jate hain.",
-   "do": "Har kahani ka pehla line ek sawaal banao, jaise 'Wo darwaza khud band hua'.",
-   "time": "20 min"
-  },
-  {
-   "id": "ks-cover",
-   "work": "kahani-ka-sabak",
-   "type": "idea",
-   "title": "Har kahani ka apna rang",
-   "why": "Sab cover ek jaise lagte hain, scroll me pata nahi chalta naya hai.",
-   "do": "Har genre ka ek rang: moral hara, horror laal, mystery neela.",
-   "time": "20 min"
-  },
-  {
-   "id": "ks-buffer",
-   "work": "kahani-ka-sabak",
-   "type": "idea",
-   "title": "7 din ka buffer",
-   "why": "Roz 6:30 par banate ho, ek din internet gaya to series ruk jayegi.",
-   "do": "7 kahaniyan pehle se banao aur schedule kar do.",
-   "time": "3 ghante"
-  },
-  {
-   "id": "hl-bookmark",
-   "work": "husaini-library",
-   "type": "idea",
-   "title": "Read me bookmark",
-   "why": "Jo kitab aadhi padhi usko dobara shuru se kholna padta hai.",
-   "do": "Read button me 'jahan chhoda wahan se' - browser me hi save ho jaye.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "hl-share",
-   "work": "husaini-library",
-   "type": "idea",
-   "title": "Line share button",
-   "why": "Log pasand wali line kisi ko bhejna chahte hain par nahi bhej paate.",
-   "do": "Read me har paragraph par share button - kitab ka naam aur page bhi jaye.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "hl-list",
-   "work": "husaini-library",
-   "type": "idea",
-   "title": "10 kitabon ki list banao",
-   "why": "Library me 1,586 kitabein hain, naya banda kya padhe pata nahi.",
-   "do": "Har mauzu ki 10 best kitabon ki list - namaz, akhlaq, tareekh, bachon ke liye.",
-   "time": "1 ghanta",
-   "p": 1
-  },
-  {
-   "id": "hl-offline",
-   "work": "husaini-library",
-   "type": "idea",
-   "title": "Ek kitab offline padho",
-   "why": "Internet slow hone par page nahi khulta.",
-   "do": "Jo kitab kholi ho uska next 10 page pehle se load kar lo.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "jv-faillog",
-   "work": "jarvis",
-   "type": "idea",
-   "title": "Jo command fail hui wo log karo",
-   "why": "300 command list hai par pata nahi kaunsi asli me kaam karti hai.",
-   "do": "App me chhota fail log: jo command samajh na aaye wo 5 line me save kare.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "jv-routine",
-   "work": "jarvis",
-   "type": "idea",
-   "title": "Teen routine banao",
-   "why": "Roz wahi 10 command bolte ho, har baar alag bolna padta hai.",
-   "do": "Subah, padhai aur raat - teen routine jo ek awaaz se chalein.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "jv-widget",
-   "work": "jarvis",
-   "type": "idea",
-   "title": "Home screen par chhota button",
-   "why": "Wake word kabhi kabhi nahi sunta, phir app kholna padta hai.",
-   "do": "Ek 1x1 widget jo seedha Jarvis sunna shuru kare.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "jv-demo",
-   "work": "jarvis",
-   "type": "idea",
-   "title": "20 second ka demo video",
-   "why": "Jo naya banda hai usko pata nahi Jarvis kya kar sakta hai.",
-   "do": "Phone se screen record: 3 command, 3 kaam. Instagram aur YouTube Shorts par daalo.",
-   "time": "30 min"
-  },
-  {
-   "id": "zo-top",
-   "work": "zama-os",
-   "type": "idea",
-   "title": "Sabse zyada use hone wale 10 tools upar",
-   "why": "1,030 tools hain, roz kaam wala 10 hi hai.",
-   "do": "Jo 10 tool tumne sabse zyada khole, unko home par 'mere tools' me daalo.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "zo-hindi",
-   "work": "zama-os",
-   "type": "idea",
-   "title": "Tools ko Roman Hindi me dhoondho",
-   "why": "Search English me hai, tum Roman Hindi me sochte ho.",
-   "do": "Har tool ke 3 Roman Hindi naam add karo - 'caption lambai' se bhi mile.",
-   "time": "2 ghante"
-  },
-  {
-   "id": "zo-weekly",
-   "work": "zama-os",
-   "type": "idea",
-   "title": "Har hafte ek naya tool",
-   "why": "1,030 ho gaye, par naya kuch nahi aa raha.",
-   "do": "Har Monday ek tool add karo jo tumne us hafte khud chaha ho.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "zs-test",
-   "work": "zama-share",
-   "type": "idea",
-   "title": "Do phone ka test likh ke karo",
-   "why": "App ban gaya par asli test nahi hua, isliye pata nahi chalta chalta hai ya nahi.",
-   "do": "Do phone lo, ek send ek receive, 5 step likho: connect, speed, background, stop, dobara.",
-   "time": "30 min"
-  },
-  {
-   "id": "zs-guide",
-   "work": "zama-share",
-   "type": "idea",
-   "title": "60 second ka guide video",
-   "why": "Naya banda app khol ke samajh nahi payega kya karna hai.",
-   "do": "Screen record: send wala phone, receive wala phone, QR scan, chal gaya.",
-   "time": "30 min"
-  },
-  {
-   "id": "zd-samples",
-   "work": "zama-designs",
-   "type": "idea",
-   "title": "3 free sample aur 5 DM",
-   "why": "Instagram band hai, isliye client Instagram se nahi aayega.",
-   "do": "Apne aas paas ki 5 dukanon ke naam lo, har ek ke liye ek free sample banao, WhatsApp par bhejo.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "zd-price",
-   "work": "zama-designs",
-   "type": "idea",
-   "title": "Ek price card image",
-   "why": "Client puchta hai kitne ka hai, har baar likhna padta hai.",
-   "do": "Thumbnail, poster, reels editing - teen rate wali ek image banao, wahi bhejo.",
-   "time": "30 min"
-  },
-  {
-   "id": "zd-portfolio",
-   "work": "zama-designs",
-   "type": "idea",
-   "title": "46 design ka ek PDF portfolio",
-   "why": "46 design bikhre pade hain, client ko dikhane layak ek file nahi hai.",
-   "do": "12 best design chuno, ek PDF banao, WhatsApp par bhejne layak 5 MB se kam.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "zd-fiverr",
-   "work": "zama-designs",
-   "type": "idea",
-   "title": "Fiverr par PAN ke bina kya ho sakta hai",
-   "why": "Gig PAN ke bina publish nahi hota, par profile zinda reh sakti hai.",
-   "do": "Fiverr par portfolio upload karo aur buyer request wale kaam dekho - publish ki zaroorat nahi.",
-   "time": "30 min"
-  },
-  {
-   "id": "wh-update",
-   "work": "zama-work-hub",
-   "type": "idea",
-   "title": "Hub aaj ke 3 update",
-   "why": "Hub 16 Dec par ruka hai, isliye naya kuch dikhata nahi.",
-   "do": "Aaj ke 3 update daalo: character APK, Kahani Ka Sabak, ye idea engine.",
-   "time": "20 min"
-  },
-  {
-   "id": "wh-count",
-   "work": "zama-work-hub",
-   "type": "idea",
-   "title": "'Kitna bacha hai' har kaam par",
-   "why": "Aadhe kaam par likha hai 'andaza nahi'.",
-   "do": "Har kaam par ek line: kitna bacha hai aur agla step kya hai.",
-   "time": "30 min"
-  },
-  {
-   "id": "c10-five",
-   "work": "class10",
-   "type": "idea",
-   "title": "Roz 5 sawaal, 10 minute",
-   "why": "Board February me hai aur padhai ruki hui hai.",
-   "do": "Ek question bank banao: roz 5 sawaal, jawab neeche, 10 minute me.",
-   "time": "20 min",
-   "p": 1
-  },
-  {
-   "id": "c10-chapter",
-   "work": "class10",
-   "type": "idea",
-   "title": "Sabse kamzor chapter pakdo",
-   "why": "Pata nahi kaunsa chapter sabse kamzor hai.",
-   "do": "Ek chapter ke 10 sawaal do, jitne galat - wahi tumhara kamzor chapter.",
-   "time": "30 min"
-  },
-  {
-   "id": "za-drafts",
-   "work": "zama-assistant",
-   "type": "idea",
-   "title": "YouTube drafts khatam karo",
-   "why": "Assistant ruka hua hai kyunki 3 cheezein adhoori hain.",
-   "do": "YouTube drafts, Google login test, end-to-end test - teeno ek din me nipta do.",
-   "time": "2 ghante"
-  },
-  {
-   "id": "se-audio",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "Game me chhota music loop",
-   "why": "Bina awaaz game soona lagta hai.",
-   "do": "Ek free loop daalo - sirf menu aur driving me.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "as-desc",
-   "work": "ahkam-seekho",
-   "type": "idea",
-   "title": "Description me library ka link",
-   "why": "Har video par 1,586 kitabon ka link ja sakta hai.",
-   "do": "Upload defaults me library ka link daal do - ek baar, phir har video me apne aap.",
-   "time": "10 min"
-  },
-  {
-   "id": "it-comment",
-   "work": "islam-ki-tareekh",
-   "type": "idea",
-   "title": "Comment me sawaal puchho",
-   "why": "Log dekh ke chale jate hain, comment nahi karte.",
-   "do": "Video ke end me ek sawaal puchho: 'Agla qissa kis Nabi ka?'",
-   "time": "5 min"
-  },
-  {
-   "id": "hl-whatsapp",
-   "work": "husaini-library",
-   "type": "idea",
-   "title": "WhatsApp par kitab bhejo",
-   "why": "Log kitab dhoondh ke bhi nahi padhte.",
-   "do": "Roz ek kitab chuno aur uske 3 line WhatsApp par bhejo, saath me link.",
-   "time": "15 min"
-  },
-  {
-   "id": "ks-title",
-   "work": "kahani-ka-sabak",
-   "type": "idea",
-   "title": "Title me genre likho",
-   "why": "Pata nahi kahani kis type ki hai.",
-   "do": "Title ka pattern: 'Kahani - Horror | Raat ka Mehmaan'",
-   "time": "10 min"
-  },
-  {
-   "id": "jv-memory",
-   "work": "jarvis",
-   "type": "idea",
-   "title": "Jarvis ko yaad rakho",
-   "why": "Har baar apna naam aur kaam dobara batana padta hai.",
-   "do": "Memory me tumhara naam, school, channels aur kaam likh do - ek baar.",
-   "time": "20 min"
-  },
-  {
-   "id": "se-gap-build",
-   "work": "street-empire",
-   "type": "gap",
-   "title": "Loading fix build me nahi hai",
-   "why": "Code me fix hai, par jo APK tumhare paas hai usme purana code hai. Isliye tum abhi bhi wahi purana bug dekh rahe ho.",
-   "do": "Naya APK banao aur wahi bhejo jo tumhare paas ho - purana build delete kar do.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "se-gap-test",
-   "work": "street-empire",
-   "type": "gap",
-   "title": "0.1.196 ka test result kabhi nahi aaya",
-   "why": "Do build aage badh gaye, par ek bhi phone par confirm nahi hua ki chalta hai.",
-   "do": "Ek build phone par kholo aur 3 line likho: kitne second me load hua, crash hua ya nahi, touch theek hai ya nahi.",
-   "time": "is hafte"
-  },
-  {
-   "id": "as-gap-insta",
-   "work": "ahkam-seekho",
-   "type": "gap",
-   "title": "Instagram par posting ruki hui hai",
-   "why": "Account recover hua tha, par 3 posts abhi bhi queue me pade hain. YouTube chal raha hai, Instagram nahi.",
-   "do": "Aaj ek post daalo - jo pehle se ready hai. Phir roz ek.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "as-gap-audit",
-   "work": "ahkam-seekho",
-   "type": "gap",
-   "title": "7 baje wali audit report ka kya hua",
-   "why": "Daily audit bana tha, par uski report kahan dikhti hai ye pakka nahi.",
-   "do": "Aaj ki report padho aur jo 3 cheezein sudhaarne ko likhi hon wo is hafte kar do.",
-   "time": "is hafte"
-  },
-  {
-   "id": "it-gap-unlisted",
-   "work": "islam-ki-tareekh",
-   "type": "gap",
-   "title": "3 purane Part videos unlisted pade hain",
-   "why": "Wo naye format se pehle ke hain, isliye chhupe hue hain - par unka content waste ja raha hai.",
-   "do": "Teeno ko naye format me remake karo; remake hone tak list me mat rakho.",
-   "time": "is hafte"
-  },
-  {
-   "id": "it-gap-wa",
-   "work": "islam-ki-tareekh",
-   "type": "gap",
-   "title": "WhatsApp channel nahi khula",
-   "why": "YouTube ke bahar bhi logon tak pahunchne ka sabse sasta rasta yahi hai.",
-   "do": "Phone se channel kholo - 5 minute ka kaam, phir har video ka link wahan daalo.",
-   "time": "is hafte"
-  },
-  {
-   "id": "ks-gap-kids",
-   "work": "kahani-ka-sabak",
-   "type": "gap",
-   "title": "Comments band hain kyunki channel 'Made for Kids' hai",
-   "why": "Isliye log kuch keh nahi sakte, aur tumhe pata nahi chalta kaunsi kahani chali.",
-   "do": "YouTube Studio > Settings > Channel > Audience: agar kahaniyan bade dekhne wale hain to 'Not made for kids' karo.",
-   "time": "is hafte"
-  },
-  {
-   "id": "ks-gap-empty",
-   "work": "kahani-ka-sabak",
-   "type": "gap",
-   "title": "Public par ek bhi video nahi dikhta",
-   "why": "Teen videos private hain, isliye channel khaali lagta hai - jo aaye wo subscribe nahi karega.",
-   "do": "Aaj ki story publish karo, phir channel page khol ke check karo ki dikh rahi hai.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "hl-gap-ocr",
-   "work": "husaini-library",
-   "type": "gap",
-   "title": "Scanned kitabon me search nahi chalta",
-   "why": "Log kitab kholte hain, kuch dhoondhte hain, nahi milta, chhod dete hain.",
-   "do": "Har scanned kitab par ek line: 'Ye scan hai, isme search nahi chalta' - confusion khatam.",
-   "time": "is hafte"
-  },
-  {
-   "id": "hl-gap-domain",
-   "work": "husaini-library",
-   "type": "gap",
-   "title": "husainilibrary.com nahi mila",
-   "why": "Teen baar try hua, Northwest ne reply nahi diya. Iska peecha chhodna hi theek hai.",
-   "do": "Domain chhodo - Vercel ka link hi har jagah daalo, wo hamesha chalega.",
-   "time": "is hafte"
-  },
-  {
-   "id": "jv-gap-apk",
-   "work": "jarvis",
-   "type": "gap",
-   "title": "Download button ka APK purana hai",
-   "why": "Jo APK install hota hai uske andar site v92 hai, jabki site ab v227 par hai. Naya banda teen hafte purana Jarvis chalata hai - link galat nahi, file purani hai.",
-   "do": "Naya APK banao jo current site (v227) ko wrap kare, aur usi button se serve karo. Link badalne ki zaroorat nahi.",
-   "time": "is hafte",
-   "p": 0
-  },
-  {
-   "id": "jv-gap-test",
-   "work": "jarvis",
-   "type": "gap",
-   "title": "Naya Jarvis phone par test nahi hua",
-   "why": "v227 ka talk system badla hai, par asli phone par ek baar bhi nahi chala.",
-   "do": "5 minute ka test: 'Jarvis suno', ek app kholo, ek sawaal puchho - teeno ka result likho.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "zo-gap-16",
-   "work": "zama-os",
-   "type": "gap",
-   "title": "1.6 ka kaam ruka hua hai",
-   "why": "Network-first ka change pending hai, isliye purana cached page kabhi kabhi dikh sakta hai.",
-   "do": "1.6 ka ek kaam aaj: BUILD stamp check fail hone par page reload kare.",
-   "time": "is hafte"
-  },
-  {
-   "id": "zs-gap-test",
-   "work": "zama-share",
-   "type": "gap",
-   "title": "Do phone ka asli test nahi hua",
-   "why": "App ka pura matlab hi do phone hai, aur wahi ek cheez kabhi test nahi hui.",
-   "do": "Aaj 15 minute: ek phone send, ek receive, ek page kholo - chala ya nahi.",
-   "time": "is hafte"
-  },
-  {
-   "id": "zd-gap-insta",
-   "work": "zama-designs",
-   "type": "gap",
-   "title": "Instagram account band hai",
-   "why": "Bina Instagram ke freelance ka koi rasta nahi - client wahi dekhta hai.",
-   "do": "Naya account phone se banao, 3 din me 9 post daalo, phir DM shuru.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "zd-gap-truelancer",
-   "work": "zama-designs",
-   "type": "gap",
-   "title": "Truelancer par 2 gig reject hue, reply nahi aaya",
-   "why": "Support ko mail gaya tha, jawab nahi aaya. Beech me 4 din nikal gaye.",
-   "do": "Aaj support ko dobara likho, aur saath me 3 projects par apply karo - gig ke bina bhi apply hota hai.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "wh-gap-stale",
-   "work": "zama-work-hub",
-   "type": "gap",
-   "title": "Hub 16 Dec par ruka hai",
-   "why": "Jo site sab kaam dikhati hai wo do din purani hai - isliye wo sach nahi bol rahi.",
-   "do": "Aaj ke 3 update daalo aur 'aakhri update' ki date badal do.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "c10-gap",
-   "work": "class10",
-   "type": "gap",
-   "title": "Practice sawaal kabhi nahi kiye",
-   "why": "Padhai ho gayi par ek bhi sawaal khud nahi solve kiya - board me wahi fasata hai.",
-   "do": "Aaj 5 sawaal solve karo, time lagao, phir dekho kitne sahi hue.",
-   "time": "is hafte"
-  },
-  {
-   "id": "se-gap-itch",
-   "work": "street-empire",
-   "type": "gap",
-   "title": "itch page aur tumhare APK me farak hai",
-   "why": "itch par 0.1.209 hai, tumhare paas jo APK hai wo usse alag build hai.",
-   "do": "Dono ko ek build par lao - jo tum khelte ho wahi log bhi khlein.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "se-push-char",
-   "work": "street-empire",
-   "type": "push",
-   "title": "Character ka look sabse zyada notice hota hai",
-   "do": "Aaj ka safed sher wala character test 2-3 screenshot me Instagram par daalo, caption me puchho 'kaisa laga'. Ye tumhara sabse zyada dekha jane wala post ban sakta hai.",
-   "time": "is hafte"
-  },
-  {
-   "id": "as-push-practical",
-   "work": "ahkam-seekho",
-   "type": "push",
-   "title": "Practical masail wala rule chal raha hai",
-   "do": "Naye rule ke baad jo videos aayi hain unke views compare karo - jo topic sabse zyada chala, usi ke 5 aur banao.",
-   "time": "is hafte"
-  },
-  {
-   "id": "it-push-format",
-   "work": "islam-ki-tareekh",
-   "type": "push",
-   "title": "Naya tafseel wala format sahi ja raha hai",
-   "do": "Ashab-e-Fil wale format me 5 aur qisse banao - source chip aur MASHHOOR RIWAYAT label wahi rakho.",
-   "time": "is hafte"
-  },
-  {
-   "id": "hl-push-count",
-   "work": "husaini-library",
-   "type": "push",
-   "title": "1,586 kitabein tumhara sabse bada asset hai",
-   "do": "Har video ki description aur Instagram bio me library ka link + kitabon ki ginti daalo. Number hi logon ko kheenchta hai.",
-   "time": "is hafte",
-   "p": 1
-  },
-  {
-   "id": "jv-push-voice",
-   "work": "jarvis",
-   "type": "push",
-   "title": "Charon awaaz fix ho gayi",
-   "do": "Awaaz ka 20 second demo record karo - 'Jarvis suno, YouTube kholo' - aur wo clip Instagram par daalo.",
-   "time": "is hafte"
-  },
-  {
-   "id": "zo-push-offline",
-   "work": "zama-os",
-   "type": "push",
-   "title": "1,030 tools offline chalta hai",
-   "do": "Ye baat kisi ko pata nahi. Ek post: 'mera phone bina internet 1,030 tools chalata hai' + APK link.",
-   "time": "is hafte"
-  },
-  {
-   "id": "zd-push-portfolio",
-   "work": "zama-designs",
-   "type": "push",
-   "title": "46 design ready hain",
-   "do": "Portfolio pehle se ready hai - ab sirf dikhana baaki hai. Ek PDF banao aur har naye client ko wahi bhejo.",
-   "time": "is hafte"
-  },
-  {
-   "id": "ks-push-slate",
-   "work": "kahani-ka-sabak",
-   "type": "push",
-   "title": "Roz ka slate set hai",
-   "do": "Genres tay hain (moral, horror, mystery, suspense) - inme se jo genre sabse zyada chala uske 5 aur banao.",
-   "time": "is hafte"
-  },
-  {
-   "id": "c10-push-exam",
-   "work": "class10",
-   "type": "push",
-   "title": "15 chapter ho chuke hain",
-   "do": "Aadha kaam ho chuka hai. Roz 10 minute ka revision hi bacha hai - wahi shuru karo.",
-   "time": "is hafte"
-  },
-  {
-   "id": "zs-push-simple",
-   "work": "zama-share",
-   "type": "push",
-   "title": "Do button wala design sahi hai",
-   "do": "SEND aur RECEIVE - isse simple kuch nahi. Guide video me sirf yahi dikhao, feature list mat dikhao.",
-   "time": "is hafte"
-  },
-  {
-   "id": "wh-push-app",
-   "work": "zama-work-hub",
-   "type": "push",
-   "title": "Hub ka apna APK hai",
-   "do": "Ye baat logon ko dikhao: tumhara pura kaam ek app me, offline. Ek screenshot kaafi hai.",
-   "time": "is hafte"
-  },
-  {
-   "id": "as-push-library",
-   "work": "ahkam-seekho",
-   "type": "push",
-   "title": "Library ka link videos me ja raha hai",
-   "do": "Jo log masail dhoondh ke aate hain wo kitabein bhi padhna chahte hain - ye cross-promo chal raha hai, isko har video me rakho.",
-   "time": "is hafte"
-  },
-  {
-   "id": "pr-changelog",
-   "work": "street-empire",
-   "type": "program",
-   "title": "Build se changelog",
-   "problem": "Har build ke baad player ko batana padta hai kya badla - aur ye kaam hamesha bhool jata hai.",
-   "cost": "₹0 - GitHub ke commits se ek static page banta hai, GitHub Pages par free.",
-   "use": "Haan - Street Empire har hafte build karta hai, isliye har hafte kaam aayega.",
-   "p": 0
-  },
-  {
-   "id": "pr-comment-topic",
-   "work": "ahkam-seekho",
-   "type": "program",
-   "title": "Comment se topic",
-   "problem": "Comments me sawaal aate hain par unse video ka topic banane me 20 minute roz jate hain.",
-   "cost": "₹0 - comments paste karo, tool rule se 20 topic + title + hashtag bana de. Koi AI key nahi.",
-   "use": "Haan - roz 2 video banate ho, topic har din chahiye.",
-   "p": 1
-  },
-  {
-   "id": "pr-story-bank",
-   "work": "kahani-ka-sabak",
-   "type": "program",
-   "title": "60 kahani ka plot bank",
-   "problem": "Roz nayi kahani sochna sabse mushkil kaam hai, aur ek din soch na pao to series ruk jati hai.",
-   "cost": "₹0 - ek page, 60 plot, har ek par 3 act ka structure. Local browser me chalta hai.",
-   "use": "Haan - roz ek story chahiye, isliye 60 din ka stock."
-  },
-  {
-   "id": "pr-thumb-test",
-   "work": "ahkam-seekho",
-   "type": "program",
-   "title": "Thumbnail A/B",
-   "problem": "Ek thumbnail se pata nahi chalta kaunsa chalta hai, aur CTR girta rehta hai.",
-   "cost": "₹0 - do thumbnail upload, 3 din baad CTR compare, jeetne wala rakho. Sirf ek page.",
-   "use": "Haan - har video par thumbnail chahiye."
-  },
-  {
-   "id": "pr-price-card",
-   "work": "zama-designs",
-   "type": "program",
-   "title": "Price card maker",
-   "problem": "Client har baar puchta hai kitne ka hai, aur har baar type karna padta hai.",
-   "cost": "₹0 - naam, rate aur 3 service daalo, ready image mil jaye.",
-   "use": "Haan - jab bhi koi puchhe, turant bhej do."
-  },
-  {
-   "id": "pr-exam5",
-   "work": "class10",
-   "type": "program",
-   "title": "Roz 5 sawaal",
-   "problem": "Board February me hai aur practice bilkul nahi ho rahi.",
-   "cost": "₹0 - question bank JSON me, roz 5 sawaal, jawab aur timer.",
-   "use": "Haan - exam tak roz 10 minute."
-  },
-  {
-   "id": "pr-bookreel",
-   "work": "husaini-library",
-   "type": "program",
-   "title": "Kitab se reel",
-   "problem": "Library me 1,586 kitabein hain par unka koi reel nahi bana.",
-   "cost": "₹0 - kitab ka paragraph paste karo, 45 second ka reel script (hook, 3 line, end line) mil jaye.",
-   "use": "Haan - hafte me 3 reel bana sakte ho."
-  },
-  {
-   "id": "pr-poster",
-   "work": "zama-designs",
-   "type": "program",
-   "title": "Dukan poster maker",
-   "problem": "Chhote dukandar ko poster chahiye hota hai par designer ka paisa nahi hota.",
-   "cost": "₹0 - dukan ka naam, offer aur number daalo, poster text layout mil jaye.",
-   "use": "Haan - ye tumhara free sample ban sakta hai jo client ko bhejo."
-  },
-  {
-   "id": "pr-weekly",
-   "work": "zama-work-hub",
-   "type": "program",
-   "title": "Hafte ka review",
-   "problem": "34 kaam hain, pata nahi kis par is hafte kaam hua aur kis par nahi.",
-   "cost": "₹0 - Work Hub ke data se ek page: is hafte kaunse kaam aage badhe, kaunse ruke.",
-   "use": "Haan - har Ravivar 5 minute me pata chal jayega kahan atke ho."
-  },
-  {
-   "id": "pr-apkcheck",
-   "work": "zama-os",
-   "type": "program",
-   "title": "APK check",
-   "problem": "Tumhare paas 10 se zyada APK hain; pata nahi kaunsa naya hai, kaunsa purana, kaunsa signed hai.",
-   "cost": "₹0 - APK drop karo, version, size, minSdk aur signing bata de (browser me hi).",
-   "use": "Haan - har naye build par."
-  },
-  {
-   "id": "pr-linkcheck",
-   "work": "zama-work-hub",
-   "type": "program",
-   "title": "Link checker",
-   "problem": "12 sites aur 20 links hain; ek toota link mahino tak pata nahi chalta.",
-   "cost": "₹0 - roz ek baar saare links check, jo fail ho wo laal me.",
-   "use": "Haan - ek toota link hi client ko wapas bhej deta hai."
-  },
-  {
-   "id": "pr-titlebank",
-   "work": "ahkam-seekho",
-   "type": "program",
-   "title": "Title + hashtag bank",
-   "problem": "Roz title aur hashtag sochne me time jata hai.",
-   "cost": "₹0 - topic daalo, 10 title aur 15 hashtag mil jayein, sab Roman Hindi.",
-   "use": "Haan - roz 2 video ke liye."
-  },
-  {
-   "id": "pr-failog",
-   "work": "jarvis",
-   "type": "program",
-   "title": "Command fail log",
-   "problem": "300 command hain par pata nahi kaunsi asli me kaam karti hain.",
-   "cost": "₹0 - app me chhota log jo fail hui command save kare, phir list banti jaye.",
-   "use": "Haan - jab tak 300 me se 50 pakke na ho jayein."
-  },
-  {
-   "id": "pr-kitablist",
-   "work": "husaini-library",
-   "type": "program",
-   "title": "Mauzu ke hisaab se list",
-   "problem": "1,586 kitabein hain par naya banda kya padhe pata nahi.",
-   "cost": "₹0 - mauzu chuno, 10 kitab + 1 line review mil jaye.",
-   "use": "Haan - har hafte ek list Instagram par daal sakte ho."
-  },
-  {
-   "id": "se-rain",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "Baarish aur raat",
-   "why": "Baarish wala mausam game ko naya bana deta hai aur screenshot bhi sundar aate hain.",
-   "do": "Ek din ka baarish cycle aur raat ka time - dono free hain, sirf lighting badalni hai.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "se-missions",
-   "work": "street-empire",
-   "type": "idea",
-   "title": "Pehle 3 story mission ka naam",
-   "why": "Player ko pata nahi kya karna hai, isliye khelta hi nahi.",
-   "do": "3 mission ke naam aur ek line ka kaam likh do - screen par dikhe.",
-   "time": "40 min"
-  },
-  {
-   "id": "as-shorts-hook",
-   "work": "ahkam-seekho",
-   "type": "idea",
-   "title": "Pehla 3 second: sawaal",
-   "why": "Shorts me log 3 second me nikal jate hain.",
-   "do": "Har video ki shuruaat sawaal se karo: 'Namaz me haath kahan bandhe?'",
-   "time": "10 min"
-  },
-  {
-   "id": "as-poster",
-   "work": "ahkam-seekho",
-   "type": "idea",
-   "title": "Hafte ka poster",
-   "why": "Ek poster jisme hafte ke 14 topic likhe hon - log poore hafte wapas aate hain.",
-   "do": "Ek image banao, Instagram par Sunday daalo.",
-   "time": "30 min"
-  },
-  {
-   "id": "it-ayat",
-   "work": "islam-ki-tareekh",
-   "type": "idea",
-   "title": "Aayat chhoti aur neeche",
-   "why": "Tumhara rule hai aayat chhoti mid-video - ab check karo ki mobile par padhi ja rahi hai.",
-   "do": "Aaj ki video phone par dekho aur batao aayat padhne layak hai ya nahi.",
-   "time": "10 min"
-  },
-  {
-   "id": "ks-thumb",
-   "work": "kahani-ka-sabak",
-   "type": "idea",
-   "title": "Thumbnail me sirf ek chehra",
-   "why": "Do chehre hone se chhote screen par kuch samajh nahi aata.",
-   "do": "Har thumbnail me ek chehra, ek rang, 3 shabd.",
-   "time": "20 min"
-  },
-  {
-   "id": "hl-audio",
-   "work": "husaini-library",
-   "type": "idea",
-   "title": "Read ki speed",
-   "why": "Urdu awaaz tez lagti hai to log chhod dete hain.",
-   "do": "Read me 0.8x aur 1.2x ka button lagao.",
-   "time": "30 min"
-  },
-  {
-   "id": "jv-list",
-   "work": "jarvis",
-   "type": "idea",
-   "title": "Kaam karne wale 20 command ki list",
-   "why": "300 command hain par tum 20 hi bolte ho.",
-   "do": "Ek page: jo 20 command roz kaam aati hain, unki list phone par chipka do.",
-   "time": "15 min"
-  },
-  {
-   "id": "zo-backup",
-   "work": "zama-os",
-   "type": "idea",
-   "title": "Tools ka data export",
-   "why": "Browser me data hai, phone badla to sab gaya.",
-   "do": "Ek button: sab data ek JSON file me download.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "zs-name",
-   "work": "zama-share",
-   "type": "idea",
-   "title": "Naam se hi kaam samajh aaye",
-   "why": "'Zama Share' sun ke pata nahi chalta internet share hota hai.",
-   "do": "Home screen par ek line: 'Ek phone ka internet doosre phone me'.",
-   "time": "10 min"
-  },
-  {
-   "id": "wh-today",
-   "work": "zama-work-hub",
-   "type": "idea",
-   "title": "Sabse upar 'aaj ka kaam'",
-   "why": "34 kaam hain, roz kholne par pata nahi kahan se shuru karo.",
-   "do": "Hub ke top par ek card: aaj ka 1 kaam, ek line me.",
-   "time": "30 min"
-  },
-  {
-   "id": "c10-formula",
-   "work": "class10",
-   "type": "idea",
-   "title": "Formula card ek page par",
-   "why": "Har chapter ke formula alag jagah hain, exam se pehle dhoondhne padte hain.",
-   "do": "Ek page par saare Math formula, chapter ke hisaab se.",
-   "time": "1 ghanta"
-  },
-  {
-   "id": "se-push-cars",
-   "work": "street-empire",
-   "type": "push",
-   "title": "13 gaadi ka fleet ready hai",
-   "do": "Itni gaadiyan ban chuki hain - inka ek screenshot post banao, 'kaunsi pasand aayi' puchho.",
-   "time": "is hafte"
-  },
-  {
-   "id": "as-push-sunday",
-   "work": "ahkam-seekho",
-   "type": "push",
-   "title": "Sunday ka 1:30 slot khaali reh jata hai",
-   "do": "Sunday ka teesra video hi sabse zyada dekha jata hai - usko hamesha bharna.",
-   "time": "is hafte"
-  },
-  {
-   "id": "it-push-thumb",
-   "work": "islam-ki-tareekh",
-   "type": "push",
-   "title": "Har video ka thumbnail ek jaisa hai",
-   "do": "Ek jaisa thumbnail channel ko pehchaan deta hai - isi style ko 20 video tak na badlo.",
-   "time": "is hafte"
-  },
-  {
-   "id": "ks-push-genre",
-   "work": "kahani-ka-sabak",
-   "type": "push",
-   "title": "Char genre ka mix chal raha hai",
-   "do": "Horror sabse zyada chalta hai - usko hafte me 3 din do, baaki 4 me moral aur mystery.",
-   "time": "is hafte"
-  },
-  {
-   "id": "jv-push-english",
-   "work": "jarvis",
-   "type": "push",
-   "title": "Jarvis ka jawab Hindi me, text English me",
-   "do": "Ye mix tumne hi tay kiya tha - isko har jagah same rakho, beech me mat badlo.",
-   "time": "is hafte"
-  },
-  {
-   "id": "hl-push-read",
-   "work": "husaini-library",
-   "type": "push",
-   "title": "Read button ka male Urdu voice tumne chuna",
-   "do": "Wo awaaz hi rakho - har kitab par same awaaz, warna log confuse hote hain.",
-   "time": "is hafte"
-  },
-  {
-   "id": "pr-streak",
-   "work": "class10",
-   "type": "program",
-   "title": "Padhai ka streak",
-   "problem": "Roz 10 minute padhne ka mann nahi karta, aur bina streak ke bhool jate ho.",
-   "cost": "₹0 - ek page jo roz ka tick rakhe, 7 din ka streak dikhaye.",
-   "use": "Haan - February tak roz."
-  },
-  {
-   "id": "pr-script",
-   "work": "islam-ki-tareekh",
-   "type": "program",
-   "title": "Qissa script builder",
-   "problem": "Har qisse ka script likhne me 1 ghanta jata hai, aur source bhool jate hain.",
-   "cost": "₹0 - qissa chuno, structure (hook, waqia, aayat, sabak) aur source ke naam mil jayein.",
-   "use": "Haan - roz ek qissa chahiye."
-  },
-  {
-   "id": "pr-insta-plan",
-   "work": "ahkam-seekho",
-   "type": "program",
-   "title": "Instagram ka 7 din plan",
-   "problem": "Instagram chal raha hai par plan nahi, isliye posting ruk jati hai.",
-   "cost": "₹0 - 7 din ka post plan, har din ka type aur caption.",
-   "use": "Haan - posting resume karni hai."
-  },
-  {
-   "id": "pr-data",
-   "work": "husaini-library",
-   "type": "program",
-   "title": "Library ka daily report",
-   "problem": "Pata nahi roz kitne log aate hain aur kaunsi kitab khulti hai.",
-   "cost": "₹0 - ek page jo roz ka number dikhaye (Vercel ke free logs se).",
-   "use": "Haan - isse pata chalega kaunsi kitab popular hai."
-  },
-  {
-   "id": "pr-jarvis-cmd",
-   "work": "jarvis",
-   "type": "program",
-   "title": "Command tester",
-   "problem": "300 command hain, ek ek phone par bol ke check karna mushkil hai.",
-   "cost": "₹0 - list se command chuno, app bole, tum bolo 'sahi/galat', list apne aap saaf hoti jaye.",
-   "use": "Haan - jab tak 300 check na ho jayein."
-  }
- ]
+  "scope": "Only ideas tied to a fact and source in data.json.",
+  "items": [
+    {
+      "id": "se-changelog",
+      "work": "street-empire",
+      "type": "idea",
+      "title": "Build ke saath chhota update note",
+      "why": "Public page par current Android version dikh raha hai. Har build ke saath 2 line ka change note dena aasaan hoga.",
+      "do": "Download ke paas 2 line likho: naya kya hai aur kis version ke liye hai.",
+      "time": "15 min",
+      "p": 1,
+      "factId": "se-version",
+      "source": "https://zamacity.itch.io/street-empire"
+    },
+    {
+      "id": "se-first5",
+      "work": "street-empire",
+      "type": "idea",
+      "title": "Pehle mission ka chhota guide",
+      "why": "Public page par pehle do story missions playable hain. Ek chhota guide naya player ko shuru karne me madad karega.",
+      "do": "Map kholo, mission marker tak pahunchne aur pehla objective karne ke 3 seedhe steps likho.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "se-missions",
+      "source": "https://zamacity.itch.io/street-empire"
+    },
+    {
+      "id": "se-photomode",
+      "work": "street-empire",
+      "type": "idea",
+      "title": "Game ke andar photo mode",
+      "why": "Open-world city me apne gameplay ke screenshots lena share karne layak hai.",
+      "do": "Camera ko rokne, UI chhupane aur screenshot save karne ka ek simple mode socho.",
+      "time": "30 min",
+      "p": 1,
+      "factId": "se-open-world",
+      "source": "https://zamacity.itch.io/street-empire"
+    },
+    {
+      "id": "se-missions",
+      "work": "street-empire",
+      "type": "idea",
+      "title": "Mission objective ek jagah dikhao",
+      "why": "Page par missions aur map marker ka zikr hai. Objective ko screen par saaf rakhna player ko agla step samjha sakta hai.",
+      "do": "Mission shuru hote waqt ek line ka objective aur map marker ka rang dikhao.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "se-missions",
+      "source": "https://zamacity.itch.io/street-empire"
+    },
+    {
+      "id": "as-bank",
+      "work": "ahkam-seekho",
+      "type": "idea",
+      "title": "Wuzu ke shak par 3 chhote sawal",
+      "why": "Public short me wuzu tootne ke shak ka qaida samjhaya gaya hai. Chhote sawal-jawab se ek baat ek baar me samajh aayegi.",
+      "do": "Isi topic se 3 sawal chuno; har jawab ke saath uska ruling reference rakho.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "as-wuzu-short",
+      "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+    },
+    {
+      "id": "as-pinned",
+      "work": "ahkam-seekho",
+      "type": "idea",
+      "title": "Agla masla chunne ke liye ek comment sawal",
+      "why": "Short ki description viewers se wuzu ke shak ke baare me comment mangti hai. Isi topic par agla sawal lena ek seedha follow-up hai.",
+      "do": "Pinned comment me ek hi chhota sawal rakho, jaise kis surat ka qaida aur chahiye.",
+      "time": "10 min",
+      "p": 1,
+      "factId": "as-comments",
+      "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+    },
+    {
+      "id": "as-thumb",
+      "work": "ahkam-seekho",
+      "type": "idea",
+      "title": "Ek short ke do thumbnail",
+      "why": "Public short ek specific practical masle par hai. Do saaf thumbnail options banana topic ko dekhne me aasaan kar sakta hai.",
+      "do": "Ek me masle ka sawal, doosre me chhota jawab rakho; dono me hawala padhne layak rahe.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "as-wuzu-short",
+      "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+    },
+    {
+      "id": "as-shorts-hook",
+      "work": "ahkam-seekho",
+      "type": "idea",
+      "title": "Agla short sawal se kholo",
+      "why": "Public wuzu short ka title seedha sawal puchta hai. Aisa hook topic turant saaf karta hai.",
+      "do": "Agla practical masla ek line ke sawal se shuru karo, phir seedha qaida batao.",
+      "time": "10 min",
+      "p": 1,
+      "factId": "as-wuzu-short",
+      "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+    },
+    {
+      "id": "it-playlist",
+      "work": "islam-ki-tareekh",
+      "type": "idea",
+      "title": "Qisse ki playlist ko saaf naam do",
+      "why": "Public Dawud aur Jalut short me kai Quran references hain. Playlist se related qisse ek jagah mil sakte hain.",
+      "do": "Quran ke qisson ki playlist banao aur har video ka title ek hi tarah likho.",
+      "time": "15 min",
+      "p": 1,
+      "factId": "ikt-dawud-video",
+      "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
+    },
+    {
+      "id": "it-next",
+      "work": "islam-ki-tareekh",
+      "type": "idea",
+      "title": "Hawalon ka chhota end card",
+      "why": "Public video description me Quran ke hawale listed hain. Screen par ek chhota source card in hawalon ko dekhna aasaan karega.",
+      "do": "Video ke end me 2 second ke liye surah aur ayat ke hawale ek saaf card par dikhao.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "ikt-dawud-video",
+      "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
+    },
+    {
+      "id": "it-comment",
+      "work": "islam-ki-tareekh",
+      "type": "idea",
+      "title": "Qisse ke baad ek yaad-dasht sawal",
+      "why": "Public short description poochti hai ki dekhne wale ne Dawud ka waqia pehle suna tha ya nahi. Ek focused sawal baat shuru kar sakta hai.",
+      "do": "Agli video ke end me qisse se juda ek seedha sawal puchho.",
+      "time": "10 min",
+      "p": 1,
+      "factId": "ikt-comment",
+      "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
+    },
+    {
+      "id": "hl-list",
+      "work": "husaini-library",
+      "type": "idea",
+      "title": "Mauzu ke hisaab se 10 kitab",
+      "why": "Public catalog me 1,767 books aur History category dikh rahi hai. Chhoti curated list se catalog explore karna aasaan hoga.",
+      "do": "History se shuru karke 10 kitab chuno, har kitab ke saath ek line ka parichay likho.",
+      "time": "30 min",
+      "p": 1,
+      "factId": "hl-catalog",
+      "source": "https://zama-shai-book-library.edgeone.app/books.html?cb=20261219103000"
+    },
+    {
+      "id": "hl-share",
+      "work": "husaini-library",
+      "type": "idea",
+      "title": "Har kitab ka seedha share link",
+      "why": "Catalog me bahut si kitab ke titles listed hain. Title ke saath copy-link dene se padhne wali kitab share karna aasaan hoga.",
+      "do": "Book title ke paas Copy link button ka simple layout banao.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "hl-catalog",
+      "source": "https://zama-shai-book-library.edgeone.app/books.html?cb=20261219103000"
+    },
+    {
+      "id": "jv-routine",
+      "work": "jarvis",
+      "type": "idea",
+      "title": "Routine ke 3 ready example",
+      "why": "Public JARVIS page automation routines ko feature ke taur par list karta hai. Example se naya user feature samajh sakta hai.",
+      "do": "Ek guide me routine banane aur chalane ke 3 generic example dikhao.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "jarvis-routines",
+      "source": "https://jarvis-sigma-lac.vercel.app/"
+    },
+    {
+      "id": "jv-demo",
+      "work": "jarvis",
+      "type": "idea",
+      "title": "Quick actions ka chhota demo",
+      "why": "Public page quick actions aur voice app-control dikhata hai. Chhota demo in dono tareeqon ko saaf bata sakta hai.",
+      "do": "20 second ka clip banao: ek tap action, ek voice command, ek result.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "jarvis-quick-actions",
+      "source": "https://jarvis-sigma-lac.vercel.app/"
+    },
+    {
+      "id": "jv-list",
+      "work": "jarvis",
+      "type": "idea",
+      "title": "Popular commands ki ek-page list",
+      "why": "Public page me command centre aur quick actions hain. Ek chhoti list se log pehle se jaan sakte hain kya bolna hai.",
+      "do": "5 public examples chuno aur unke saamne expected action likho.",
+      "time": "15 min",
+      "p": 1,
+      "factId": "jarvis-quick-actions",
+      "source": "https://jarvis-sigma-lac.vercel.app/"
+    },
+    {
+      "id": "zo-hindi",
+      "work": "zama-os",
+      "type": "idea",
+      "title": "Tools ke liye Roman Hindi search alfaaz",
+      "why": "Public page me caption, text, ginti aur format jaise kaam hain. Roman Hindi synonyms se tool dhoondhna tez ho sakta hai.",
+      "do": "Har category ke 3 chhote search examples likho aur jo fit ho use add karo.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "zo-tools",
+      "source": "https://zamaos.vercel.app/"
+    },
+    {
+      "id": "zo-weekly",
+      "work": "zama-os",
+      "type": "idea",
+      "title": "Ek tool ka ek seedha example",
+      "why": "Public page roz ke practical tools dikhata hai. Ek example se har tool ka use jaldi samajh aata hai.",
+      "do": "Caption ya text-cleaning tool me ek input aur output example jodo.",
+      "time": "15 min",
+      "p": 1,
+      "factId": "zo-tools",
+      "source": "https://zamaos.vercel.app/"
+    },
+    {
+      "id": "zo-backup",
+      "work": "zama-os",
+      "type": "idea",
+      "title": "Saved data ka export option",
+      "why": "Public page kehta hai sign-in se saved data sync hota hai. Downloadable export us data ki ek aur portable copy de sakta hai.",
+      "do": "Favourites aur settings ke liye ek JSON export button ka mockup banao.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "zo-sync",
+      "source": "https://zamaos.vercel.app/"
+    },
+    {
+      "id": "zs-guide",
+      "work": "zama-share",
+      "type": "idea",
+      "title": "SEND aur RECEIVE ka 60-second guide",
+      "why": "Public page QR ya address-code se SEND/RECEIVE ka flow dikhata hai. Chhota guide pehle steps ko saaf kar sakta hai.",
+      "do": "Ek screen recording ka outline likho: SEND, QR dikhana, RECEIVE, code scan, join.",
+      "time": "20 min",
+      "p": 1,
+      "factId": "zs-flow",
+      "source": "https://zama-share.vercel.app/"
+    },
+    {
+      "id": "zs-name",
+      "work": "zama-share",
+      "type": "idea",
+      "title": "Wi-Fi ki shart ko Download ke paas dikhao",
+      "why": "Public page is build ke liye same Wi-Fi ki shart batata hai. Isse pehle dikhane se user ko limit saaf pata chalegi.",
+      "do": "Download button ke upar ek short note rakho: dono phones same Wi-Fi par hone chahiye.",
+      "time": "10 min",
+      "p": 1,
+      "factId": "zs-limit",
+      "source": "https://zama-share.vercel.app/"
+    }
+  ]
 }

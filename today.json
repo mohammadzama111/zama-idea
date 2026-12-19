@@ -3,76 +3,55 @@
  "day": {
   "date": "2026-12-19",
   "n": 3,
-  "dataAsOf": "2026-12-17",
+  "dataAsOf": "2026-12-19",
   "ideas": [
    {
-    "id": "zd-portfolio",
-    "work": "zama-designs",
+    "id": "hl-list",
+    "work": "husaini-library",
     "type": "idea",
-    "title": "46 design ka ek PDF portfolio",
-    "why": "46 design bikhre pade hain, client ko dikhane layak ek file nahi hai.",
-    "do": "12 best design chuno, ek PDF banao, WhatsApp par bhejne layak 5 MB se kam.",
-    "time": "1 ghanta"
-   },
-   {
-    "id": "as-reply",
-    "work": "ahkam-seekho",
-    "type": "idea",
-    "title": "Comment ka jawab video me",
-    "why": "Jo sawaal 3 baar aaya wo video banane layak hai.",
-    "do": "Hafte ke comments padho, jo sawaal repeat ho usko agle hafte ka topic banao.",
-    "time": "20 min"
+    "title": "Mauzu ke hisaab se 10 kitab",
+    "why": "Public catalog me 1,767 books aur History category dikh rahi hai. Chhoti curated list se catalog explore karna aasaan hoga.",
+    "do": "History se shuru karke 10 kitab chuno, har kitab ke saath ek line ka parichay likho.",
+    "time": "30 min",
+    "p": 1,
+    "factId": "hl-catalog",
+    "source": "https://zama-shai-book-library.edgeone.app/books.html?cb=20261219103000"
    },
    {
     "id": "zs-name",
     "work": "zama-share",
     "type": "idea",
-    "title": "Naam se hi kaam samajh aaye",
-    "why": "'Zama Share' sun ke pata nahi chalta internet share hota hai.",
-    "do": "Home screen par ek line: 'Ek phone ka internet doosre phone me'.",
-    "time": "10 min"
-   }
-  ],
-  "gaps": [
+    "title": "Wi-Fi ki shart ko Download ke paas dikhao",
+    "why": "Public page is build ke liye same Wi-Fi ki shart batata hai. Isse pehle dikhane se user ko limit saaf pata chalegi.",
+    "do": "Download button ke upar ek short note rakho: dono phones same Wi-Fi par hone chahiye.",
+    "time": "10 min",
+    "p": 1,
+    "factId": "zs-limit",
+    "source": "https://zama-share.vercel.app/"
+   },
    {
-    "id": "se-gap-itch",
+    "id": "se-first5",
     "work": "street-empire",
-    "type": "gap",
-    "title": "itch page aur tumhare APK me farak hai",
-    "why": "itch par 0.1.209 hai, tumhare paas jo APK hai wo usse alag build hai.",
-    "do": "Dono ko ek build par lao - jo tum khelte ho wahi log bhi khlein.",
-    "time": "is hafte",
-    "p": 1
+    "type": "idea",
+    "title": "Pehle mission ka chhota guide",
+    "why": "Public page par pehle do story missions playable hain. Ek chhota guide naya player ko shuru karne me madad karega.",
+    "do": "Map kholo, mission marker tak pahunchne aur pehla objective karne ke 3 seedhe steps likho.",
+    "time": "20 min",
+    "p": 1,
+    "factId": "se-missions",
+    "source": "https://zamacity.itch.io/street-empire"
    }
   ],
-  "push": [
-   {
-    "id": "it-push-format",
-    "work": "islam-ki-tareekh",
-    "type": "push",
-    "title": "Naya tafseel wala format sahi ja raha hai",
-    "do": "Ashab-e-Fil wale format me 5 aur qisse banao - source chip aur MASHHOOR RIWAYAT label wahi rakho.",
-    "time": "is hafte"
-   }
-  ],
-  "programs": [
-   {
-    "id": "pr-exam5",
-    "work": "class10",
-    "type": "program",
-    "title": "Roz 5 sawaal",
-    "problem": "Board February me hai aur practice bilkul nahi ho rahi.",
-    "cost": "₹0 - question bank JSON me, roz 5 sawaal, jawab aur timer.",
-    "use": "Haan - exam tak roz 10 minute."
-   }
-  ],
+  "gaps": [],
+  "push": [],
+  "programs": [],
   "focus": {
-   "id": "se-gap-itch",
-   "work": "street-empire",
-   "title": "itch page aur tumhare APK me farak hai",
-   "text": "Dono ko ek build par lao - jo tum khelte ho wahi log bhi khlein."
+   "id": "hl-list",
+   "work": "husaini-library",
+   "title": "Mauzu ke hisaab se 10 kitab",
+   "text": "History se shuru karke 10 kitab chuno, har kitab ke saath ek line ka parichay likho."
   },
-  "remaining": 97,
+  "remaining": 18,
   "exhausted": false
  }
 }

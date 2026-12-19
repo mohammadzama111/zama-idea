@@ -1,58 +1,199 @@
 {
-  "asOf": "2026-12-17",
-  "source": "Zama Work Hub (16 Dec 2026) + memory",
+  "asOf": "2026-12-19",
+  "scope": "Public pages checked on this date; no private work-state fields.",
   "works": [
-    { "id": "street-empire", "name": "Street Empire", "status": "progress",
-      "line": "Godot wala open-world Android game. itch par v0.1.209 live, aaj character test APK (117 MB) gaya.",
-      "pending": ["Loading fix code me hai par jo build tumhare paas hai usme nahi", "Naya APK tumhare phone par test nahi hua", "Bike sport ya cruiser - pose tay nahi"],
-      "good": ["APK size 174 MB se 117 MB hua", "Real loading % aur map ke raste aa gaye", "Character test APK 17 Dec ko gaya"] },
-    { "id": "ahkam-seekho", "name": "Ahkam Seekho", "status": "live",
-      "line": "Roz 2 video: 8:50 AM aur 6:30 PM, Sunday 1:30 PM. Sirf practical masail, Sistani ke naam ke saath sawaal wala title.",
-      "pending": ["Instagram recovery ke baad posting resume karni hai", "7 baje wali daily audit report kahan ja rahi hai"],
-      "good": ["Practical masail ka rule ban gaya", "Roz ka schedule set hai"] },
-    { "id": "islam-ki-tareekh", "name": "Islam Ki Tareekh", "status": "live",
-      "line": "Roz 8:30 PM ek kahani, 3 min se kam. Anbiya track chal raha hai (Ashab-e-Fil, Nuh, Musa...).",
-      "pending": ["Purane 3 Part videos unlisted pade hain, remake queue me", "WhatsApp channel nahi khula"],
-      "good": ["Naya format: tafseel + source chip + MASHHOOR RIWAYAT label", "Roz upload chalu hai"] },
-    { "id": "kahani-ka-sabak", "name": "Kahani Ka Sabak", "status": "progress",
-      "line": "@themoralstory_ai par naya 2D animated story channel, roz 6:30 PM, 40-60 second.",
-      "pending": ["Comments band hain kyunki channel 'Made for Kids' hai", "Public par ek bhi video nahi dikhta, teen private hain"],
-      "good": ["Banner, DP, description, keywords 16 Dec ko set hue", "Roz ek story ka slate tay hai"] },
-    { "id": "husaini-library", "name": "Husaini Library", "status": "live",
-      "line": "1,586 kitabein, EdgeOne aur Vercel dono par, Read button Urdu awaaz me.",
-      "pending": ["Scanned kitabon me text search nahi chalta", "husainilibrary.com nahi mila"],
-      "good": ["Speed fix ho gaya", "Read ke teen mode live hain"] },
-    { "id": "jarvis", "name": "Jarvis", "status": "live",
-      "line": "Awaaz se phone chalane wala Android app. Site v227 par hai.",
-      "pending": ["Download link abhi bhi purane 3.2 APK par jata hai", "v227 ka APK phone par test nahi hua"],
-      "good": ["Talk system Zama Assistant se port hua", "Charon awaaz fix, web search sources ke saath"] },
-    { "id": "zama-os", "name": "Zama OS", "status": "live",
-      "line": "zama-tools par 1,030 chhote tools aur APK 1.5.",
-      "pending": ["1.6 (network-first) ka kaam pending hai"],
-      "good": ["1,030 tools offline APK me", "Site aur APK ek hi build se"] },
-    { "id": "zama-share", "name": "Zama Share", "status": "progress",
-      "line": "Do phone ke beech internet share karne wala app. APK 0.6.7 debug, relay Render par.",
-      "pending": ["Do phone ka asli test abhi nahi hua", "Background service build baaki"],
-      "good": ["v0.6.4 ne jhoota 'Not connected' fix kiya", "Relay live hai"] },
-    { "id": "zama-designs", "name": "Zama Designs", "status": "problem",
-      "line": "Freelance: thumbnails, reels editing, posters. Truelancer aur Fiverr par profile hai.",
-      "pending": ["Instagram account band hai, naya phone se banana hai", "Truelancer support ka reply nahi aaya", "Fiverr gig PAN ke bina publish nahi ho sakta"],
-      "good": ["46 design + 1 showreel portfolio ready hai"] },
-    { "id": "zama-work-hub", "name": "Zama Work Hub", "status": "progress",
-      "line": "34 kaam ka dashboard, password ke peeche, apna APK 1.0.0.",
-      "pending": ["Hub 16 Dec par hai, aaj ke update nahi gaye"],
-      "good": ["APK site ke apne domain par hai"] },
-    { "id": "zama-studio", "name": "Zama Studio", "status": "live",
-      "line": "Saara kaam ek app me: tiles, status, links, search. Build 15 Dec.",
-      "pending": ["GitHub se daily auto-update confirm nahi hua"],
-      "good": ["Pura Studio password ke peeche hai"] },
-    { "id": "class10", "name": "Class 10 (UP Board)", "status": "paused",
-      "line": "Hindi medium Math, Science, Hindi. February me board exam hai.",
-      "pending": ["Padhai ruki hui hai", "Practice sawaal kabhi nahi kiye"],
-      "good": ["15 chapter + revision ho chuke hain"] },
-    { "id": "zama-assistant", "name": "Zama Assistant", "status": "paused",
-      "line": "Apna AI assistant: website + APK 1.1.",
-      "pending": ["YouTube drafts aur Google login test baaki", "End-to-end test nahi hua"],
-      "good": ["15 msg/din public limit aur owner unlimited chalta hai"] }
+    {
+      "id": "street-empire",
+      "name": "Street Empire",
+      "sources": [
+        {
+          "url": "https://zamacity.itch.io/street-empire",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "se-version",
+          "text": "The public itch.io page lists the Android build as v0.1.209.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-missions",
+          "text": "The public page says story missions 1 and 2 are playable and directs players to the map marker.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-open-world",
+          "text": "The public page describes Street Empire as a 3D open-world city game for browser and Android.",
+          "source": "https://zamacity.itch.io/street-empire"
+        }
+      ]
+    },
+    {
+      "id": "ahkam-seekho",
+      "name": "Ahkam Seekho",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/shorts/jnwLTgfMfyU",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "as-wuzu-short",
+          "text": "A public short explains what to do when someone doubts whether wuzu was broken, citing Islamic Laws rulings 298, 299, 300, 302, 303 and 304.",
+          "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+        },
+        {
+          "id": "as-comments",
+          "text": "The public short description invites viewers to comment about doubts during wuzu.",
+          "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+        }
+      ]
+    },
+    {
+      "id": "islam-ki-tareekh",
+      "name": "Islam Ki Tareekh",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/shorts/_ucKge7_gTY",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "ikt-dawud-video",
+          "text": "A public short tells the Dawud and Jalut story and lists Quran verse references in its description.",
+          "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
+        },
+        {
+          "id": "ikt-comment",
+          "text": "The public short description asks viewers whether they had heard the Dawud story before.",
+          "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
+        }
+      ]
+    },
+    {
+      "id": "husaini-library",
+      "name": "Husaini Library",
+      "sources": [
+        {
+          "url": "https://zama-shai-book-library.edgeone.app/books.html?cb=20261219103000",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "hl-catalog",
+          "text": "The public catalog lists 1,767 books, including a History category with 862 books.",
+          "source": "https://zama-shai-book-library.edgeone.app/books.html?cb=20261219103000"
+        }
+      ]
+    },
+    {
+      "id": "jarvis",
+      "name": "JARVIS AI",
+      "sources": [
+        {
+          "url": "https://jarvis-sigma-lac.vercel.app/",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "jarvis-routines",
+          "text": "The public JARVIS AI page lists automation routines among its features.",
+          "source": "https://jarvis-sigma-lac.vercel.app/"
+        },
+        {
+          "id": "jarvis-quick-actions",
+          "text": "The public page lists quick actions and voice control for apps among its features.",
+          "source": "https://jarvis-sigma-lac.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "zama-os",
+      "name": "Zama OS",
+      "sources": [
+        {
+          "url": "https://zamaos.vercel.app/",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "zo-tools",
+          "text": "The public page describes a collection of practical tools that can work offline after loading.",
+          "source": "https://zamaos.vercel.app/"
+        },
+        {
+          "id": "zo-sync",
+          "text": "The public page says sign-in is optional and is used for syncing saved data.",
+          "source": "https://zamaos.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "zama-share",
+      "name": "Zama Share",
+      "sources": [
+        {
+          "url": "https://zama-share.vercel.app/",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "zs-flow",
+          "text": "The public page shows SEND and RECEIVE flows using a QR code or address and code.",
+          "source": "https://zama-share.vercel.app/"
+        },
+        {
+          "id": "zs-limit",
+          "text": "The public page says both phones must be on the same Wi-Fi for the described build.",
+          "source": "https://zama-share.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "zama-assistant",
+      "name": "Zama Assistant",
+      "sources": [
+        {
+          "url": "https://zama-assistant.vercel.app/",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "za-builder",
+          "text": "The public page offers app-building, game-building, study-help and code-help modes.",
+          "source": "https://zama-assistant.vercel.app/"
+        },
+        {
+          "id": "za-safety",
+          "text": "The public page tells users to check important information and review downloaded code before running it.",
+          "source": "https://zama-assistant.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "zama-studio",
+      "name": "Zama Studio",
+      "sources": [
+        {
+          "url": "https://zama-studio.vercel.app/",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "studio-build",
+          "text": "The public page lists the Zama Studio Android app as version 1.0.1.",
+          "source": "https://zama-studio.vercel.app/"
+        }
+      ]
+    }
   ]
 }

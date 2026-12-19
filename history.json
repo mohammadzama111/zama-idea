@@ -1,121 +1,32 @@
 {
  "days": [
   {
-   "date": "2026-12-17",
-   "n": 1,
+   "date": "2026-12-19",
+   "n": 3,
    "items": [
     "hl-list",
-    "se-first5",
-    "as-pinned",
-    "jv-gap-apk",
-    "wh-push-app",
-    "pr-changelog"
+    "zs-name",
+    "se-first5"
    ],
    "ideas": [
     {
      "id": "hl-list",
      "work": "husaini-library",
-     "title": "10 kitabon ki list banao"
-    },
-    {
-     "id": "se-first5",
-     "work": "street-empire",
-     "title": "Naye player ka pehla 5 minute"
-    },
-    {
-     "id": "as-pinned",
-     "work": "ahkam-seekho",
-     "title": "Pinned comment se agla topic"
-    }
-   ],
-   "gap": {
-    "id": "jv-gap-apk",
-    "work": "jarvis",
-    "title": "Download button ka APK purana hai"
-   },
-   "program": {
-    "id": "pr-changelog",
-    "work": "street-empire",
-    "title": "Build se changelog"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "n": 2,
-   "items": [
-    "ks-bank",
-    "se-changelog",
-    "c10-five",
-    "jv-gap-test",
-    "hl-push-count",
-    "pr-comment-topic"
-   ],
-   "ideas": [
-    {
-     "id": "ks-bank",
-     "work": "kahani-ka-sabak",
-     "title": "60 story plot ka bank"
-    },
-    {
-     "id": "se-changelog",
-     "work": "street-empire",
-     "title": "Game me 'Naya kya hai' card"
-    },
-    {
-     "id": "c10-five",
-     "work": "class10",
-     "title": "Roz 5 sawaal, 10 minute"
-    }
-   ],
-   "gap": {
-    "id": "jv-gap-test",
-    "work": "jarvis",
-    "title": "Naya Jarvis phone par test nahi hua"
-   },
-   "program": {
-    "id": "pr-comment-topic",
-    "work": "ahkam-seekho",
-    "title": "Comment se topic"
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "n": 3,
-   "items": [
-    "zd-portfolio",
-    "as-reply",
-    "zs-name",
-    "se-gap-itch",
-    "it-push-format",
-    "pr-exam5"
-   ],
-   "ideas": [
-    {
-     "id": "zd-portfolio",
-     "work": "zama-designs",
-     "title": "46 design ka ek PDF portfolio"
-    },
-    {
-     "id": "as-reply",
-     "work": "ahkam-seekho",
-     "title": "Comment ka jawab video me"
+     "title": "Mauzu ke hisaab se 10 kitab"
     },
     {
      "id": "zs-name",
      "work": "zama-share",
-     "title": "Naam se hi kaam samajh aaye"
+     "title": "Wi-Fi ki shart ko Download ke paas dikhao"
+    },
+    {
+     "id": "se-first5",
+     "work": "street-empire",
+     "title": "Pehle mission ka chhota guide"
     }
    ],
-   "gap": {
-    "id": "se-gap-itch",
-    "work": "street-empire",
-    "title": "itch page aur tumhare APK me farak hai"
-   },
-   "program": {
-    "id": "pr-exam5",
-    "work": "class10",
-    "title": "Roz 5 sawaal"
-   }
+   "gap": null,
+   "program": null
   }
  ]
 }
