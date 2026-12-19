@@ -27,6 +27,34 @@
    ],
    "gap": null,
    "program": null
+  },
+  {
+   "date": "2026-12-20",
+   "n": 4,
+   "items": [
+    "zs-guide",
+    "zo-weekly",
+    "it-playlist"
+   ],
+   "ideas": [
+    {
+     "id": "zs-guide",
+     "work": "zama-share",
+     "title": "SEND aur RECEIVE ka 60-second guide"
+    },
+    {
+     "id": "zo-weekly",
+     "work": "zama-os",
+     "title": "Ek tool ka ek seedha example"
+    },
+    {
+     "id": "it-playlist",
+     "work": "islam-ki-tareekh",
+     "title": "Qisse ki playlist ko saaf naam do"
+    }
+   ],
+   "gap": null,
+   "program": null
   }
  ]
 }

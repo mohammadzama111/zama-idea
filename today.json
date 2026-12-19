@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-19",
+ "generatedFor": "2026-12-20",
  "day": {
-  "date": "2026-12-19",
-  "n": 3,
-  "dataAsOf": "2026-12-19",
+  "date": "2026-12-20",
+  "n": 4,
+  "dataAsOf": "2026-12-20",
   "ideas": [
    {
-    "id": "hl-list",
-    "work": "husaini-library",
-    "type": "idea",
-    "title": "Mauzu ke hisaab se 10 kitab",
-    "why": "Public catalog me mauzu categories se kitab dhoondhna aasaan hai. Chhoti curated list se catalog explore karna aasaan hoga.",
-    "do": "History se shuru karke 10 kitab chuno, har kitab ke saath ek line ka parichay likho.",
-    "time": "30 min",
-    "p": 1,
-    "factId": "hl-catalog",
-    "source": "https://zama-shai-book-library.edgeone.app/books.html"
-   },
-   {
-    "id": "zs-name",
+    "id": "zs-guide",
     "work": "zama-share",
     "type": "idea",
-    "title": "Wi-Fi ki shart ko Download ke paas dikhao",
-    "why": "Public page is build ke liye same Wi-Fi ki shart batata hai. Isse pehle dikhane se user ko limit saaf pata chalegi.",
-    "do": "Download button ke upar ek short note rakho: dono phones same Wi-Fi par hone chahiye.",
-    "time": "10 min",
+    "title": "SEND aur RECEIVE ka 60-second guide",
+    "why": "Public page QR ya address-code se SEND/RECEIVE ka flow dikhata hai. Chhota guide pehle steps ko saaf kar sakta hai.",
+    "do": "Ek screen recording ka outline likho: SEND, QR dikhana, RECEIVE, code scan, join.",
+    "time": "20 min",
     "p": 1,
-    "factId": "zs-limit",
+    "factId": "zs-flow",
     "source": "https://zama-share.vercel.app/"
    },
    {
-    "id": "zo-hindi",
+    "id": "zo-weekly",
     "work": "zama-os",
     "type": "idea",
-    "title": "Tools ke liye Roman Hindi search alfaaz",
-    "why": "Public page me caption, text, ginti aur format jaise kaam hain. Roman Hindi synonyms se tool dhoondhna tez ho sakta hai.",
-    "do": "Har category ke 3 chhote search examples likho aur jo fit ho use add karo.",
-    "time": "20 min",
+    "title": "Ek tool ka ek seedha example",
+    "why": "Public page roz ke practical tools dikhata hai. Ek example se har tool ka use jaldi samajh aata hai.",
+    "do": "Caption ya text-cleaning tool me ek input aur output example jodo.",
+    "time": "15 min",
     "p": 1,
     "factId": "zo-tools",
     "source": "https://zamaos.vercel.app/"
+   },
+   {
+    "id": "it-playlist",
+    "work": "islam-ki-tareekh",
+    "type": "idea",
+    "title": "Qisse ki playlist ko saaf naam do",
+    "why": "Public Dawud aur Jalut short me kai Quran references hain. Playlist se related qisse ek jagah mil sakte hain.",
+    "do": "Quran ke qisson ki playlist banao aur har video ka title ek hi tarah likho.",
+    "time": "15 min",
+    "p": 1,
+    "factId": "ikt-dawud-video",
+    "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "hl-list",
-   "work": "husaini-library",
-   "title": "Mauzu ke hisaab se 10 kitab",
-   "text": "History se shuru karke 10 kitab chuno, har kitab ke saath ek line ka parichay likho."
+   "id": "zs-guide",
+   "work": "zama-share",
+   "title": "SEND aur RECEIVE ka 60-second guide",
+   "text": "Ek screen recording ka outline likho: SEND, QR dikhana, RECEIVE, code scan, join."
   },
-  "remaining": 12,
+  "remaining": 9,
   "exhausted": false
  }
 }
