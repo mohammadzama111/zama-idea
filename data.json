@@ -1,31 +1,38 @@
 {
   "asOf": "2026-12-19",
-  "scope": "Public pages checked on this date; no private work-state fields.",
+  "scope": "Public page facts rechecked today; failed or conflicting projects omitted.",
   "works": [
     {
-      "id": "street-empire",
-      "name": "Street Empire",
+      "id": "husaini-library",
+      "name": "Husaini Library",
       "sources": [
         {
-          "url": "https://zamacity.itch.io/street-empire",
+          "url": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261219",
+          "checkedAt": "2026-12-19"
+        },
+        {
+          "url": "https://zama-shia-book-library.vercel.app/version.txt?cb=20261219",
+          "checkedAt": "2026-12-19"
+        },
+        {
+          "url": "https://zama-shai-book-library.edgeone.app/books.html",
+          "checkedAt": "2026-12-19"
+        },
+        {
+          "url": "https://zama-shia-book-library.vercel.app/books.html",
           "checkedAt": "2026-12-19"
         }
       ],
       "facts": [
         {
-          "id": "se-version",
-          "text": "The public itch.io page lists the Android build as v0.1.209.",
-          "source": "https://zamacity.itch.io/street-empire"
+          "id": "hl-catalog",
+          "text": "The public catalog lists 1767 books, including a History (Tareekh) category.",
+          "source": "https://zama-shai-book-library.edgeone.app/books.html"
         },
         {
-          "id": "se-missions",
-          "text": "The public page says story missions 1 and 2 are playable and directs players to the map marker.",
-          "source": "https://zamacity.itch.io/street-empire"
-        },
-        {
-          "id": "se-open-world",
-          "text": "The public page describes Street Empire as a 3D open-world city game for browser and Android.",
-          "source": "https://zamacity.itch.io/street-empire"
+          "id": "hl-build",
+          "text": "Both public hosts show site238 (2026-12-19T03:29:13Z, 1e2bd28a6590).",
+          "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261219"
         }
       ]
     },
@@ -34,19 +41,23 @@
       "name": "Ahkam Seekho",
       "sources": [
         {
+          "url": "https://www.youtube.com/@ahkamseekho?hl=en",
+          "checkedAt": "2026-12-19"
+        },
+        {
           "url": "https://www.youtube.com/shorts/jnwLTgfMfyU",
           "checkedAt": "2026-12-19"
         }
       ],
       "facts": [
         {
-          "id": "as-wuzu-short",
-          "text": "A public short explains what to do when someone doubts whether wuzu was broken, citing Islamic Laws rulings 298, 299, 300, 302, 303 and 304.",
-          "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+          "id": "as-channel-stats",
+          "text": "The public channel page lists 48 subscribers and 36 videos.",
+          "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
-          "id": "as-comments",
-          "text": "The public short description invites viewers to comment about doubts during wuzu.",
+          "id": "as-wuzu-short",
+          "text": "A public short is titled: Wuzu me shak ho jaye to kya karein? Wuzu toota ya nahi? | Ayatullah Sistani.",
           "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
         }
       ]
@@ -56,37 +67,24 @@
       "name": "Islam Ki Tareekh",
       "sources": [
         {
+          "url": "https://www.youtube.com/@islam_ki_tareekh?hl=en",
+          "checkedAt": "2026-12-19"
+        },
+        {
           "url": "https://www.youtube.com/shorts/_ucKge7_gTY",
           "checkedAt": "2026-12-19"
         }
       ],
       "facts": [
         {
-          "id": "ikt-dawud-video",
-          "text": "A public short tells the Dawud and Jalut story and lists Quran verse references in its description.",
-          "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
+          "id": "ikt-channel-stats",
+          "text": "The public channel page lists 44 subscribers and 9 videos.",
+          "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
         },
         {
-          "id": "ikt-comment",
-          "text": "The public short description asks viewers whether they had heard the Dawud story before.",
+          "id": "ikt-dawud-video",
+          "text": "A public short is titled: 🗡️ Dawud (a.s.) Jalut ko gira kar khud sajde me kyun gir gaye? | Islam Ki Tareekh #shorts.",
           "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
-        }
-      ]
-    },
-    {
-      "id": "husaini-library",
-      "name": "Husaini Library",
-      "sources": [
-        {
-          "url": "https://zama-shai-book-library.edgeone.app/books.html?cb=20261219103000",
-          "checkedAt": "2026-12-19"
-        }
-      ],
-      "facts": [
-        {
-          "id": "hl-catalog",
-          "text": "The public catalog lists 1,767 books, including a History category with 862 books.",
-          "source": "https://zama-shai-book-library.edgeone.app/books.html?cb=20261219103000"
         }
       ]
     },
@@ -102,12 +100,12 @@
       "facts": [
         {
           "id": "jarvis-routines",
-          "text": "The public JARVIS AI page lists automation routines among its features.",
+          "text": "The public page lists automation routines.",
           "source": "https://jarvis-sigma-lac.vercel.app/"
         },
         {
           "id": "jarvis-quick-actions",
-          "text": "The public page lists quick actions and voice control for apps among its features.",
+          "text": "The public page lists quick actions and voice control for apps.",
           "source": "https://jarvis-sigma-lac.vercel.app/"
         }
       ]
@@ -124,12 +122,12 @@
       "facts": [
         {
           "id": "zo-tools",
-          "text": "The public page describes a collection of practical tools that can work offline after loading.",
+          "text": "The public page describes practical tools that work offline after loading.",
           "source": "https://zamaos.vercel.app/"
         },
         {
           "id": "zo-sync",
-          "text": "The public page says sign-in is optional and is used for syncing saved data.",
+          "text": "The public page says sign-in is optional and used for syncing saved data.",
           "source": "https://zamaos.vercel.app/"
         }
       ]
@@ -145,13 +143,18 @@
       ],
       "facts": [
         {
+          "id": "zs-version",
+          "text": "The public page lists version 0.6.9.",
+          "source": "https://zama-share.vercel.app/"
+        },
+        {
           "id": "zs-flow",
           "text": "The public page shows SEND and RECEIVE flows using a QR code or address and code.",
           "source": "https://zama-share.vercel.app/"
         },
         {
           "id": "zs-limit",
-          "text": "The public page says both phones must be on the same Wi-Fi for the described build.",
+          "text": "The public page says both phones must be on the same Wi-Fi for this build.",
           "source": "https://zama-share.vercel.app/"
         }
       ]
@@ -173,7 +176,7 @@
         },
         {
           "id": "za-safety",
-          "text": "The public page tells users to check important information and review downloaded code before running it.",
+          "text": "The public page tells users to check important information and review code before running it.",
           "source": "https://zama-assistant.vercel.app/"
         }
       ]
@@ -190,8 +193,30 @@
       "facts": [
         {
           "id": "studio-build",
-          "text": "The public page lists the Zama Studio Android app as version 1.0.1.",
+          "text": "The public page lists the Android app as version 1.0.1.",
           "source": "https://zama-studio.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "zama-city",
+      "name": "Zama City",
+      "sources": [
+        {
+          "url": "https://zamacity.vercel.app/",
+          "checkedAt": "2026-12-19"
+        }
+      ],
+      "facts": [
+        {
+          "id": "zc-web-version",
+          "text": "The public page displays browser-game version v5.308.",
+          "source": "https://zamacity.vercel.app/"
+        },
+        {
+          "id": "zc-android-version",
+          "text": "The public page labels the ZamaCity V2 Android download as 5.254.2.",
+          "source": "https://zamacity.vercel.app/"
         }
       ]
     }

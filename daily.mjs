@@ -17,6 +17,14 @@ function istToday() {
 }
 
 const date = istToday();
+const refreshStatusPath = new URL('refresh-status.json', here);
+if (!existsSync(refreshStatusPath)) throw new Error('public refresh status is missing; no ideas generated');
+const refreshStatus = JSON.parse(readFileSync(refreshStatusPath, 'utf8'));
+if (!refreshStatus.complete || refreshStatus.asOf !== date || data.asOf !== date ||
+    data.works.some((w) => !w.sources || !w.sources.length || w.sources.some((src) => src.checkedAt !== date)) ||
+    !refreshStatus.poolCount || refreshStatus.poolCount < 3) {
+  throw new Error('public snapshot is stale or incomplete; no ideas generated');
+}
 const used = {};
 /* Regenerating an existing day must not count that day's own items as used. */
 hist.days.forEach((d) => { if (d.date !== date) (d.items || []).forEach((id) => { used[id] = true; }); });
@@ -57,5 +65,6 @@ if (day.programs[0]) {
   L.push('   Problem: ' + p.problem); L.push('   Kharcha: ' + p.cost); L.push('   Is hafte: ' + p.use);
 }
 writeFileSync(new URL('report.md', here), L.join('\n') + '\n');
+writeFileSync(new URL('public-status.json', here), JSON.stringify({ state:'current', asOf:date, lastReportDate:date }, null, 1) + '\n');
 
 console.log('wrote', date, 'din', day.n, 'items', rec.items.length, 'remaining', day.remaining);

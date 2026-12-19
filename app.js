@@ -26,10 +26,10 @@ async function getJSON(path) {
   return r.json();
 }
 
-const state = { data: null, pool: [], hist: { days: [] }, day: null, ratings: read(LS.rate, {}), tab: 'today' };
-const WORKCOLOR = { 'street-empire': 'var(--blue)', 'ahkam-seekho': 'var(--green)', 'islam-ki-tareekh': 'var(--violet)',
+const state = { data: null, pool: [], hist: { days: [] }, day: null, publicStatus: { state: 'current' }, ratings: read(LS.rate, {}), tab: 'today' };
+const WORKCOLOR = { 'ahkam-seekho': 'var(--green)', 'islam-ki-tareekh': 'var(--violet)',
   'husaini-library': 'var(--blue)', jarvis: 'var(--violet)', 'zama-os': 'var(--green)',
-  'zama-share': 'var(--blue)', 'zama-studio': 'var(--gold)', 'zama-assistant': 'var(--violet)' };
+  'zama-share': 'var(--blue)', 'zama-studio': 'var(--gold)', 'zama-assistant': 'var(--violet)', 'zama-city': 'var(--blue)' };
 const workName = (id) => (state.data.works.filter((w) => w.id === id)[0] || { name: id }).name;
 
 function usedIdsFromHistory() {
@@ -128,6 +128,7 @@ function renderToday() {
       'Pool me sirf ' + d.remaining + ' item bache hain. Naya batch chahiye - Instinct se kaho "idea pool refresh karo", ' +
       'ya Prompt tab se aaj ke ideas kisi free AI me nikaal lo.</div>';
   }
+  if (state.publicStatus.state === 'refresh_failed') low = '';
   $('#app').innerHTML = focus + low +
     (d.ideas.length ? sec('Naye ideas', 'var(--blue)', 'Public pages par dikhte kaam se jude ideas.', ideas) : '') +
     (d.gaps.length ? sec('Kami', 'var(--red)', 'Public page par dikhne wali kami.', gaps) : '') +
@@ -159,6 +160,10 @@ function renderHistory() {
 }
 
 function renderPrompt() {
+  if (state.publicStatus.state === 'refresh_failed') {
+    $('#app').innerHTML = '<div class="empty">Aaj ke facts verify nahi hue, isliye naya prompt available nahi hai.</div>';
+    return;
+  }
   const p = buildPrompt(state.data, todayISO());
   $('#app').innerHTML = '<div class="hint" style="margin:0 0 10px">Ye prompt kisi bhi free AI chat (ChatGPT, Gemini, Meta AI) me daal do - tumhare asli kaam ke saath aaj ke naye ideas dega. Copy karke paste karo.</div>' +
     '<textarea id="ptext" readonly>' + esc(p) + '</textarea>' +
@@ -175,11 +180,23 @@ function renderPrompt() {
 function render() {
   const d = state.day;
   $('#daychip').innerHTML = niceDate(d.date) + ' · <b>din ' + d.n + '</b>';
-  $('#sub').textContent = 'Public projects se, roz naye ideas · ' + state.data.works.length + ' projects';
+  $('#sub').textContent = state.publicStatus.state === 'refresh_failed'
+    ? 'Pichhla public report · ' + state.day.date
+    : 'Public projects se, roz naye ideas · ' + state.data.works.length + ' projects';
   if (state.tab === 'today') renderToday();
   else if (state.tab === 'hist') renderHistory();
   else renderPrompt();
-  $('#foot').innerHTML = 'Public pages ka snapshot: ' + esc(state.data.asOf) + '. Ideas checked public facts se jude hain. Yahan koi AI live nahi chalta. Pool me ' + d.remaining + ' item baaki hain.';
+  if (state.publicStatus.state === 'refresh_failed') {
+    const note = document.createElement('div');
+    note.className = 'err';
+    note.textContent = state.publicStatus.previousReportDate
+      ? 'Aaj ka refresh fail hua, neeche pichhla report ' + state.publicStatus.previousReportDate + ' ka hai.'
+      : 'Aaj ka refresh fail hua, abhi pichhla report available nahi hai.';
+    $('#app').prepend(note);
+  }
+  $('#foot').innerHTML = (state.publicStatus.state === 'refresh_failed'
+    ? 'Pichhle verified snapshot ka data: ' + esc(state.data.asOf) + '.'
+    : 'Public pages ka snapshot: ' + esc(state.data.asOf) + '. Ideas checked public facts se jude hain.') + ' Yahan koi AI live nahi chalta.' + (state.publicStatus.state === 'refresh_failed' ? '' : ' Pool me ' + d.remaining + ' item baaki hain.');
 }
 
 function setTab(t) {
@@ -206,27 +223,39 @@ document.addEventListener('click', (e) => {
 
 async function boot() {
   try {
-    const [data, pool, hist] = await Promise.all([
+    const [data, pool, hist, publicStatus] = await Promise.all([
       getJSON('./data.json'),
       getJSON('./pool.json'),
-      getJSON('./history.json').catch(() => ({ days: [] }))
+      getJSON('./history.json').catch(() => ({ days: [] })),
+      getJSON('./public-status.json').catch(() => ({ state: 'current' }))
     ]);
+    const snapshotDate = todayISO();
+    state.publicStatus = publicStatus || { state: 'current' };
+    if (state.publicStatus.state !== 'refresh_failed' &&
+        (data.asOf !== snapshotDate || data.works.some((w) => (w.sources || []).some((src) => src.checkedAt !== snapshotDate)))) {
+      throw new Error('Aaj ke public facts verify nahi hue, isliye ideas nahi dikhaye gaye.');
+    }
     state.data = data;
     state.pool = pool.items;
     state.hist = hist && hist.days ? hist : { days: [] };
-    /* If the daily job already wrote today's set, show exactly that - the same set the
-       morning report carries. Otherwise compute it here so the page is never blank. */
-    let committed = null;
-    for (let attempt = 0; attempt < 2 && !committed; attempt++) {
-      try {
-        const tj = await getJSON('./today.json');
-        if (tj && tj.day && tj.day.date === todayISO()) committed = tj.day;
-      } catch (e) {
-        if (attempt === 0) await new Promise((r) => setTimeout(r, 900));
+    if (state.publicStatus.state === 'refresh_failed') {
+      const previous = await getJSON('./today.json').catch(() => null);
+      state.day = (previous && previous.day) || { date: state.publicStatus.previousReportDate || snapshotDate, n: 0, ideas: [], gaps: [], push: [], programs: [], focus: null, remaining: 0, exhausted: false };
+    } else {
+      /* If the daily job already wrote today's set, show exactly that - the same set the
+         morning report carries. Otherwise compute it only from today's verified facts. */
+      let committed = null;
+      for (let attempt = 0; attempt < 2 && !committed; attempt++) {
+        try {
+          const tj = await getJSON('./today.json');
+          if (tj && tj.day && tj.day.date === todayISO()) committed = tj.day;
+        } catch (e) {
+          if (attempt === 0) await new Promise((r) => setTimeout(r, 900));
+        }
       }
+      state.day = committed || todaysDay();
+      if (committed) { write(LS.cached, { date: committed.date, day: committed }); rememberToday(committed); }
     }
-    state.day = committed || todaysDay();
-    if (committed) { write(LS.cached, { date: committed.date, day: committed }); rememberToday(committed); }
     $('#t-today').onclick = () => setTab('today');
     $('#t-hist').onclick = () => setTab('hist');
     $('#t-prompt').onclick = () => setTab('prompt');
