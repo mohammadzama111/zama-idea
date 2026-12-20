@@ -55,6 +55,34 @@
    ],
    "gap": null,
    "program": null
+  },
+  {
+   "date": "2026-12-21",
+   "n": 5,
+   "items": [
+    "as-shorts-hook",
+    "jv-list",
+    "it-next"
+   ],
+   "ideas": [
+    {
+     "id": "as-shorts-hook",
+     "work": "ahkam-seekho",
+     "title": "Agla short sawal se kholo"
+    },
+    {
+     "id": "jv-list",
+     "work": "jarvis",
+     "title": "Popular commands ki ek-page list"
+    },
+    {
+     "id": "it-next",
+     "work": "islam-ki-tareekh",
+     "title": "Hawalon ka chhota end card"
+    }
+   ],
+   "gap": null,
+   "program": null
   }
  ]
 }

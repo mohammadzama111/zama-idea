@@ -1,42 +1,42 @@
 {
- "generatedFor": "2026-12-20",
+ "generatedFor": "2026-12-21",
  "day": {
-  "date": "2026-12-20",
-  "n": 4,
-  "dataAsOf": "2026-12-20",
+  "date": "2026-12-21",
+  "n": 5,
+  "dataAsOf": "2026-12-21",
   "ideas": [
    {
-    "id": "zs-guide",
-    "work": "zama-share",
+    "id": "as-shorts-hook",
+    "work": "ahkam-seekho",
     "type": "idea",
-    "title": "SEND aur RECEIVE ka 60-second guide",
-    "why": "Public page QR ya address-code se SEND/RECEIVE ka flow dikhata hai. Chhota guide pehle steps ko saaf kar sakta hai.",
-    "do": "Ek screen recording ka outline likho: SEND, QR dikhana, RECEIVE, code scan, join.",
-    "time": "20 min",
+    "title": "Agla short sawal se kholo",
+    "why": "Public wuzu short ka title seedha sawal puchta hai. Aisa hook topic turant saaf karta hai.",
+    "do": "Agla practical masla ek line ke sawal se shuru karo, phir seedha qaida batao.",
+    "time": "10 min",
     "p": 1,
-    "factId": "zs-flow",
-    "source": "https://zama-share.vercel.app/"
+    "factId": "as-wuzu-short",
+    "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
    },
    {
-    "id": "zo-weekly",
-    "work": "zama-os",
+    "id": "jv-list",
+    "work": "jarvis",
     "type": "idea",
-    "title": "Ek tool ka ek seedha example",
-    "why": "Public page roz ke practical tools dikhata hai. Ek example se har tool ka use jaldi samajh aata hai.",
-    "do": "Caption ya text-cleaning tool me ek input aur output example jodo.",
+    "title": "Popular commands ki ek-page list",
+    "why": "Public page me command centre aur quick actions hain. Ek chhoti list se log pehle se jaan sakte hain kya bolna hai.",
+    "do": "5 public examples chuno aur unke saamne expected action likho.",
     "time": "15 min",
     "p": 1,
-    "factId": "zo-tools",
-    "source": "https://zamaos.vercel.app/"
+    "factId": "jarvis-quick-actions",
+    "source": "https://jarvis-sigma-lac.vercel.app/"
    },
    {
-    "id": "it-playlist",
+    "id": "it-next",
     "work": "islam-ki-tareekh",
     "type": "idea",
-    "title": "Qisse ki playlist ko saaf naam do",
-    "why": "Public Dawud aur Jalut short me kai Quran references hain. Playlist se related qisse ek jagah mil sakte hain.",
-    "do": "Quran ke qisson ki playlist banao aur har video ka title ek hi tarah likho.",
-    "time": "15 min",
+    "title": "Hawalon ka chhota end card",
+    "why": "Public video description me Quran ke hawale listed hain. Screen par ek chhota source card in hawalon ko dekhna aasaan karega.",
+    "do": "Video ke end me 2 second ke liye surah aur ayat ke hawale ek saaf card par dikhao.",
+    "time": "20 min",
     "p": 1,
     "factId": "ikt-dawud-video",
     "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
@@ -46,12 +46,12 @@
   "push": [],
   "programs": [],
   "focus": {
-   "id": "zs-guide",
-   "work": "zama-share",
-   "title": "SEND aur RECEIVE ka 60-second guide",
-   "text": "Ek screen recording ka outline likho: SEND, QR dikhana, RECEIVE, code scan, join."
+   "id": "as-shorts-hook",
+   "work": "ahkam-seekho",
+   "title": "Agla short sawal se kholo",
+   "text": "Agla practical masla ek line ke sawal se shuru karo, phir seedha qaida batao."
   },
-  "remaining": 9,
+  "remaining": 6,
   "exhausted": false
  }
 }

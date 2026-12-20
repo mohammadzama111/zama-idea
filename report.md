@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2026-12-20 (din 4)
+ROZ KA IDEA ENGINE - 2026-12-21 (din 5)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. SEND aur RECEIVE ka 60-second guide - zama-share
-   Kyun: Public page QR ya address-code se SEND/RECEIVE ka flow dikhata hai. Chhota guide pehle steps ko saaf kar sakta hai.
-   Karo: Ek screen recording ka outline likho: SEND, QR dikhana, RECEIVE, code scan, join. (20 min)
-2. Ek tool ka ek seedha example - zama-os
-   Kyun: Public page roz ke practical tools dikhata hai. Ek example se har tool ka use jaldi samajh aata hai.
-   Karo: Caption ya text-cleaning tool me ek input aur output example jodo. (15 min)
-3. Qisse ki playlist ko saaf naam do - islam-ki-tareekh
-   Kyun: Public Dawud aur Jalut short me kai Quran references hain. Playlist se related qisse ek jagah mil sakte hain.
-   Karo: Quran ke qisson ki playlist banao aur har video ka title ek hi tarah likho. (15 min)
+1. Agla short sawal se kholo - ahkam-seekho
+   Kyun: Public wuzu short ka title seedha sawal puchta hai. Aisa hook topic turant saaf karta hai.
+   Karo: Agla practical masla ek line ke sawal se shuru karo, phir seedha qaida batao. (10 min)
+2. Popular commands ki ek-page list - jarvis
+   Kyun: Public page me command centre aur quick actions hain. Ek chhoti list se log pehle se jaan sakte hain kya bolna hai.
+   Karo: 5 public examples chuno aur unke saamne expected action likho. (15 min)
+3. Hawalon ka chhota end card - islam-ki-tareekh
+   Kyun: Public video description me Quran ke hawale listed hain. Screen par ek chhota source card in hawalon ko dekhna aasaan karega.
+   Karo: Video ke end me 2 second ke liye surah aur ayat ke hawale ek saaf card par dikhao. (20 min)
