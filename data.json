@@ -26,12 +26,12 @@
       "facts": [
         {
           "id": "hl-catalog",
-          "text": "The public catalog lists 1846 books, including a History (Tareekh) category.",
+          "text": "The public catalog lists 1906 books, including a History (Tareekh) category.",
           "source": "https://zama-shai-book-library.edgeone.app/books.html"
         },
         {
           "id": "hl-build",
-          "text": "Both public hosts show site300 (2026-12-20T15:23:24Z, 1cf3ae722537).",
+          "text": "Both public hosts show site305 (2026-12-21T04:55:42Z, ea9c5dad368c).",
           "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261221"
         }
       ]
@@ -78,7 +78,7 @@
       "facts": [
         {
           "id": "ikt-channel-stats",
-          "text": "The public channel page lists 47 subscribers and 10 videos.",
+          "text": "The public channel page lists 48 subscribers and 10 videos.",
           "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
         },
         {
