@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2026-12-21 (din 5)
+ROZ KA IDEA ENGINE - 2026-12-22 (din 6)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. Agla short sawal se kholo - ahkam-seekho
-   Kyun: Public wuzu short ka title seedha sawal puchta hai. Aisa hook topic turant saaf karta hai.
-   Karo: Agla practical masla ek line ke sawal se shuru karo, phir seedha qaida batao. (10 min)
-2. Popular commands ki ek-page list - jarvis
-   Kyun: Public page me command centre aur quick actions hain. Ek chhoti list se log pehle se jaan sakte hain kya bolna hai.
-   Karo: 5 public examples chuno aur unke saamne expected action likho. (15 min)
-3. Hawalon ka chhota end card - islam-ki-tareekh
-   Kyun: Public video description me Quran ke hawale listed hain. Screen par ek chhota source card in hawalon ko dekhna aasaan karega.
-   Karo: Video ke end me 2 second ke liye surah aur ayat ke hawale ek saaf card par dikhao. (20 min)
+1. Ek short ke do thumbnail - ahkam-seekho
+   Kyun: Public short ek specific practical masle par hai. Do saaf thumbnail options banana topic ko dekhne me aasaan kar sakta hai.
+   Karo: Ek me masle ka sawal, doosre me chhota jawab rakho; dono me hawala padhne layak rahe. (20 min)
+2. Quick actions ka chhota demo - jarvis
+   Kyun: Public page quick actions aur voice app-control dikhata hai. Chhota demo in dono tareeqon ko saaf bata sakta hai.
+   Karo: 20 second ka clip banao: ek tap action, ek voice command, ek result. (20 min)
+3. Saved data ka export option - zama-os
+   Kyun: Public page kehta hai sign-in se saved data sync hota hai. Downloadable export us data ki ek aur portable copy de sakta hai.
+   Karo: Favourites aur settings ke liye ek JSON export button ka mockup banao. (20 min)

@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-21",
+ "generatedFor": "2026-12-22",
  "day": {
-  "date": "2026-12-21",
-  "n": 5,
-  "dataAsOf": "2026-12-21",
+  "date": "2026-12-22",
+  "n": 6,
+  "dataAsOf": "2026-12-22",
   "ideas": [
    {
-    "id": "as-shorts-hook",
+    "id": "as-thumb",
     "work": "ahkam-seekho",
     "type": "idea",
-    "title": "Agla short sawal se kholo",
-    "why": "Public wuzu short ka title seedha sawal puchta hai. Aisa hook topic turant saaf karta hai.",
-    "do": "Agla practical masla ek line ke sawal se shuru karo, phir seedha qaida batao.",
-    "time": "10 min",
+    "title": "Ek short ke do thumbnail",
+    "why": "Public short ek specific practical masle par hai. Do saaf thumbnail options banana topic ko dekhne me aasaan kar sakta hai.",
+    "do": "Ek me masle ka sawal, doosre me chhota jawab rakho; dono me hawala padhne layak rahe.",
+    "time": "20 min",
     "p": 1,
     "factId": "as-wuzu-short",
     "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
    },
    {
-    "id": "jv-list",
+    "id": "jv-demo",
     "work": "jarvis",
     "type": "idea",
-    "title": "Popular commands ki ek-page list",
-    "why": "Public page me command centre aur quick actions hain. Ek chhoti list se log pehle se jaan sakte hain kya bolna hai.",
-    "do": "5 public examples chuno aur unke saamne expected action likho.",
-    "time": "15 min",
+    "title": "Quick actions ka chhota demo",
+    "why": "Public page quick actions aur voice app-control dikhata hai. Chhota demo in dono tareeqon ko saaf bata sakta hai.",
+    "do": "20 second ka clip banao: ek tap action, ek voice command, ek result.",
+    "time": "20 min",
     "p": 1,
     "factId": "jarvis-quick-actions",
     "source": "https://jarvis-sigma-lac.vercel.app/"
    },
    {
-    "id": "it-next",
-    "work": "islam-ki-tareekh",
+    "id": "zo-backup",
+    "work": "zama-os",
     "type": "idea",
-    "title": "Hawalon ka chhota end card",
-    "why": "Public video description me Quran ke hawale listed hain. Screen par ek chhota source card in hawalon ko dekhna aasaan karega.",
-    "do": "Video ke end me 2 second ke liye surah aur ayat ke hawale ek saaf card par dikhao.",
+    "title": "Saved data ka export option",
+    "why": "Public page kehta hai sign-in se saved data sync hota hai. Downloadable export us data ki ek aur portable copy de sakta hai.",
+    "do": "Favourites aur settings ke liye ek JSON export button ka mockup banao.",
     "time": "20 min",
     "p": 1,
-    "factId": "ikt-dawud-video",
-    "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
+    "factId": "zo-sync",
+    "source": "https://zamaos.vercel.app/"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "as-shorts-hook",
+   "id": "as-thumb",
    "work": "ahkam-seekho",
-   "title": "Agla short sawal se kholo",
-   "text": "Agla practical masla ek line ke sawal se shuru karo, phir seedha qaida batao."
+   "title": "Ek short ke do thumbnail",
+   "text": "Ek me masle ka sawal, doosre me chhota jawab rakho; dono me hawala padhne layak rahe."
   },
-  "remaining": 69,
+  "remaining": 66,
   "exhausted": false
  }
 }
