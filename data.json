@@ -26,12 +26,12 @@
       "facts": [
         {
           "id": "hl-catalog",
-          "text": "The public catalog lists 2014 books, including a History (Tareekh) category.",
+          "text": "The public catalog lists 2048 books, including a History (Tareekh) category.",
           "source": "https://zama-shai-book-library.edgeone.app/books.html"
         },
         {
           "id": "hl-build",
-          "text": "Both public hosts show site389 (2026-12-23T03:27:11Z, f809a447600c).",
+          "text": "Both public hosts show site396 (2026-12-23T05:37:25Z, c767b371551d).",
           "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261223"
         }
       ]
@@ -144,7 +144,7 @@
       "facts": [
         {
           "id": "zs-version",
-          "text": "The public page lists version 0.7.0.",
+          "text": "The public page lists version 0.7.2.",
           "source": "https://zama-share.vercel.app/"
         },
         {
