@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2026-12-23 (din 7)
+ROZ KA IDEA ENGINE - 2026-12-24 (din 8)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. Wuzu ke shak par 3 chhote sawal - ahkam-seekho
-   Kyun: Public short me wuzu tootne ke shak ka qaida samjhaya gaya hai. Chhote sawal-jawab se ek baat ek baar me samajh aayegi.
-   Karo: Isi topic se 3 sawal chuno; har jawab ke saath uska ruling reference rakho. (20 min)
-2. Routine ke 3 ready example - jarvis
-   Kyun: Public JARVIS page automation routines ko feature ke taur par list karta hai. Example se naya user feature samajh sakta hai.
-   Karo: Ek guide me routine banane aur chalane ke 3 generic example dikhao. (20 min)
-3. Har kitab ka seedha share link - husaini-library
-   Kyun: Catalog me bahut si kitab ke titles listed hain. Title ke saath copy-link dene se padhne wali kitab share karna aasaan hoga.
-   Karo: Book title ke paas Copy link button ka simple layout banao. (20 min)
+1. 5 second ka silsila intro - islam-ki-tareekh
+   Kyun: Channel par kai videos hain aur sab ek silsile ke hain; chhota intro pehchaan banata hai.
+   Karo: 5 second ka intro banao jisme silsile ka naam ho. (20 min)
+2. Search box me 3 mauzu ki misal - husaini-library
+   Kyun: Catalog me hazaron kitab hain; khaali search box dekh kar log samajhte nahi kya likhein.
+   Karo: Search box ke neeche Tareekh, Duain aur Bachchon ki kitab ke 3 clickable chips lagao. (15 min)
+3. Browser me khelne ka seedha button - zama-city
+   Kyun: Browser me khelne ka version maujood hai; pehli screen par khelne ka button chahiye.
+   Karo: Home par 'browser me khelo' button lagao. (10 min)

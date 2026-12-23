@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "scope": "Public page facts rechecked today; failed or conflicting projects omitted.",
   "works": [
     {
@@ -7,32 +7,32 @@
       "name": "Husaini Library",
       "sources": [
         {
-          "url": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261223",
-          "checkedAt": "2026-12-23"
+          "url": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261224",
+          "checkedAt": "2026-12-24"
         },
         {
-          "url": "https://zama-shia-book-library.vercel.app/version.txt?cb=20261223",
-          "checkedAt": "2026-12-23"
+          "url": "https://zama-shia-book-library.vercel.app/version.txt?cb=20261224",
+          "checkedAt": "2026-12-24"
         },
         {
           "url": "https://zama-shai-book-library.edgeone.app/books.html",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         },
         {
           "url": "https://zama-shia-book-library.vercel.app/books.html",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [
         {
           "id": "hl-catalog",
-          "text": "The public catalog lists 2048 books, including a History (Tareekh) category.",
+          "text": "The public catalog lists 2089 books, including a History (Tareekh) category.",
           "source": "https://zama-shai-book-library.edgeone.app/books.html"
         },
         {
           "id": "hl-build",
-          "text": "Both public hosts show site396 (2026-12-23T05:37:25Z, c767b371551d).",
-          "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261223"
+          "text": "Both public hosts show site412 (2026-12-23T14:59:44Z, 6d0e32bc6caa).",
+          "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261224"
         }
       ]
     },
@@ -42,17 +42,17 @@
       "sources": [
         {
           "url": "https://www.youtube.com/@ahkamseekho?hl=en",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         },
         {
           "url": "https://www.youtube.com/shorts/jnwLTgfMfyU",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [
         {
           "id": "as-channel-stats",
-          "text": "The public channel page lists 48 subscribers and 36 videos.",
+          "text": "The public channel page lists 48 subscribers and 37 videos.",
           "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
@@ -68,17 +68,17 @@
       "sources": [
         {
           "url": "https://www.youtube.com/@islam_ki_tareekh?hl=en",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         },
         {
           "url": "https://www.youtube.com/shorts/_ucKge7_gTY",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [
         {
           "id": "ikt-channel-stats",
-          "text": "The public channel page lists 49 subscribers and 11 videos.",
+          "text": "The public channel page lists 55 subscribers and 12 videos.",
           "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
         },
         {
@@ -94,7 +94,7 @@
       "sources": [
         {
           "url": "https://jarvis-sigma-lac.vercel.app/",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [
@@ -116,7 +116,7 @@
       "sources": [
         {
           "url": "https://zamaos.vercel.app/",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [
@@ -138,13 +138,13 @@
       "sources": [
         {
           "url": "https://zama-share.vercel.app/",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [
         {
           "id": "zs-version",
-          "text": "The public page lists version 0.7.2.",
+          "text": "The public page lists version 0.7.3.",
           "source": "https://zama-share.vercel.app/"
         },
         {
@@ -165,7 +165,7 @@
       "sources": [
         {
           "url": "https://zama-assistant.vercel.app/",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [
@@ -187,7 +187,7 @@
       "sources": [
         {
           "url": "https://zama-studio.vercel.app/",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [
@@ -204,7 +204,7 @@
       "sources": [
         {
           "url": "https://zamacity.vercel.app/",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         }
       ],
       "facts": [

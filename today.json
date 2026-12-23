@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-23",
+ "generatedFor": "2026-12-24",
  "day": {
-  "date": "2026-12-23",
-  "n": 7,
-  "dataAsOf": "2026-12-23",
+  "date": "2026-12-24",
+  "n": 8,
+  "dataAsOf": "2026-12-24",
   "ideas": [
    {
-    "id": "as-bank",
-    "work": "ahkam-seekho",
+    "id": "it-series-intro",
+    "work": "islam-ki-tareekh",
     "type": "idea",
-    "title": "Wuzu ke shak par 3 chhote sawal",
-    "why": "Public short me wuzu tootne ke shak ka qaida samjhaya gaya hai. Chhote sawal-jawab se ek baat ek baar me samajh aayegi.",
-    "do": "Isi topic se 3 sawal chuno; har jawab ke saath uska ruling reference rakho.",
+    "title": "5 second ka silsila intro",
+    "why": "Channel par kai videos hain aur sab ek silsile ke hain; chhota intro pehchaan banata hai.",
+    "do": "5 second ka intro banao jisme silsile ka naam ho.",
     "time": "20 min",
-    "p": 1,
-    "factId": "as-wuzu-short",
-    "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+    "p": 2,
+    "factId": "ikt-channel-stats",
+    "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
    },
    {
-    "id": "jv-routine",
-    "work": "jarvis",
-    "type": "idea",
-    "title": "Routine ke 3 ready example",
-    "why": "Public JARVIS page automation routines ko feature ke taur par list karta hai. Example se naya user feature samajh sakta hai.",
-    "do": "Ek guide me routine banane aur chalane ke 3 generic example dikhao.",
-    "time": "20 min",
-    "p": 1,
-    "factId": "jarvis-routines",
-    "source": "https://jarvis-sigma-lac.vercel.app/"
-   },
-   {
-    "id": "hl-share",
+    "id": "hl-search-examples",
     "work": "husaini-library",
     "type": "idea",
-    "title": "Har kitab ka seedha share link",
-    "why": "Catalog me bahut si kitab ke titles listed hain. Title ke saath copy-link dene se padhne wali kitab share karna aasaan hoga.",
-    "do": "Book title ke paas Copy link button ka simple layout banao.",
-    "time": "20 min",
-    "p": 1,
+    "title": "Search box me 3 mauzu ki misal",
+    "why": "Catalog me hazaron kitab hain; khaali search box dekh kar log samajhte nahi kya likhein.",
+    "do": "Search box ke neeche Tareekh, Duain aur Bachchon ki kitab ke 3 clickable chips lagao.",
+    "time": "15 min",
+    "p": 2,
     "factId": "hl-catalog",
     "source": "https://zama-shai-book-library.edgeone.app/books.html"
+   },
+   {
+    "id": "zc-play-button",
+    "work": "zama-city",
+    "type": "idea",
+    "title": "Browser me khelne ka seedha button",
+    "why": "Browser me khelne ka version maujood hai; pehli screen par khelne ka button chahiye.",
+    "do": "Home par 'browser me khelo' button lagao.",
+    "time": "10 min",
+    "p": 2,
+    "factId": "zc-web-version",
+    "source": "https://zamacity.vercel.app/"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "as-bank",
-   "work": "ahkam-seekho",
-   "title": "Wuzu ke shak par 3 chhote sawal",
-   "text": "Isi topic se 3 sawal chuno; har jawab ke saath uska ruling reference rakho."
+   "id": "it-series-intro",
+   "work": "islam-ki-tareekh",
+   "title": "5 second ka silsila intro",
+   "text": "5 second ka intro banao jisme silsile ka naam ho."
   },
-  "remaining": 63,
+  "remaining": 60,
   "exhausted": false
  }
 }

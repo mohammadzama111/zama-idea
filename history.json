@@ -139,6 +139,34 @@
    ],
    "gap": null,
    "program": null
+  },
+  {
+   "date": "2026-12-24",
+   "n": 8,
+   "items": [
+    "it-series-intro",
+    "hl-search-examples",
+    "zc-play-button"
+   ],
+   "ideas": [
+    {
+     "id": "it-series-intro",
+     "work": "islam-ki-tareekh",
+     "title": "5 second ka silsila intro"
+    },
+    {
+     "id": "hl-search-examples",
+     "work": "husaini-library",
+     "title": "Search box me 3 mauzu ki misal"
+    },
+    {
+     "id": "zc-play-button",
+     "work": "zama-city",
+     "title": "Browser me khelne ka seedha button"
+    }
+   ],
+   "gap": null,
+   "program": null
   }
  ]
 }
