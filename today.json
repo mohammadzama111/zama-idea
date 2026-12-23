@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-22",
+ "generatedFor": "2026-12-23",
  "day": {
-  "date": "2026-12-22",
-  "n": 6,
-  "dataAsOf": "2026-12-22",
+  "date": "2026-12-23",
+  "n": 7,
+  "dataAsOf": "2026-12-23",
   "ideas": [
    {
-    "id": "as-thumb",
+    "id": "as-bank",
     "work": "ahkam-seekho",
     "type": "idea",
-    "title": "Ek short ke do thumbnail",
-    "why": "Public short ek specific practical masle par hai. Do saaf thumbnail options banana topic ko dekhne me aasaan kar sakta hai.",
-    "do": "Ek me masle ka sawal, doosre me chhota jawab rakho; dono me hawala padhne layak rahe.",
+    "title": "Wuzu ke shak par 3 chhote sawal",
+    "why": "Public short me wuzu tootne ke shak ka qaida samjhaya gaya hai. Chhote sawal-jawab se ek baat ek baar me samajh aayegi.",
+    "do": "Isi topic se 3 sawal chuno; har jawab ke saath uska ruling reference rakho.",
     "time": "20 min",
     "p": 1,
     "factId": "as-wuzu-short",
     "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
    },
    {
-    "id": "jv-demo",
+    "id": "jv-routine",
     "work": "jarvis",
     "type": "idea",
-    "title": "Quick actions ka chhota demo",
-    "why": "Public page quick actions aur voice app-control dikhata hai. Chhota demo in dono tareeqon ko saaf bata sakta hai.",
-    "do": "20 second ka clip banao: ek tap action, ek voice command, ek result.",
+    "title": "Routine ke 3 ready example",
+    "why": "Public JARVIS page automation routines ko feature ke taur par list karta hai. Example se naya user feature samajh sakta hai.",
+    "do": "Ek guide me routine banane aur chalane ke 3 generic example dikhao.",
     "time": "20 min",
     "p": 1,
-    "factId": "jarvis-quick-actions",
+    "factId": "jarvis-routines",
     "source": "https://jarvis-sigma-lac.vercel.app/"
    },
    {
-    "id": "zo-backup",
-    "work": "zama-os",
+    "id": "hl-share",
+    "work": "husaini-library",
     "type": "idea",
-    "title": "Saved data ka export option",
-    "why": "Public page kehta hai sign-in se saved data sync hota hai. Downloadable export us data ki ek aur portable copy de sakta hai.",
-    "do": "Favourites aur settings ke liye ek JSON export button ka mockup banao.",
+    "title": "Har kitab ka seedha share link",
+    "why": "Catalog me bahut si kitab ke titles listed hain. Title ke saath copy-link dene se padhne wali kitab share karna aasaan hoga.",
+    "do": "Book title ke paas Copy link button ka simple layout banao.",
     "time": "20 min",
     "p": 1,
-    "factId": "zo-sync",
-    "source": "https://zamaos.vercel.app/"
+    "factId": "hl-catalog",
+    "source": "https://zama-shai-book-library.edgeone.app/books.html"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "as-thumb",
+   "id": "as-bank",
    "work": "ahkam-seekho",
-   "title": "Ek short ke do thumbnail",
-   "text": "Ek me masle ka sawal, doosre me chhota jawab rakho; dono me hawala padhne layak rahe."
+   "title": "Wuzu ke shak par 3 chhote sawal",
+   "text": "Isi topic se 3 sawal chuno; har jawab ke saath uska ruling reference rakho."
   },
-  "remaining": 66,
+  "remaining": 63,
   "exhausted": false
  }
 }

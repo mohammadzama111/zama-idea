@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2026-12-22 (din 6)
+ROZ KA IDEA ENGINE - 2026-12-23 (din 7)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. Ek short ke do thumbnail - ahkam-seekho
-   Kyun: Public short ek specific practical masle par hai. Do saaf thumbnail options banana topic ko dekhne me aasaan kar sakta hai.
-   Karo: Ek me masle ka sawal, doosre me chhota jawab rakho; dono me hawala padhne layak rahe. (20 min)
-2. Quick actions ka chhota demo - jarvis
-   Kyun: Public page quick actions aur voice app-control dikhata hai. Chhota demo in dono tareeqon ko saaf bata sakta hai.
-   Karo: 20 second ka clip banao: ek tap action, ek voice command, ek result. (20 min)
-3. Saved data ka export option - zama-os
-   Kyun: Public page kehta hai sign-in se saved data sync hota hai. Downloadable export us data ki ek aur portable copy de sakta hai.
-   Karo: Favourites aur settings ke liye ek JSON export button ka mockup banao. (20 min)
+1. Wuzu ke shak par 3 chhote sawal - ahkam-seekho
+   Kyun: Public short me wuzu tootne ke shak ka qaida samjhaya gaya hai. Chhote sawal-jawab se ek baat ek baar me samajh aayegi.
+   Karo: Isi topic se 3 sawal chuno; har jawab ke saath uska ruling reference rakho. (20 min)
+2. Routine ke 3 ready example - jarvis
+   Kyun: Public JARVIS page automation routines ko feature ke taur par list karta hai. Example se naya user feature samajh sakta hai.
+   Karo: Ek guide me routine banane aur chalane ke 3 generic example dikhao. (20 min)
+3. Har kitab ka seedha share link - husaini-library
+   Kyun: Catalog me bahut si kitab ke titles listed hain. Title ke saath copy-link dene se padhne wali kitab share karna aasaan hoga.
+   Karo: Book title ke paas Copy link button ka simple layout banao. (20 min)
