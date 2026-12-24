@@ -1,5 +1,5 @@
 {
- "state": "current",
- "asOf": "2026-12-24",
- "lastReportDate": "2026-12-24"
+ "state": "refresh_failed",
+ "failedAt": "2026-12-25",
+ "previousReportDate": "2026-12-24"
 }
