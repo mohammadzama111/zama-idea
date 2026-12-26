@@ -7,7 +7,7 @@ const headers = { 'user-agent':'Mozilla/5.0 (compatible; public-fact-check/1.0)'
 async function get(url) {
   const r = await fetch(url, {headers, signal:AbortSignal.timeout(15000)});
   const body = await r.text();
-  if (!r.ok) throw new Error('HTTP ' + r.status + ' from ' + url);
+  if (!r.ok) { const e = new Error('HTTP ' + r.status + ' from ' + url); e.status = r.status; throw e; }
   return body;
 }
 function plain(s) { return s.replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;|&#x27;/g,"'").replace(/\s+/g,' '); }
@@ -16,9 +16,12 @@ function channelStats(t) { const s=t.match(/([\d,.]+\s*(?:K|M|B)?\s*subscribers)
 function pageTitle(t) { return (t.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]||'').replace(/\s+- YouTube$/,'').replace(/&amp;/g,'&').trim(); }
 function fact(id,text,url) { return {id,text,source:url}; }
 function source(url) { return {url,checkedAt:today}; }
-const works=[], failures=[], skipped=[];
+const works=[], failures=[], gated=[], skipped=[];
 let streetTestBuild = null;
-async function group(id, build) { try { works.push(await build()); } catch(e) { failures.push({work:id,reason:e.message}); } }
+async function group(id, build) { try { works.push(await build()); } catch(e) {
+  if (e.status === 401 || e.status === 403) gated.push({work:id,reason:'password ke peeche (HTTP ' + e.status + ') - check nahi hua'});
+  else failures.push({work:id,reason:(e.status ? 'HTTP ' + e.status + ' - check nahi hua' : e.message)});
+} }
 
 await group('husaini-library', async()=>{
   const edgeV='https://zama-shai-book-library.edgeone.app/version.txt?cb='+today.replaceAll('-','');
@@ -64,8 +67,9 @@ else {
     works.push({id:'street-empire',name:'Street Empire',sources:[source(itchUrl),source(u)],facts:[fact('se-version','The public itch page lists Android v'+itchVersion+'.',itchUrl),fact('se-missions','The public page says story missions 1 and 2 are playable and directs players to the map marker.',itchUrl),fact('se-open-world','The public page describes Street Empire as a 3D open-world city game for browser and Android.',itchUrl)]});
   }
 }
-if(failures.length){fs.writeFileSync(statusPath,JSON.stringify({asOf:today,complete:false,failures,skipped},null,2));console.error(JSON.stringify({complete:false,failures,skipped},null,2));process.exit(2);}
-if(works.length<3) {fs.writeFileSync(statusPath,JSON.stringify({asOf:today,complete:false,reason:'too few verified works',skipped},null,2));console.error('too few verified public projects');process.exit(2);}
+if(failures.length){skipped.push(...failures.map(f=>({work:f.work,reason:f.reason})));console.error(JSON.stringify({notChecked:failures.map(f=>f.work)}));}
+if(gated.length){console.error(JSON.stringify({gated:gated.map(g=>g.work)}));}
+if(works.length<3) {fs.writeFileSync(statusPath,JSON.stringify({asOf:today,complete:false,reason:'too few verified works',failures,gated,skipped},null,2));console.error('too few verified public projects');process.exit(2);}
 const data={asOf:today,scope:'Public page facts rechecked today; failed or conflicting projects omitted.',works};
 const poolPath=new URL('./pool.json',import.meta.url);const poolDoc=JSON.parse(fs.readFileSync(poolPath,'utf8'));
 const eligible=(poolDoc.items||[]).filter(it=>{const w=works.find(x=>x.id===it.work);return !!w&&w.facts.some(f=>f.id===it.factId&&f.source===it.source)&&(w.sources||[]).some(src=>src.url===it.source);});
@@ -74,5 +78,5 @@ poolDoc.items=eligible;
 const dataTmp=new URL('./data.json.tmp',import.meta.url),poolTmp=new URL('./pool.json.tmp',import.meta.url);
 fs.writeFileSync(dataTmp,JSON.stringify(data,null,2)+'\n');fs.writeFileSync(poolTmp,JSON.stringify(poolDoc,null,2)+'\n');
 fs.renameSync(dataTmp,new URL('./data.json',import.meta.url));fs.renameSync(poolTmp,poolPath);
-fs.writeFileSync(statusPath,JSON.stringify({asOf:today,complete:true,workCount:works.length,factCount:works.reduce((n,w)=>n+w.facts.length,0),poolCount:eligible.length,failures,skipped},null,2));
-console.log(JSON.stringify({complete:true,asOf:today,workCount:works.length,factCount:data.works.reduce((n,w)=>n+w.facts.length,0),poolCount:eligible.length,skipped,works:works.map(w=>({id:w.id,facts:w.facts.map(f=>f.id)}))},null,2));
+fs.writeFileSync(statusPath,JSON.stringify({asOf:today,complete:true,workCount:works.length,factCount:works.reduce((n,w)=>n+w.facts.length,0),poolCount:eligible.length,failures,gated,skipped},null,2));
+console.log(JSON.stringify({complete:true,asOf:today,workCount:works.length,factCount:data.works.reduce((n,w)=>n+w.facts.length,0),poolCount:eligible.length,gated,skipped,works:works.map(w=>({id:w.id,facts:w.facts.map(f=>f.id)}))},null,2));
