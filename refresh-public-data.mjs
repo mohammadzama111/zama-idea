@@ -75,6 +75,8 @@ else {
     const facts=[fact('se-version','The public itch page lists current build v'+build.version+' dated '+build.date+'.',itchUrl)];
     if(/missions, police chases/i.test(t)) facts.push(fact('se-missions','The public itch page lists missions, police chases, cars and bikes.',itchUrl));
     if(/open-world city/i.test(t)) facts.push(fact('se-open-world','The public itch page describes Street Empire as an open-world city game for browser and Android.',itchUrl));
+    if(/not yet been installed on a physical phone/i.test(t)) facts.push(fact('se-test','The public itch page says build v'+build.version+' was checked on a desktop machine and not yet installed on a physical phone.',itchUrl));
+    if(/is an older build/i.test(t)) facts.push(fact('se-frame','The public itch page says the browser frame on the page plays an older build than the current download.',itchUrl));
     works.push({id:'street-empire',name:'Street Empire',sources:[source(itchUrl),source(u)],facts});
   }
 }
