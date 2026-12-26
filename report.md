@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2026-12-24 (din 8)
+ROZ KA IDEA ENGINE - 2026-12-26 (din 10)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. 5 second ka silsila intro - islam-ki-tareekh
-   Kyun: Channel par kai videos hain aur sab ek silsile ke hain; chhota intro pehchaan banata hai.
-   Karo: 5 second ka intro banao jisme silsile ka naam ho. (20 min)
-2. Search box me 3 mauzu ki misal - husaini-library
-   Kyun: Catalog me hazaron kitab hain; khaali search box dekh kar log samajhte nahi kya likhein.
-   Karo: Search box ke neeche Tareekh, Duain aur Bachchon ki kitab ke 3 clickable chips lagao. (15 min)
-3. Browser me khelne ka seedha button - zama-city
-   Kyun: Browser me khelne ka version maujood hai; pehli screen par khelne ka button chahiye.
-   Karo: Home par 'browser me khelo' button lagao. (10 min)
+1. Pehli baar kholne par 3 step - jarvis
+   Kyun: Page routines aur quick actions dono dikhata hai; naya user confuse ho sakta hai.
+   Karo: First open par 3 step ka chhota tour add karo. (20 min)
+2. Galat network par saaf error - zama-share
+   Kyun: Page kehta hai dono phone same Wi-Fi par hone chahiye; galat network par kuch samajh nahi aata.
+   Karo: Galat network par ek saaf message dikhao. (15 min)
+3. Home par aaj ka ek tool - zama-os
+   Kyun: Tools bahut hain; ek suggested tool se user shuruaat kar sakta hai.
+   Karo: Home par roz ek tool suggest karo. (20 min)

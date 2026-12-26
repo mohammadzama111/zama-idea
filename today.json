@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-24",
+ "generatedFor": "2026-12-26",
  "day": {
-  "date": "2026-12-24",
-  "n": 8,
-  "dataAsOf": "2026-12-24",
+  "date": "2026-12-26",
+  "n": 10,
+  "dataAsOf": "2026-12-26",
   "ideas": [
    {
-    "id": "it-series-intro",
-    "work": "islam-ki-tareekh",
+    "id": "jv-first-tour",
+    "work": "jarvis",
     "type": "idea",
-    "title": "5 second ka silsila intro",
-    "why": "Channel par kai videos hain aur sab ek silsile ke hain; chhota intro pehchaan banata hai.",
-    "do": "5 second ka intro banao jisme silsile ka naam ho.",
+    "title": "Pehli baar kholne par 3 step",
+    "why": "Page routines aur quick actions dono dikhata hai; naya user confuse ho sakta hai.",
+    "do": "First open par 3 step ka chhota tour add karo.",
     "time": "20 min",
     "p": 2,
-    "factId": "ikt-channel-stats",
-    "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
+    "factId": "jarvis-quick-actions",
+    "source": "https://jarvis-sigma-lac.vercel.app/"
    },
    {
-    "id": "hl-search-examples",
-    "work": "husaini-library",
+    "id": "zs-wrong-wifi",
+    "work": "zama-share",
     "type": "idea",
-    "title": "Search box me 3 mauzu ki misal",
-    "why": "Catalog me hazaron kitab hain; khaali search box dekh kar log samajhte nahi kya likhein.",
-    "do": "Search box ke neeche Tareekh, Duain aur Bachchon ki kitab ke 3 clickable chips lagao.",
+    "title": "Galat network par saaf error",
+    "why": "Page kehta hai dono phone same Wi-Fi par hone chahiye; galat network par kuch samajh nahi aata.",
+    "do": "Galat network par ek saaf message dikhao.",
     "time": "15 min",
     "p": 2,
-    "factId": "hl-catalog",
-    "source": "https://zama-shai-book-library.edgeone.app/books.html"
+    "factId": "zs-limit",
+    "source": "https://zama-share.vercel.app/"
    },
    {
-    "id": "zc-play-button",
-    "work": "zama-city",
+    "id": "zo-today-tool",
+    "work": "zama-os",
     "type": "idea",
-    "title": "Browser me khelne ka seedha button",
-    "why": "Browser me khelne ka version maujood hai; pehli screen par khelne ka button chahiye.",
-    "do": "Home par 'browser me khelo' button lagao.",
-    "time": "10 min",
+    "title": "Home par aaj ka ek tool",
+    "why": "Tools bahut hain; ek suggested tool se user shuruaat kar sakta hai.",
+    "do": "Home par roz ek tool suggest karo.",
+    "time": "20 min",
     "p": 2,
-    "factId": "zc-web-version",
-    "source": "https://zamacity.vercel.app/"
+    "factId": "zo-tools",
+    "source": "https://zamaos.vercel.app/"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "it-series-intro",
-   "work": "islam-ki-tareekh",
-   "title": "5 second ka silsila intro",
-   "text": "5 second ka intro banao jisme silsile ka naam ho."
+   "id": "jv-first-tour",
+   "work": "jarvis",
+   "title": "Pehli baar kholne par 3 step",
+   "text": "First open par 3 step ka chhota tour add karo."
   },
-  "remaining": 60,
+  "remaining": 44,
   "exhausted": false
  }
 }
