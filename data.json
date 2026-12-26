@@ -168,6 +168,37 @@
           "source": "https://zamacity.vercel.app/"
         }
       ]
+    },
+    {
+      "id": "street-empire",
+      "name": "Street Empire",
+      "sources": [
+        {
+          "url": "https://zamacity.itch.io/street-empire",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "url": "https://zamacity.vercel.app/",
+          "checkedAt": "2026-12-26"
+        }
+      ],
+      "facts": [
+        {
+          "id": "se-version",
+          "text": "The public itch page lists current build v0.2.23 dated 24 December 2026.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-missions",
+          "text": "The public itch page lists missions, police chases, cars and bikes.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-open-world",
+          "text": "The public itch page describes Street Empire as an open-world city game for browser and Android.",
+          "source": "https://zamacity.itch.io/street-empire"
+        }
+      ]
     }
   ]
 }
