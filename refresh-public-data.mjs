@@ -53,18 +53,29 @@ await group('zama-share',async()=>{const u='https://zama-share.vercel.app/',t=pl
 await group('zama-assistant',async()=>{const u='https://zama-assistant.vercel.app/',t=plain(await get(u));if(!/Build an app/i.test(t)||!/Build a game/i.test(t)||!/AI can make mistakes/i.test(t))throw new Error('public mode/safety text missing');return{id:'zama-assistant',name:'Zama Assistant',sources:[source(u)],facts:[fact('za-builder','The public page offers app-building, game-building, study-help and code-help modes.',u),fact('za-safety','The public page tells users to check important information and review code before running it.',u)]};});
 await group('zama-studio',async()=>{const u='https://zama-studio.vercel.app/',raw=await get(u),v=raw.match(/<p[^>]*>\s*version\s+(\d+\.\d+\.\d+)/i)?.[1];if(!v)throw new Error('public app version missing');return{id:'zama-studio',name:'Zama Studio',sources:[source(u)],facts:[fact('studio-build','The public page lists the Android app as version '+v+'.',u)]};});
 await group('zama-city',async()=>{const u='https://zamacity.vercel.app/',t=plain(await get(u));const web=t.match(/\bv(5\.\d{3})\b/)?.[1];const android=t.match(/DOWNLOAD ZAMACITY V2\s*-\s*ANDROID\s*([\d.]+)/i)?.[1]||t.match(/Android download:\s*ZamaCity V2\s*([\d.]+)/i)?.[1];streetTestBuild=t.match(/STREET EMPIRE\s*-\s*REBUILD TEST BUILD\s*([\d.]+)/i)?.[1]||null;if(!web||!android)throw new Error('separate website and Android version labels missing');return{id:'zama-city',name:'Zama City',sources:[source(u)],facts:[fact('zc-web-version','The public page displays browser-game version v'+web+'.',u),fact('zc-android-version','The public page labels the ZamaCity V2 Android download as '+android+'.',u)]};});
-// One unauthenticated Itch request per run. A missing or mismatched version omits Street Empire only.
+// One unauthenticated Itch request per run. A stale or unreadable build date omits Street Empire only.
 const itchUrl='https://zamacity.itch.io/street-empire';
 let itchResult;
 if (process.env.TEST_ITCH_STATUS) itchResult={ok:false,status:Number(process.env.TEST_ITCH_STATUS)};
 else { try { const r=await fetch(itchUrl,{headers,signal:AbortSignal.timeout(15000)});const body=await r.text();itchResult={ok:r.ok,status:r.status,body}; } catch(e) { itchResult={ok:false,status:0,error:e.message}; } }
+function itchBuild(text){
+  const m=text.match(/Current build:\s*v?([\d.]+)-[a-z0-9]+\s*\(([^)]+)\)/i);
+  if(!m) return null;
+  const when=Date.parse(m[2]+' UTC');
+  if(!when) return null;
+  const age=Math.round((Date.parse(today+'T00:00:00Z')-when)/86400000);
+  return {version:m[1], date:m[2], age};
+}
 if (!itchResult.ok) skipped.push({work:'street-empire',reason:'itch fetch failed once (HTTP '+(itchResult.status||'network error')+'); no retry'});
 else {
-  const itchVersion=itchResult.body.match(/The Android build is v([\d.]+)/i)?.[1];
-  if(!itchVersion||!streetTestBuild||itchVersion!==streetTestBuild) skipped.push({work:'street-empire',reason:'itch and site versions are missing or differ; omit the project today'});
+  const build=itchBuild(itchResult.body);
+  if(!build||!(build.age>=0&&build.age<=2)) skipped.push({work:'street-empire',reason:'itch build date missing or older than 2 days; omit the project today'});
   else {
     const t=plain(itchResult.body);const u='https://zamacity.vercel.app/';
-    works.push({id:'street-empire',name:'Street Empire',sources:[source(itchUrl),source(u)],facts:[fact('se-version','The public itch page lists Android v'+itchVersion+'.',itchUrl),fact('se-missions','The public page says story missions 1 and 2 are playable and directs players to the map marker.',itchUrl),fact('se-open-world','The public page describes Street Empire as a 3D open-world city game for browser and Android.',itchUrl)]});
+    const facts=[fact('se-version','The public itch page lists current build v'+build.version+' dated '+build.date+'.',itchUrl)];
+    if(/missions, police chases/i.test(t)) facts.push(fact('se-missions','The public itch page lists missions, police chases, cars and bikes.',itchUrl));
+    if(/open-world city/i.test(t)) facts.push(fact('se-open-world','The public itch page describes Street Empire as an open-world city game for browser and Android.',itchUrl));
+    works.push({id:'street-empire',name:'Street Empire',sources:[source(itchUrl),source(u)],facts});
   }
 }
 if(failures.length){skipped.push(...failures.map(f=>({work:f.work,reason:f.reason})));console.error(JSON.stringify({notChecked:failures.map(f=>f.work)}));}
