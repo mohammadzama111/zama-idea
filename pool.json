@@ -745,6 +745,42 @@
       "p": 2,
       "factId": "zc-android-version",
       "source": "https://zamacity.vercel.app/"
+    },
+    {
+      "id": "se-phone-test",
+      "work": "street-empire",
+      "type": "idea",
+      "title": "Apne phone par ye build chalao",
+      "why": "Public itch page khud kehti hai ki 0.2.23 sirf desktop par check hua hai, kisi phone par install nahi hua.",
+      "do": "APK install karke 2 minute khelo, phir phone model, Android version aur title screen ka build number page ke note me likho.",
+      "time": "15 min",
+      "p": 1,
+      "factId": "se-test",
+      "source": "https://zamacity.itch.io/street-empire"
+    },
+    {
+      "id": "se-frame-build",
+      "work": "street-empire",
+      "type": "idea",
+      "title": "Frame me current build lagao",
+      "why": "Public itch page kehti hai page ka frame purani build chalata hai, jabki naya browser zip download list me pada hai.",
+      "do": "Itch ke HTML5 embed me latest browser zip chuno, taaki page kholte hi naya build chale.",
+      "time": "15 min",
+      "p": 1,
+      "factId": "se-frame",
+      "source": "https://zamacity.itch.io/street-empire"
+    },
+    {
+      "id": "se-browser-controls",
+      "work": "street-empire",
+      "type": "idea",
+      "title": "Browser ke controls ki ek line",
+      "why": "Public itch page kehti hai browser me bhi khel sakte ho, par keyboard ke kaun se button chalte hain kahin likha nahi.",
+      "do": "Browser me kholo, chalne, gaadi aur bike ke 5 button likho, aur page par ek line me daalo.",
+      "time": "10 min",
+      "p": 2,
+      "factId": "se-open-world",
+      "source": "https://zamacity.itch.io/street-empire"
     }
   ]
 }
