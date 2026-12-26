@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-26",
+ "generatedFor": "2026-12-27",
  "day": {
-  "date": "2026-12-26",
-  "n": 10,
-  "dataAsOf": "2026-12-26",
+  "date": "2026-12-27",
+  "n": 11,
+  "dataAsOf": "2026-12-27",
   "ideas": [
    {
-    "id": "se-phone-test",
-    "work": "street-empire",
-    "type": "idea",
-    "title": "Apne phone par ye build chalao",
-    "why": "Public itch page khud kehti hai ki 0.2.23 sirf desktop par check hua hai, kisi phone par install nahi hua.",
-    "do": "APK install karke 2 minute khelo, phir phone model, Android version aur title screen ka build number page ke note me likho.",
-    "time": "15 min",
-    "p": 1,
-    "factId": "se-test",
-    "source": "https://zamacity.itch.io/street-empire"
-   },
-   {
-    "id": "jv-first-tour",
-    "work": "jarvis",
-    "type": "idea",
-    "title": "Pehli baar kholne par 3 step",
-    "why": "Page routines aur quick actions dono dikhata hai; naya user confuse ho sakta hai.",
-    "do": "First open par 3 step ka chhota tour add karo.",
-    "time": "20 min",
-    "p": 2,
-    "factId": "jarvis-quick-actions",
-    "source": "https://jarvis-sigma-lac.vercel.app/"
-   },
-   {
-    "id": "zs-wrong-wifi",
+    "id": "zs-qr-big",
     "work": "zama-share",
     "type": "idea",
-    "title": "Galat network par saaf error",
-    "why": "Page kehta hai dono phone same Wi-Fi par hone chahiye; galat network par kuch samajh nahi aata.",
-    "do": "Galat network par ek saaf message dikhao.",
+    "title": "QR ko full screen kholo",
+    "why": "QR se jodne ka flow hai; chhota QR scan karna mushkil hota hai.",
+    "do": "QR par tap se full screen karo.",
     "time": "15 min",
     "p": 2,
-    "factId": "zs-limit",
+    "factId": "zs-flow",
     "source": "https://zama-share.vercel.app/"
+   },
+   {
+    "id": "zo-today-tool",
+    "work": "zama-os",
+    "type": "idea",
+    "title": "Home par aaj ka ek tool",
+    "why": "Tools bahut hain; ek suggested tool se user shuruaat kar sakta hai.",
+    "do": "Home par roz ek tool suggest karo.",
+    "time": "20 min",
+    "p": 2,
+    "factId": "zo-tools",
+    "source": "https://zamaos.vercel.app/"
+   },
+   {
+    "id": "za-run-check",
+    "work": "zama-assistant",
+    "type": "idea",
+    "title": "Code chalane se pehle ek confirm",
+    "why": "Page code review karne ko kehta hai; ek confirm step isse yaad dilata hai.",
+    "do": "Run se pehle 'code dekha?' checkbox lagao.",
+    "time": "15 min",
+    "p": 2,
+    "factId": "za-safety",
+    "source": "https://zama-assistant.vercel.app/"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "se-phone-test",
-   "work": "street-empire",
-   "title": "Apne phone par ye build chalao",
-   "text": "APK install karke 2 minute khelo, phir phone model, Android version aur title screen ka build number page ke note me likho."
+   "id": "zs-qr-big",
+   "work": "zama-share",
+   "title": "QR ko full screen kholo",
+   "text": "QR par tap se full screen karo."
   },
-  "remaining": 47,
+  "remaining": 42,
   "exhausted": false
  }
 }
