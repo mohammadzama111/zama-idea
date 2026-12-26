@@ -3,6 +3,40 @@
   "scope": "Public page facts rechecked today; failed or conflicting projects omitted.",
   "works": [
     {
+      "id": "husaini-library",
+      "name": "Husaini Library",
+      "sources": [
+        {
+          "url": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261226",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "url": "https://zama-shia-book-library.vercel.app/version.txt?cb=20261226",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "url": "https://zama-shai-book-library.edgeone.app/books.html",
+          "checkedAt": "2026-12-26"
+        },
+        {
+          "url": "https://zama-shia-book-library.vercel.app/books.html",
+          "checkedAt": "2026-12-26"
+        }
+      ],
+      "facts": [
+        {
+          "id": "hl-catalog",
+          "text": "The public catalog lists 2285 books, including a History (Tareekh) category.",
+          "source": "https://zama-shai-book-library.edgeone.app/books.html"
+        },
+        {
+          "id": "hl-build",
+          "text": "Both public hosts show site439 (2026-12-26T04:10:37Z, 372aaa143248).",
+          "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261226"
+        }
+      ]
+    },
+    {
       "id": "ahkam-seekho",
       "name": "Ahkam Seekho",
       "sources": [
@@ -18,7 +52,7 @@
       "facts": [
         {
           "id": "as-channel-stats",
-          "text": "The public channel page lists 53 subscribers and 39 videos.",
+          "text": "The public channel page lists 54 subscribers and 39 videos.",
           "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
