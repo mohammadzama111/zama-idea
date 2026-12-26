@@ -17,6 +17,18 @@ function istToday() {
 }
 
 const date = istToday();
+
+/* Ek din ka set ek baar publish hone ke baad lock hai. Usi din dobara chala to kuch nahi badalta -
+   na tarteeb, na ideas - chahe public snapshot fail ho ya pool me naye item aaye.
+   Naye item agle din ke set me jayenge. */
+const lockedRecord = hist.days.find((d) => d.date === date && d.items && d.items.length);
+let lockedToday = null;
+try { lockedToday = JSON.parse(readFileSync(new URL('today.json', here), 'utf8')); } catch {}
+if (lockedRecord && lockedToday && lockedToday.day && lockedToday.day.date === date) {
+  console.log('Aaj ka set pehle publish ho chuka hai (din ' + lockedRecord.n + ') - lock, kuch nahi badla.');
+  process.exit(0);
+}
+
 const refreshStatusPath = new URL('refresh-status.json', here);
 if (!existsSync(refreshStatusPath)) throw new Error('public refresh status is missing; no ideas generated');
 const refreshStatus = JSON.parse(readFileSync(refreshStatusPath, 'utf8'));
