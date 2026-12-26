@@ -44,7 +44,7 @@
       "facts": [
         {
           "id": "ikt-channel-stats",
-          "text": "The public channel page lists 57 subscribers and 10 videos.",
+          "text": "The public channel page lists 57 subscribers and 11 videos.",
           "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
         },
         {
@@ -196,6 +196,16 @@
         {
           "id": "se-open-world",
           "text": "The public itch page describes Street Empire as an open-world city game for browser and Android.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-test",
+          "text": "The public itch page says build v0.2.23 was checked on a desktop machine and not yet installed on a physical phone.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-frame",
+          "text": "The public itch page says the browser frame on the page plays an older build than the current download.",
           "source": "https://zamacity.itch.io/street-empire"
         }
       ]

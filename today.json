@@ -6,6 +6,18 @@
   "dataAsOf": "2026-12-26",
   "ideas": [
    {
+    "id": "se-phone-test",
+    "work": "street-empire",
+    "type": "idea",
+    "title": "Apne phone par ye build chalao",
+    "why": "Public itch page khud kehti hai ki 0.2.23 sirf desktop par check hua hai, kisi phone par install nahi hua.",
+    "do": "APK install karke 2 minute khelo, phir phone model, Android version aur title screen ka build number page ke note me likho.",
+    "time": "15 min",
+    "p": 1,
+    "factId": "se-test",
+    "source": "https://zamacity.itch.io/street-empire"
+   },
+   {
     "id": "jv-first-tour",
     "work": "jarvis",
     "type": "idea",
@@ -28,30 +40,18 @@
     "p": 2,
     "factId": "zs-limit",
     "source": "https://zama-share.vercel.app/"
-   },
-   {
-    "id": "zo-today-tool",
-    "work": "zama-os",
-    "type": "idea",
-    "title": "Home par aaj ka ek tool",
-    "why": "Tools bahut hain; ek suggested tool se user shuruaat kar sakta hai.",
-    "do": "Home par roz ek tool suggest karo.",
-    "time": "20 min",
-    "p": 2,
-    "factId": "zo-tools",
-    "source": "https://zamaos.vercel.app/"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "jv-first-tour",
-   "work": "jarvis",
-   "title": "Pehli baar kholne par 3 step",
-   "text": "First open par 3 step ka chhota tour add karo."
+   "id": "se-phone-test",
+   "work": "street-empire",
+   "title": "Apne phone par ye build chalao",
+   "text": "APK install karke 2 minute khelo, phir phone model, Android version aur title screen ka build number page ke note me likho."
   },
-  "remaining": 44,
+  "remaining": 47,
   "exhausted": false
  }
 }

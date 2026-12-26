@@ -172,11 +172,16 @@
    "date": "2026-12-26",
    "n": 10,
    "items": [
+    "se-phone-test",
     "jv-first-tour",
-    "zs-wrong-wifi",
-    "zo-today-tool"
+    "zs-wrong-wifi"
    ],
    "ideas": [
+    {
+     "id": "se-phone-test",
+     "work": "street-empire",
+     "title": "Apne phone par ye build chalao"
+    },
     {
      "id": "jv-first-tour",
      "work": "jarvis",
@@ -186,11 +191,6 @@
      "id": "zs-wrong-wifi",
      "work": "zama-share",
      "title": "Galat network par saaf error"
-    },
-    {
-     "id": "zo-today-tool",
-     "work": "zama-os",
-     "title": "Home par aaj ka ek tool"
     }
    ],
    "gap": null,
