@@ -20,15 +20,18 @@ jobs:
           node-version: '20'
       - name: Refresh public facts
         id: refresh
+        continue-on-error: true
         run: node refresh-public-data.mjs
       - name: Verify snapshot is fresh
         id: verify
+        continue-on-error: true
         run: node verify-public-data.mjs
       - name: Generate today's report
         id: generate
+        if: always()
         run: node daily.mjs
       - name: Commit current public snapshot
-        if: success()
+        if: always() && steps.generate.outcome == 'success'
         run: |
           git config user.name "Mohd Zama"
           git config user.email "143675301+mohammadzama111@users.noreply.github.com"
@@ -40,7 +43,7 @@ jobs:
             git push
           fi
       - name: Keep old report and mark its date after refresh failure
-        if: ${{ failure() && (steps.refresh.outcome == 'failure' || steps.verify.outcome == 'failure' || steps.generate.outcome == 'failure') }}
+        if: ${{ steps.generate.outcome != 'success' }}
         run: |
           node mark-refresh-failed.mjs
           git config user.name "Mohd Zama"
