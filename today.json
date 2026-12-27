@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-27",
+ "generatedFor": "2026-12-28",
  "day": {
-  "date": "2026-12-27",
-  "n": 11,
-  "dataAsOf": "2026-12-27",
+  "date": "2026-12-28",
+  "n": 12,
+  "dataAsOf": "2026-12-28",
   "ideas": [
    {
-    "id": "zs-qr-big",
+    "id": "zc-ram-note",
+    "work": "zama-city",
+    "type": "idea",
+    "title": "Kam RAM wale phone ke liye note",
+    "why": "Android build ka version number hai; kam RAM par kya karein, yeh likhna chahiye.",
+    "do": "Size aur RAM note add karo.",
+    "time": "10 min",
+    "p": 2,
+    "factId": "zc-android-version",
+    "source": "https://zamacity.vercel.app/"
+   },
+   {
+    "id": "zs-code-help",
     "work": "zama-share",
     "type": "idea",
-    "title": "QR ko full screen kholo",
-    "why": "QR se jodne ka flow hai; chhota QR scan karna mushkil hota hai.",
-    "do": "QR par tap se full screen karo.",
+    "title": "Code galat ho to 3 check",
+    "why": "Flow address aur code se chalta hai; galti par user atak jata hai.",
+    "do": "Error par 'yeh 3 cheezein check karo' dikhao.",
     "time": "15 min",
     "p": 2,
     "factId": "zs-flow",
     "source": "https://zama-share.vercel.app/"
    },
    {
-    "id": "zo-today-tool",
-    "work": "zama-os",
+    "id": "as-end-request",
+    "work": "ahkam-seekho",
     "type": "idea",
-    "title": "Home par aaj ka ek tool",
-    "why": "Tools bahut hain; ek suggested tool se user shuruaat kar sakta hai.",
-    "do": "Home par roz ek tool suggest karo.",
-    "time": "20 min",
+    "title": "Video ke end me ek line ki request",
+    "why": "Channel abhi naya hai; video ke end par chhoti request se subscriber badh sakte hain.",
+    "do": "Har video ke end me 2 second ki subscribe line jodo.",
+    "time": "10 min",
     "p": 2,
-    "factId": "zo-tools",
-    "source": "https://zamaos.vercel.app/"
-   },
-   {
-    "id": "za-run-check",
-    "work": "zama-assistant",
-    "type": "idea",
-    "title": "Code chalane se pehle ek confirm",
-    "why": "Page code review karne ko kehta hai; ek confirm step isse yaad dilata hai.",
-    "do": "Run se pehle 'code dekha?' checkbox lagao.",
-    "time": "15 min",
-    "p": 2,
-    "factId": "za-safety",
-    "source": "https://zama-assistant.vercel.app/"
+    "factId": "as-channel-stats",
+    "source": "https://www.youtube.com/@ahkamseekho?hl=en"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "zs-qr-big",
-   "work": "zama-share",
-   "title": "QR ko full screen kholo",
-   "text": "QR par tap se full screen karo."
+   "id": "zc-ram-note",
+   "work": "zama-city",
+   "title": "Kam RAM wale phone ke liye note",
+   "text": "Size aur RAM note add karo."
   },
-  "remaining": 42,
+  "remaining": 39,
   "exhausted": false
  }
 }
