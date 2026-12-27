@@ -26,12 +26,12 @@
       "facts": [
         {
           "id": "hl-catalog",
-          "text": "The public catalog lists 2293 books, including a History (Tareekh) category.",
+          "text": "The public catalog lists 2272 books, including a History (Tareekh) category.",
           "source": "https://zama-shai-book-library.edgeone.app/books.html"
         },
         {
           "id": "hl-build",
-          "text": "Both public hosts show site452 (2026-12-26T09:27:23Z, 01f0f6cff810).",
+          "text": "Both public hosts show site458 (2026-12-27T02:45:13Z, b0ec370478f5).",
           "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261227"
         }
       ]
@@ -52,7 +52,7 @@
       "facts": [
         {
           "id": "as-channel-stats",
-          "text": "The public channel page lists 64 subscribers and 40 videos.",
+          "text": "The public channel page lists 68 subscribers and 40 videos.",
           "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
@@ -200,6 +200,42 @@
           "id": "zc-android-version",
           "text": "The public page labels the ZamaCity V2 Android download as 5.254.2.",
           "source": "https://zamacity.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "street-empire",
+      "name": "Street Empire",
+      "sources": [
+        {
+          "url": "https://zamacity.itch.io/street-empire",
+          "checkedAt": "2026-12-27"
+        },
+        {
+          "url": "https://zamacity.vercel.app/",
+          "checkedAt": "2026-12-27"
+        }
+      ],
+      "facts": [
+        {
+          "id": "se-version",
+          "text": "The public itch page lists current build v0.2.27 dated 27 December 2026.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-missions",
+          "text": "The public itch page lists missions, police chases, cars and bikes.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-open-world",
+          "text": "The public itch page describes Street Empire as an open-world city game for browser and Android.",
+          "source": "https://zamacity.itch.io/street-empire"
+        },
+        {
+          "id": "se-test",
+          "text": "The public itch page says build v0.2.27 was checked on a desktop machine and not yet installed on a physical phone.",
+          "source": "https://zamacity.itch.io/street-empire"
         }
       ]
     }
