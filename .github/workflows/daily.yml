@@ -22,6 +22,11 @@ jobs:
         id: refresh
         continue-on-error: true
         run: node refresh-public-data.mjs
+      - name: Retry refresh once (transient failures)
+        id: refresh_retry
+        if: steps.refresh.outcome != 'success'
+        continue-on-error: true
+        run: node refresh-public-data.mjs
       - name: Verify snapshot is fresh
         id: verify
         continue-on-error: true
