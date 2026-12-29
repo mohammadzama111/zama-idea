@@ -192,6 +192,9 @@ function render() {
     note.textContent = state.publicStatus.previousReportDate
       ? 'Aaj ka refresh fail hua, neeche pichhla report ' + state.publicStatus.previousReportDate + ' ka hai.'
       : 'Aaj ka refresh fail hua, abhi pichhla report available nahi hai.';
+    if (state.publicStatus.reason) {
+      note.textContent += ' Wajah: ' + state.publicStatus.reason + '.';
+    }
     const notChecked = state.publicStatus.notChecked || [];
     if (notChecked.length) {
       const names = { 'husaini-library':'Husaini Library', 'ahkam-seekho':'Ahkam Seekho', 'islam-ki-tareekh':'Islam Ki Tareekh', jarvis:'JARVIS AI', 'zama-os':'Zama OS', 'zama-share':'Zama Share', 'zama-assistant':'Zama Assistant', 'zama-studio':'Zama Studio', 'zama-city':'Zama City', 'street-empire':'Street Empire' };
