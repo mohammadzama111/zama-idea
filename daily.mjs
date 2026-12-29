@@ -37,11 +37,15 @@ if (!refreshStatus.complete || refreshStatus.asOf !== date || data.asOf !== date
     !refreshStatus.poolCount || refreshStatus.poolCount < 3) {
   throw new Error('public snapshot is stale or incomplete; no ideas generated');
 }
+const daysBefore = hist.days.length;
 const used = {};
 /* Regenerating an existing day must not count that day's own items as used. */
 hist.days.forEach((d) => { if (d.date !== date) (d.items || []).forEach((id) => { used[id] = true; }); });
 
 const day = buildDay(data, pool, date, used);
+/* Guard: khaali ya ghati hui cheez kabhi publish na ho. */
+if (!day.ideas || !day.ideas.length) throw new Error('aaj ke ideas khaali hain; publish nahi kiya');
+if (hist.days.length < daysBefore) throw new Error('history.json chhota ho raha hai (' + daysBefore + ' -> ' + hist.days.length + '); ruk gaya');
 const slim = (it) => (it ? { id: it.id, work: it.work, title: it.title } : null);
 
 const rec = {
