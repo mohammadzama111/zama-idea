@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-28",
+ "generatedFor": "2026-12-29",
  "day": {
-  "date": "2026-12-28",
-  "n": 12,
-  "dataAsOf": "2026-12-28",
+  "date": "2026-12-29",
+  "n": 13,
+  "dataAsOf": "2026-12-29",
   "ideas": [
    {
-    "id": "zc-ram-note",
+    "id": "zc-version-table",
     "work": "zama-city",
     "type": "idea",
-    "title": "Kam RAM wale phone ke liye note",
-    "why": "Android build ka version number hai; kam RAM par kya karein, yeh likhna chahiye.",
-    "do": "Size aur RAM note add karo.",
-    "time": "10 min",
+    "title": "Web aur Android version ek table me",
+    "why": "Page par web aur Android ke alag version numbers hain; dono ek table me saaf chahiye.",
+    "do": "Download page par dono versions ki table lagao.",
+    "time": "15 min",
     "p": 2,
     "factId": "zc-android-version",
     "source": "https://zamacity.vercel.app/"
    },
    {
-    "id": "zs-code-help",
-    "work": "zama-share",
+    "id": "zo-tool-oneline",
+    "work": "zama-os",
     "type": "idea",
-    "title": "Code galat ho to 3 check",
-    "why": "Flow address aur code se chalta hai; galti par user atak jata hai.",
-    "do": "Error par 'yeh 3 cheezein check karo' dikhao.",
-    "time": "15 min",
+    "title": "Har tool card par ek line ka fayda",
+    "why": "Tools ke naam se kaam saaf nahi hota; ek line se samajh aata hai.",
+    "do": "10 sabse zyada use hone wale tools ke liye ek line likho.",
+    "time": "20 min",
     "p": 2,
-    "factId": "zs-flow",
-    "source": "https://zama-share.vercel.app/"
+    "factId": "zo-tools",
+    "source": "https://zamaos.vercel.app/"
    },
    {
-    "id": "as-end-request",
-    "work": "ahkam-seekho",
+    "id": "jv-action-order",
+    "work": "jarvis",
     "type": "idea",
-    "title": "Video ke end me ek line ki request",
-    "why": "Channel abhi naya hai; video ke end par chhoti request se subscriber badh sakte hain.",
-    "do": "Har video ke end me 2 second ki subscribe line jodo.",
-    "time": "10 min",
+    "title": "Quick actions roz ke hisaab se",
+    "why": "Page quick actions list karta hai; sabse roz wale upar hone chahiye.",
+    "do": "Top 4 actions chuno aur order badlo.",
+    "time": "15 min",
     "p": 2,
-    "factId": "as-channel-stats",
-    "source": "https://www.youtube.com/@ahkamseekho?hl=en"
+    "factId": "jarvis-quick-actions",
+    "source": "https://jarvis-sigma-lac.vercel.app/"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "zc-ram-note",
+   "id": "zc-version-table",
    "work": "zama-city",
-   "title": "Kam RAM wale phone ke liye note",
-   "text": "Size aur RAM note add karo."
+   "title": "Web aur Android version ek table me",
+   "text": "Download page par dono versions ki table lagao."
   },
-  "remaining": 39,
+  "remaining": 36,
   "exhausted": false
  }
 }
