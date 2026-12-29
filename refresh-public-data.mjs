@@ -58,13 +58,21 @@ const itchUrl='https://zamacity.itch.io/street-empire';
 let itchResult;
 if (process.env.TEST_ITCH_STATUS) itchResult={ok:false,status:Number(process.env.TEST_ITCH_STATUS)};
 else { try { const r=await fetch(itchUrl,{headers,signal:AbortSignal.timeout(15000)});const body=await r.text();itchResult={ok:r.ok,status:r.status,body}; } catch(e) { itchResult={ok:false,status:0,error:e.message}; } }
+/* Build rows par har upload ka apna version aur exact UTC waqt hota hai:
+   <span class="version_name">Version 0.2.28-armv7</span> ... <abbr title="29 December 2026 @ 02:11 UTC">
+   Description ki hand-written line par bharosa nahi - wo peeche reh jati hai. */
 function itchBuild(text){
-  const m=text.match(/Current build:\s*v?([\d.]+)-[a-z0-9]+\s*\(([^)]+)\)/i);
-  if(!m) return null;
-  const when=Date.parse(m[2]+' UTC');
-  if(!when) return null;
-  const age=Math.round((Date.parse(today+'T00:00:00Z')-when)/86400000);
-  return {version:m[1], date:m[2], age};
+  const rows=[...text.matchAll(/version_name">Version\s*([\d.]+)-armv7<\/span>[\s\S]{0,400}?<abbr title="([^"]+)"/gi)];
+  if(!rows.length) return null;
+  let best=null;
+  for(const r of rows){
+    const when=Date.parse(r[2].replace(' @ ',' ').replace(' UTC',' UTC'));
+    if(!when) continue;
+    if(!best||when>best.when) best={version:r[1], when, raw:r[2]};
+  }
+  if(!best) return null;
+  const age=Math.round((Date.parse(today+'T00:00:00Z')-best.when)/86400000);
+  return {version:best.version, date:best.raw.split(' @ ')[0], age};
 }
 if (!itchResult.ok) skipped.push({work:'street-empire',reason:'itch fetch failed once (HTTP '+(itchResult.status||'network error')+'); no retry'});
 else {
@@ -89,6 +97,9 @@ const eligible=(poolDoc.items||[]).filter(it=>{const w=works.find(x=>x.id===it.w
 if(eligible.length<3) throw new Error('fewer than three public ideas remain');
 /* pool.json ko chhedte nahi: jo project aaj verify nahi hua, uske ideas kal phir kaam aayenge.
    Chhantna selection ke waqt hota hai (engine.publicPool), isliye pool kabhi chhota nahi hota. */
+const poolBefore=(JSON.parse(fs.readFileSync(poolPath,'utf8')).items||[]).length;
+const poolAfter=(poolDoc.items||[]).length;
+if(poolAfter<poolBefore) throw new Error('pool.json chhota ho raha hai ('+poolBefore+' -> '+poolAfter+'); filter ne kuch mita diya, ruk gaya');
 const dataTmp=new URL('./data.json.tmp',import.meta.url);
 fs.writeFileSync(dataTmp,JSON.stringify(data,null,2)+'\n');
 fs.renameSync(dataTmp,new URL('./data.json',import.meta.url));
