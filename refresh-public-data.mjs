@@ -87,9 +87,10 @@ const data={asOf:today,scope:'Public page facts rechecked today; failed or confl
 const poolPath=new URL('./pool.json',import.meta.url);const poolDoc=JSON.parse(fs.readFileSync(poolPath,'utf8'));
 const eligible=(poolDoc.items||[]).filter(it=>{const w=works.find(x=>x.id===it.work);return !!w&&w.facts.some(f=>f.id===it.factId&&f.source===it.source)&&(w.sources||[]).some(src=>src.url===it.source);});
 if(eligible.length<3) throw new Error('fewer than three public ideas remain');
-poolDoc.items=eligible;
-const dataTmp=new URL('./data.json.tmp',import.meta.url),poolTmp=new URL('./pool.json.tmp',import.meta.url);
-fs.writeFileSync(dataTmp,JSON.stringify(data,null,2)+'\n');fs.writeFileSync(poolTmp,JSON.stringify(poolDoc,null,2)+'\n');
-fs.renameSync(dataTmp,new URL('./data.json',import.meta.url));fs.renameSync(poolTmp,poolPath);
+/* pool.json ko chhedte nahi: jo project aaj verify nahi hua, uske ideas kal phir kaam aayenge.
+   Chhantna selection ke waqt hota hai (engine.publicPool), isliye pool kabhi chhota nahi hota. */
+const dataTmp=new URL('./data.json.tmp',import.meta.url);
+fs.writeFileSync(dataTmp,JSON.stringify(data,null,2)+'\n');
+fs.renameSync(dataTmp,new URL('./data.json',import.meta.url));
 fs.writeFileSync(statusPath,JSON.stringify({asOf:today,complete:true,workCount:works.length,factCount:works.reduce((n,w)=>n+w.facts.length,0),poolCount:eligible.length,failures,gated,skipped},null,2));
 console.log(JSON.stringify({complete:true,asOf:today,workCount:works.length,factCount:data.works.reduce((n,w)=>n+w.facts.length,0),poolCount:eligible.length,gated,skipped,works:works.map(w=>({id:w.id,facts:w.facts.map(f=>f.id)}))},null,2));
