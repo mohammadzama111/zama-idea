@@ -19,6 +19,13 @@ try {
     if (x && x.work && !seen[x.work]) { seen[x.work] = 1; notChecked.push({ work:x.work, reason:x.reason || 'check nahi hua' }); }
   });
 } catch {}
-const status = { state:'refresh_failed', failedAt:today, previousReportDate, notChecked };
+let reason = 'refresh complete nahi hua';
+try {
+  const rs = JSON.parse(fs.readFileSync(new URL('./refresh-status.json', import.meta.url), 'utf8'));
+  if (rs && rs.reason) reason = rs.reason;
+  else if (rs && rs.failures && rs.failures.length) reason = rs.failures.map((f) => f.work + ': ' + f.reason).join(' | ');
+  else if (rs && rs.complete === false) reason = 'aadha refresh';
+} catch {}
+const status = { state:'refresh_failed', failedAt:today, previousReportDate, reason, notChecked };
 fs.writeFileSync(new URL('./public-status.json', import.meta.url), JSON.stringify(status, null, 1) + '\n');
 console.log(JSON.stringify(status));
