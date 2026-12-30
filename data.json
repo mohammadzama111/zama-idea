@@ -31,7 +31,7 @@
         },
         {
           "id": "hl-build",
-          "text": "Both public hosts show site464 (2026-12-29T10:08:17Z, 7789eb4e0c0a).",
+          "text": "Both public hosts show site465 (2026-12-30T01:42:12Z, 99729b760ef1).",
           "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261230"
         }
       ]
@@ -52,7 +52,7 @@
       "facts": [
         {
           "id": "as-channel-stats",
-          "text": "The public channel page lists 264 subscribers and 43 videos.",
+          "text": "The public channel page lists 298 subscribers and 44 videos.",
           "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
@@ -78,7 +78,7 @@
       "facts": [
         {
           "id": "ikt-channel-stats",
-          "text": "The public channel page lists 59 subscribers and 16 videos.",
+          "text": "The public channel page lists 60 subscribers and 16 videos.",
           "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
         },
         {
