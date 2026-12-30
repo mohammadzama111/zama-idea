@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2026-12-29 (din 13)
+ROZ KA IDEA ENGINE - 2026-12-30 (din 14)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. Web aur Android version ek table me - zama-city
-   Kyun: Page par web aur Android ke alag version numbers hain; dono ek table me saaf chahiye.
-   Karo: Download page par dono versions ki table lagao. (15 min)
-2. Har tool card par ek line ka fayda - zama-os
-   Kyun: Tools ke naam se kaam saaf nahi hota; ek line se samajh aata hai.
-   Karo: 10 sabse zyada use hone wale tools ke liye ek line likho. (20 min)
-3. Quick actions roz ke hisaab se - jarvis
-   Kyun: Page quick actions list karta hai; sabse roz wale upar hone chahiye.
-   Karo: Top 4 actions chuno aur order badlo. (15 min)
+1. Relay ka status - zama-share
+   Kyun: Version 0.7.4 relay par chalta hai jo free tier par sota hai; sota hua relay user ko 'app kharab' lagta hai.
+   Karo: App me ek line jodo: 'relay jaag raha hai / so raha hai' aur sone par 'pehli baar 20 second lag sakte hain'. (20 min)
+2. Quick actions ke Hindi naam - jarvis
+   Kyun: Page quick actions English naam se dikhata hai; Hindi bolne wale ko naam yaad nahi rehta.
+   Karo: Das sabse roz wale actions ke Hindi naam likho aur unhe bolne par bhi chalao. (20 min)
+3. Chaar mauzu ki playlist - ahkam-seekho
+   Kyun: Channel par 42 shorts hain aur sab ek hi list me - namaz, roza, wuzu, akhlaq alag alag nahi.
+   Karo: Chaar playlist banao (namaz, roza, wuzu, akhlaq) aur har short ko uske mauzu me daalo. (20 min)

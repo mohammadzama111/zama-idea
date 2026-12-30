@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-29",
+ "generatedFor": "2026-12-30",
  "day": {
-  "date": "2026-12-29",
-  "n": 13,
-  "dataAsOf": "2026-12-29",
+  "date": "2026-12-30",
+  "n": 14,
+  "dataAsOf": "2026-12-30",
   "ideas": [
    {
-    "id": "zc-version-table",
-    "work": "zama-city",
+    "id": "zs-relay-status",
+    "work": "zama-share",
     "type": "idea",
-    "title": "Web aur Android version ek table me",
-    "why": "Page par web aur Android ke alag version numbers hain; dono ek table me saaf chahiye.",
-    "do": "Download page par dono versions ki table lagao.",
-    "time": "15 min",
-    "p": 2,
-    "factId": "zc-android-version",
-    "source": "https://zamacity.vercel.app/"
-   },
-   {
-    "id": "zo-tool-oneline",
-    "work": "zama-os",
-    "type": "idea",
-    "title": "Har tool card par ek line ka fayda",
-    "why": "Tools ke naam se kaam saaf nahi hota; ek line se samajh aata hai.",
-    "do": "10 sabse zyada use hone wale tools ke liye ek line likho.",
+    "title": "Relay ka status",
+    "why": "Version 0.7.4 relay par chalta hai jo free tier par sota hai; sota hua relay user ko 'app kharab' lagta hai.",
+    "do": "App me ek line jodo: 'relay jaag raha hai / so raha hai' aur sone par 'pehli baar 20 second lag sakte hain'.",
     "time": "20 min",
-    "p": 2,
-    "factId": "zo-tools",
-    "source": "https://zamaos.vercel.app/"
+    "p": 1,
+    "factId": "zs-version",
+    "source": "https://zama-share.vercel.app/"
    },
    {
-    "id": "jv-action-order",
+    "id": "jv-hindi-actions",
     "work": "jarvis",
     "type": "idea",
-    "title": "Quick actions roz ke hisaab se",
-    "why": "Page quick actions list karta hai; sabse roz wale upar hone chahiye.",
-    "do": "Top 4 actions chuno aur order badlo.",
-    "time": "15 min",
-    "p": 2,
+    "title": "Quick actions ke Hindi naam",
+    "why": "Page quick actions English naam se dikhata hai; Hindi bolne wale ko naam yaad nahi rehta.",
+    "do": "Das sabse roz wale actions ke Hindi naam likho aur unhe bolne par bhi chalao.",
+    "time": "20 min",
+    "p": 1,
     "factId": "jarvis-quick-actions",
     "source": "https://jarvis-sigma-lac.vercel.app/"
+   },
+   {
+    "id": "as-topic-playlists",
+    "work": "ahkam-seekho",
+    "type": "idea",
+    "title": "Chaar mauzu ki playlist",
+    "why": "Channel par 42 shorts hain aur sab ek hi list me - namaz, roza, wuzu, akhlaq alag alag nahi.",
+    "do": "Chaar playlist banao (namaz, roza, wuzu, akhlaq) aur har short ko uske mauzu me daalo.",
+    "time": "20 min",
+    "p": 1,
+    "factId": "as-channel-stats",
+    "source": "https://www.youtube.com/@ahkamseekho?hl=en"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "zc-version-table",
-   "work": "zama-city",
-   "title": "Web aur Android version ek table me",
-   "text": "Download page par dono versions ki table lagao."
+   "id": "zs-relay-status",
+   "work": "zama-share",
+   "title": "Relay ka status",
+   "text": "App me ek line jodo: 'relay jaag raha hai / so raha hai' aur sone par 'pehli baar 20 second lag sakte hain'."
   },
-  "remaining": 36,
+  "remaining": 58,
   "exhausted": false
  }
 }
