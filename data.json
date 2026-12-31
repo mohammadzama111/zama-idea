@@ -26,12 +26,12 @@
       "facts": [
         {
           "id": "hl-catalog",
-          "text": "The public catalog lists 2384 books, including a History (Tareekh) category.",
+          "text": "The public catalog lists 2380 books, including a History (Tareekh) category.",
           "source": "https://zama-shai-book-library.edgeone.app/books.html"
         },
         {
           "id": "hl-build",
-          "text": "Both public hosts show site465 (2026-12-30T01:42:12Z, 99729b760ef1).",
+          "text": "Both public hosts show site466 (2026-12-31T01:51:42Z, 0db522857676).",
           "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261231"
         }
       ]
@@ -52,7 +52,7 @@
       "facts": [
         {
           "id": "as-channel-stats",
-          "text": "The public channel page lists 471 subscribers and 46 videos.",
+          "text": "The public channel page lists 491 subscribers and 46 videos.",
           "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
