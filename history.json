@@ -307,6 +307,34 @@
    ],
    "gap": null,
    "program": null
+  },
+  {
+   "date": "2026-12-31",
+   "n": 15,
+   "items": [
+    "it-series-plan",
+    "as-sawal-series",
+    "za-templates"
+   ],
+   "ideas": [
+    {
+     "id": "it-series-plan",
+     "work": "islam-ki-tareekh",
+     "title": "Dawud (a.s.) ki teen part series"
+    },
+    {
+     "id": "as-sawal-series",
+     "work": "ahkam-seekho",
+     "title": "Sawal-jawab ka silsila"
+    },
+    {
+     "id": "za-templates",
+     "work": "zama-assistant",
+     "title": "Teen ready template"
+    }
+   ],
+   "gap": null,
+   "program": null
   }
  ]
 }

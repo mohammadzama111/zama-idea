@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "scope": "Public page facts rechecked today; failed or conflicting projects omitted.",
   "works": [
     {
@@ -7,20 +7,20 @@
       "name": "Husaini Library",
       "sources": [
         {
-          "url": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261230",
-          "checkedAt": "2026-12-30"
+          "url": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261231",
+          "checkedAt": "2026-12-31"
         },
         {
-          "url": "https://zama-shia-book-library.vercel.app/version.txt?cb=20261230",
-          "checkedAt": "2026-12-30"
+          "url": "https://zama-shia-book-library.vercel.app/version.txt?cb=20261231",
+          "checkedAt": "2026-12-31"
         },
         {
           "url": "https://zama-shai-book-library.edgeone.app/books.html",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "url": "https://zama-shia-book-library.vercel.app/books.html",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [
@@ -32,7 +32,7 @@
         {
           "id": "hl-build",
           "text": "Both public hosts show site465 (2026-12-30T01:42:12Z, 99729b760ef1).",
-          "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261230"
+          "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20261231"
         }
       ]
     },
@@ -42,17 +42,17 @@
       "sources": [
         {
           "url": "https://www.youtube.com/@ahkamseekho?hl=en",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "url": "https://www.youtube.com/shorts/jnwLTgfMfyU",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [
         {
           "id": "as-channel-stats",
-          "text": "The public channel page lists 298 subscribers and 44 videos.",
+          "text": "The public channel page lists 471 subscribers and 46 videos.",
           "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
@@ -68,17 +68,17 @@
       "sources": [
         {
           "url": "https://www.youtube.com/@islam_ki_tareekh?hl=en",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "url": "https://www.youtube.com/shorts/_ucKge7_gTY",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [
         {
           "id": "ikt-channel-stats",
-          "text": "The public channel page lists 60 subscribers and 16 videos.",
+          "text": "The public channel page lists 60 subscribers and 17 videos.",
           "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
         },
         {
@@ -94,7 +94,7 @@
       "sources": [
         {
           "url": "https://jarvis-sigma-lac.vercel.app/",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [
@@ -116,7 +116,7 @@
       "sources": [
         {
           "url": "https://zamaos.vercel.app/",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [
@@ -138,7 +138,7 @@
       "sources": [
         {
           "url": "https://zama-share.vercel.app/",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [
@@ -165,7 +165,7 @@
       "sources": [
         {
           "url": "https://zama-assistant.vercel.app/",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [
@@ -187,7 +187,7 @@
       "sources": [
         {
           "url": "https://zamacity.vercel.app/",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [
@@ -209,11 +209,11 @@
       "sources": [
         {
           "url": "https://zamacity.itch.io/street-empire",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         },
         {
           "url": "https://zamacity.vercel.app/",
-          "checkedAt": "2026-12-30"
+          "checkedAt": "2026-12-31"
         }
       ],
       "facts": [

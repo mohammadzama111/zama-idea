@@ -1,57 +1,57 @@
 {
- "generatedFor": "2026-12-30",
+ "generatedFor": "2026-12-31",
  "day": {
-  "date": "2026-12-30",
-  "n": 14,
-  "dataAsOf": "2026-12-30",
+  "date": "2026-12-31",
+  "n": 15,
+  "dataAsOf": "2026-12-31",
   "ideas": [
    {
-    "id": "zs-relay-status",
-    "work": "zama-share",
+    "id": "it-series-plan",
+    "work": "islam-ki-tareekh",
     "type": "idea",
-    "title": "Relay ka status",
-    "why": "Version 0.7.4 relay par chalta hai jo free tier par sota hai; sota hua relay user ko 'app kharab' lagta hai.",
-    "do": "App me ek line jodo: 'relay jaag raha hai / so raha hai' aur sone par 'pehli baar 20 second lag sakte hain'.",
+    "title": "Dawud (a.s.) ki teen part series",
+    "why": "Public short Dawud (a.s.) aur Jalut par hai; ek hi short me poori kahani nahi aati.",
+    "do": "Teen part ka plan likho: Jalut ka zulm, Dawud ka saamna, sajda ka sabab - har part 45 second.",
     "time": "20 min",
     "p": 1,
-    "factId": "zs-version",
-    "source": "https://zama-share.vercel.app/"
+    "factId": "ikt-dawud-video",
+    "source": "https://www.youtube.com/shorts/_ucKge7_gTY"
    },
    {
-    "id": "jv-hindi-actions",
-    "work": "jarvis",
-    "type": "idea",
-    "title": "Quick actions ke Hindi naam",
-    "why": "Page quick actions English naam se dikhata hai; Hindi bolne wale ko naam yaad nahi rehta.",
-    "do": "Das sabse roz wale actions ke Hindi naam likho aur unhe bolne par bhi chalao.",
-    "time": "20 min",
-    "p": 1,
-    "factId": "jarvis-quick-actions",
-    "source": "https://jarvis-sigma-lac.vercel.app/"
-   },
-   {
-    "id": "as-topic-playlists",
+    "id": "as-sawal-series",
     "work": "ahkam-seekho",
     "type": "idea",
-    "title": "Chaar mauzu ki playlist",
-    "why": "Channel par 42 shorts hain aur sab ek hi list me - namaz, roza, wuzu, akhlaq alag alag nahi.",
-    "do": "Chaar playlist banao (namaz, roza, wuzu, akhlaq) aur har short ko uske mauzu me daalo.",
+    "title": "Sawal-jawab ka silsila",
+    "why": "Wuzu wale short ka title sawal hai aur channel par 104 subscriber hain; sawal ka jawab ek hi short me chhota pad jata hai.",
+    "do": "'Ek sawal, teen short' ka silsila shuru karo: sawal, dalil, amal - teen alag shorts.",
     "time": "20 min",
     "p": 1,
-    "factId": "as-channel-stats",
-    "source": "https://www.youtube.com/@ahkamseekho?hl=en"
+    "factId": "as-wuzu-short",
+    "source": "https://www.youtube.com/shorts/jnwLTgfMfyU"
+   },
+   {
+    "id": "za-templates",
+    "work": "zama-assistant",
+    "type": "idea",
+    "title": "Teen ready template",
+    "why": "Page app, game, study aur code modes deta hai; khaali box se shuru karna naye user ke liye mushkil hai.",
+    "do": "Teen template banao: study quiz, chhota game, dukan ka bill - ek tap me bhar jaye.",
+    "time": "25 min",
+    "p": 1,
+    "factId": "za-builder",
+    "source": "https://zama-assistant.vercel.app/"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "zs-relay-status",
-   "work": "zama-share",
-   "title": "Relay ka status",
-   "text": "App me ek line jodo: 'relay jaag raha hai / so raha hai' aur sone par 'pehli baar 20 second lag sakte hain'."
+   "id": "it-series-plan",
+   "work": "islam-ki-tareekh",
+   "title": "Dawud (a.s.) ki teen part series",
+   "text": "Teen part ka plan likho: Jalut ka zulm, Dawud ka saamna, sajda ka sabab - har part 45 second."
   },
-  "remaining": 58,
+  "remaining": 55,
   "exhausted": false
  }
 }

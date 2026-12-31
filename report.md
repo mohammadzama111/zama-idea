@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2026-12-30 (din 14)
+ROZ KA IDEA ENGINE - 2026-12-31 (din 15)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. Relay ka status - zama-share
-   Kyun: Version 0.7.4 relay par chalta hai jo free tier par sota hai; sota hua relay user ko 'app kharab' lagta hai.
-   Karo: App me ek line jodo: 'relay jaag raha hai / so raha hai' aur sone par 'pehli baar 20 second lag sakte hain'. (20 min)
-2. Quick actions ke Hindi naam - jarvis
-   Kyun: Page quick actions English naam se dikhata hai; Hindi bolne wale ko naam yaad nahi rehta.
-   Karo: Das sabse roz wale actions ke Hindi naam likho aur unhe bolne par bhi chalao. (20 min)
-3. Chaar mauzu ki playlist - ahkam-seekho
-   Kyun: Channel par 42 shorts hain aur sab ek hi list me - namaz, roza, wuzu, akhlaq alag alag nahi.
-   Karo: Chaar playlist banao (namaz, roza, wuzu, akhlaq) aur har short ko uske mauzu me daalo. (20 min)
+1. Dawud (a.s.) ki teen part series - islam-ki-tareekh
+   Kyun: Public short Dawud (a.s.) aur Jalut par hai; ek hi short me poori kahani nahi aati.
+   Karo: Teen part ka plan likho: Jalut ka zulm, Dawud ka saamna, sajda ka sabab - har part 45 second. (20 min)
+2. Sawal-jawab ka silsila - ahkam-seekho
+   Kyun: Wuzu wale short ka title sawal hai aur channel par 104 subscriber hain; sawal ka jawab ek hi short me chhota pad jata hai.
+   Karo: 'Ek sawal, teen short' ka silsila shuru karo: sawal, dalil, amal - teen alag shorts. (20 min)
+3. Teen ready template - zama-assistant
+   Kyun: Page app, game, study aur code modes deta hai; khaali box se shuru karna naye user ke liye mushkil hai.
+   Karo: Teen template banao: study quiz, chhota game, dukan ka bill - ek tap me bhar jaye. (25 min)
