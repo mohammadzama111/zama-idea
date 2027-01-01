@@ -335,6 +335,34 @@
    ],
    "gap": null,
    "program": null
+  },
+  {
+   "date": "2027-01-01",
+   "n": 16,
+   "items": [
+    "zo-tool-link",
+    "zc-android-catchup",
+    "hl-weekly-new"
+   ],
+   "ideas": [
+    {
+     "id": "zo-tool-link",
+     "work": "zama-os",
+     "title": "Tool ka seedha link"
+    },
+    {
+     "id": "zc-android-catchup",
+     "work": "zama-city",
+     "title": "Android build ko web ke barabar lao"
+    },
+    {
+     "id": "hl-weekly-new",
+     "work": "husaini-library",
+     "title": "Hafte ki nayi kitabein"
+    }
+   ],
+   "gap": null,
+   "program": null
   }
  ]
 }

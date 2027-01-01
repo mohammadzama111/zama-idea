@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2026-12-31 (din 15)
+ROZ KA IDEA ENGINE - 2027-01-01 (din 16)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. Dawud (a.s.) ki teen part series - islam-ki-tareekh
-   Kyun: Public short Dawud (a.s.) aur Jalut par hai; ek hi short me poori kahani nahi aati.
-   Karo: Teen part ka plan likho: Jalut ka zulm, Dawud ka saamna, sajda ka sabab - har part 45 second. (20 min)
-2. Sawal-jawab ka silsila - ahkam-seekho
-   Kyun: Wuzu wale short ka title sawal hai aur channel par 104 subscriber hain; sawal ka jawab ek hi short me chhota pad jata hai.
-   Karo: 'Ek sawal, teen short' ka silsila shuru karo: sawal, dalil, amal - teen alag shorts. (20 min)
-3. Teen ready template - zama-assistant
-   Kyun: Page app, game, study aur code modes deta hai; khaali box se shuru karna naye user ke liye mushkil hai.
-   Karo: Teen template banao: study quiz, chhota game, dukan ka bill - ek tap me bhar jaye. (25 min)
+1. Tool ka seedha link - zama-os
+   Kyun: Hazaaron tools hain par kisi ek tool ka apna link nahi - bhejne ke liye poora dashboard bhejna padta hai.
+   Karo: Har tool ka apna #link banao jo kholte hi wahi tool khole. (25 min)
+2. Android build ko web ke barabar lao - zama-city
+   Kyun: Page par web ka version Android download se kaafi aage hai - yani phone wale purana build khel rahe hain.
+   Karo: Ek naya Android APK banao jo web ke barabar ho, aur download card par dono version ek saath dikhao. (30 min)
+3. Hafte ki nayi kitabein - husaini-library
+   Kyun: Public catalog har hafte badhta hai; kaun si kitab nayi aayi, ye kahin dikhta nahi.
+   Karo: Hafte me ek baar pichhle 7 din ki nayi kitabein ek page par list karo, kitab ke naam ke saath. (20 min)
