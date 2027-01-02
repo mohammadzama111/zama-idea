@@ -26,12 +26,12 @@
       "facts": [
         {
           "id": "hl-catalog",
-          "text": "The public catalog lists 2464 books, including a History (Tareekh) category.",
+          "text": "The public catalog lists 2584 books, including a History (Tareekh) category.",
           "source": "https://zama-shai-book-library.edgeone.app/books.html"
         },
         {
           "id": "hl-build",
-          "text": "Both public hosts show site476 (2027-01-01T12:10:58Z, 76f36e4ba776).",
+          "text": "Both public hosts show site478 (2027-01-02T05:18:13Z, 2a26103d68e6).",
           "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20270102"
         }
       ]
@@ -52,7 +52,7 @@
       "facts": [
         {
           "id": "as-channel-stats",
-          "text": "The public channel page lists 575 subscribers and 48 videos.",
+          "text": "The public channel page lists 581 subscribers and 50 videos.",
           "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
@@ -78,7 +78,7 @@
       "facts": [
         {
           "id": "ikt-channel-stats",
-          "text": "The public channel page lists 62 subscribers and 20 videos.",
+          "text": "The public channel page lists 63 subscribers and 20 videos.",
           "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
         },
         {
@@ -219,7 +219,7 @@
       "facts": [
         {
           "id": "se-version",
-          "text": "The public itch page lists current build v0.2.30 dated 01 January 2027.",
+          "text": "The public itch page lists current build v0.2.30 dated 02 January 2027.",
           "source": "https://zamacity.itch.io/street-empire"
         },
         {
