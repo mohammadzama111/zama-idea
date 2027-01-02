@@ -1,12 +1,12 @@
-ROZ KA IDEA ENGINE - 2027-01-01 (din 16)
+ROZ KA IDEA ENGINE - 2027-01-02 (din 17)
 Page: https://mohammadzama111.github.io/zama-idea/
 
-1. Tool ka seedha link - zama-os
-   Kyun: Hazaaron tools hain par kisi ek tool ka apna link nahi - bhejne ke liye poora dashboard bhejna padta hai.
-   Karo: Har tool ka apna #link banao jo kholte hi wahi tool khole. (25 min)
-2. Android build ko web ke barabar lao - zama-city
-   Kyun: Page par web ka version Android download se kaafi aage hai - yani phone wale purana build khel rahe hain.
-   Karo: Ek naya Android APK banao jo web ke barabar ho, aur download card par dono version ek saath dikhao. (30 min)
-3. Hafte ki nayi kitabein - husaini-library
-   Kyun: Public catalog har hafte badhta hai; kaun si kitab nayi aayi, ye kahin dikhta nahi.
-   Karo: Hafte me ek baar pichhle 7 din ki nayi kitabein ek page par list karo, kitab ke naam ke saath. (20 min)
+1. 64-bit build wapas - street-empire
+   Kyun: Page kehta hai 64-bit aur universal build is release me nahi hain - sirf 64-bit wale phone install hi nahi kar sakte.
+   Karo: Agle build ke saath arm64 APK banao aur download list me 32-bit ke saath rakho. (30 min)
+2. Sign-in se kya sync hota hai - zama-os
+   Kyun: Page kehta hai sign-in optional hai aur sync ke liye hai; saaf likhna chahiye kya sync hota hai.
+   Karo: Sign-in screen par ek line likho aur 'skip' button rakho. (10 min)
+3. Safety line output ke paas - zama-assistant
+   Kyun: Page kehta hai important info check karo; yeh line result ke paas honi chahiye.
+   Karo: Har output ke neeche chhota note lagao. (10 min)

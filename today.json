@@ -1,57 +1,57 @@
 {
- "generatedFor": "2027-01-01",
+ "generatedFor": "2027-01-02",
  "day": {
-  "date": "2027-01-01",
-  "n": 16,
-  "dataAsOf": "2027-01-01",
+  "date": "2027-01-02",
+  "n": 17,
+  "dataAsOf": "2027-01-02",
   "ideas": [
    {
-    "id": "zo-tool-link",
+    "id": "se-64bit",
+    "work": "street-empire",
+    "type": "idea",
+    "title": "64-bit build wapas",
+    "why": "Page kehta hai 64-bit aur universal build is release me nahi hain - sirf 64-bit wale phone install hi nahi kar sakte.",
+    "do": "Agle build ke saath arm64 APK banao aur download list me 32-bit ke saath rakho.",
+    "time": "30 min",
+    "p": 1,
+    "factId": "se-version",
+    "source": "https://zamacity.itch.io/street-empire"
+   },
+   {
+    "id": "zo-signin-line",
     "work": "zama-os",
     "type": "idea",
-    "title": "Tool ka seedha link",
-    "why": "Hazaaron tools hain par kisi ek tool ka apna link nahi - bhejne ke liye poora dashboard bhejna padta hai.",
-    "do": "Har tool ka apna #link banao jo kholte hi wahi tool khole.",
-    "time": "25 min",
-    "p": 1,
-    "factId": "zo-tools",
+    "title": "Sign-in se kya sync hota hai",
+    "why": "Page kehta hai sign-in optional hai aur sync ke liye hai; saaf likhna chahiye kya sync hota hai.",
+    "do": "Sign-in screen par ek line likho aur 'skip' button rakho.",
+    "time": "10 min",
+    "p": 2,
+    "factId": "zo-sync",
     "source": "https://zamaos.vercel.app/"
    },
    {
-    "id": "zc-android-catchup",
-    "work": "zama-city",
+    "id": "za-safety-near-output",
+    "work": "zama-assistant",
     "type": "idea",
-    "title": "Android build ko web ke barabar lao",
-    "why": "Page par web ka version Android download se kaafi aage hai - yani phone wale purana build khel rahe hain.",
-    "do": "Ek naya Android APK banao jo web ke barabar ho, aur download card par dono version ek saath dikhao.",
-    "time": "30 min",
-    "p": 1,
-    "factId": "zc-android-version",
-    "source": "https://zamacity.vercel.app/"
-   },
-   {
-    "id": "hl-weekly-new",
-    "work": "husaini-library",
-    "type": "idea",
-    "title": "Hafte ki nayi kitabein",
-    "why": "Public catalog har hafte badhta hai; kaun si kitab nayi aayi, ye kahin dikhta nahi.",
-    "do": "Hafte me ek baar pichhle 7 din ki nayi kitabein ek page par list karo, kitab ke naam ke saath.",
-    "time": "20 min",
-    "p": 1,
-    "factId": "hl-catalog",
-    "source": "https://zama-shai-book-library.edgeone.app/books.html"
+    "title": "Safety line output ke paas",
+    "why": "Page kehta hai important info check karo; yeh line result ke paas honi chahiye.",
+    "do": "Har output ke neeche chhota note lagao.",
+    "time": "10 min",
+    "p": 2,
+    "factId": "za-safety",
+    "source": "https://zama-assistant.vercel.app/"
    }
   ],
   "gaps": [],
   "push": [],
   "programs": [],
   "focus": {
-   "id": "zo-tool-link",
-   "work": "zama-os",
-   "title": "Tool ka seedha link",
-   "text": "Har tool ka apna #link banao jo kholte hi wahi tool khole."
+   "id": "se-64bit",
+   "work": "street-empire",
+   "title": "64-bit build wapas",
+   "text": "Agle build ke saath arm64 APK banao aur download list me 32-bit ke saath rakho."
   },
-  "remaining": 50,
+  "remaining": 49,
   "exhausted": false
  }
 }

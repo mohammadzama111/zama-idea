@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "scope": "Public page facts rechecked today; failed or conflicting projects omitted.",
   "works": [
     {
@@ -7,20 +7,20 @@
       "name": "Husaini Library",
       "sources": [
         {
-          "url": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20270101",
-          "checkedAt": "2027-01-01"
+          "url": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20270102",
+          "checkedAt": "2027-01-02"
         },
         {
-          "url": "https://zama-shia-book-library.vercel.app/version.txt?cb=20270101",
-          "checkedAt": "2027-01-01"
+          "url": "https://zama-shia-book-library.vercel.app/version.txt?cb=20270102",
+          "checkedAt": "2027-01-02"
         },
         {
           "url": "https://zama-shai-book-library.edgeone.app/books.html",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         },
         {
           "url": "https://zama-shia-book-library.vercel.app/books.html",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
@@ -31,8 +31,8 @@
         },
         {
           "id": "hl-build",
-          "text": "Both public hosts show site470 (2027-01-01T05:02:36Z, 8c5829112e68).",
-          "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20270101"
+          "text": "Both public hosts show site476 (2027-01-01T12:10:58Z, 76f36e4ba776).",
+          "source": "https://zama-shai-book-library.edgeone.app/version.txt?cb=20270102"
         }
       ]
     },
@@ -42,17 +42,17 @@
       "sources": [
         {
           "url": "https://www.youtube.com/@ahkamseekho?hl=en",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         },
         {
           "url": "https://www.youtube.com/shorts/jnwLTgfMfyU",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
         {
           "id": "as-channel-stats",
-          "text": "The public channel page lists 537 subscribers and 46 videos.",
+          "text": "The public channel page lists 575 subscribers and 48 videos.",
           "source": "https://www.youtube.com/@ahkamseekho?hl=en"
         },
         {
@@ -68,17 +68,17 @@
       "sources": [
         {
           "url": "https://www.youtube.com/@islam_ki_tareekh?hl=en",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         },
         {
           "url": "https://www.youtube.com/shorts/_ucKge7_gTY",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
         {
           "id": "ikt-channel-stats",
-          "text": "The public channel page lists 60 subscribers and 18 videos.",
+          "text": "The public channel page lists 62 subscribers and 20 videos.",
           "source": "https://www.youtube.com/@islam_ki_tareekh?hl=en"
         },
         {
@@ -94,7 +94,7 @@
       "sources": [
         {
           "url": "https://jarvis-sigma-lac.vercel.app/",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
@@ -116,7 +116,7 @@
       "sources": [
         {
           "url": "https://zamaos.vercel.app/",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
@@ -138,13 +138,13 @@
       "sources": [
         {
           "url": "https://zama-share.vercel.app/",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
         {
           "id": "zs-version",
-          "text": "The public page lists version 0.7.4.",
+          "text": "The public page lists version 0.8.1.",
           "source": "https://zama-share.vercel.app/"
         },
         {
@@ -165,7 +165,7 @@
       "sources": [
         {
           "url": "https://zama-assistant.vercel.app/",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
@@ -187,7 +187,7 @@
       "sources": [
         {
           "url": "https://zamacity.vercel.app/",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
@@ -209,11 +209,11 @@
       "sources": [
         {
           "url": "https://zamacity.itch.io/street-empire",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         },
         {
           "url": "https://zamacity.vercel.app/",
-          "checkedAt": "2027-01-01"
+          "checkedAt": "2027-01-02"
         }
       ],
       "facts": [
